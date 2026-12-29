@@ -8,6 +8,7 @@
 import "./frame.css";
 import "./globals.css";
 import assets from "../lib/static-assets.json";
+import AnalyticsTags from "@/components/AnalyticsTags";
 
 // The prebuild names only local files that exist. Next's own app/icon and
 // app/apple-icon files still work when the list is empty or not generated yet.
@@ -28,5 +29,10 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  return children;
+  return (
+    <>
+      {children}
+      <AnalyticsTags />
+    </>
+  );
 }

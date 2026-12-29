@@ -38,6 +38,7 @@ const MEASUREMENT_SCRIPT_HOSTS = [
   "https://www.clarity.ms", "https://*.clarity.ms",
   "https://static.cloudflareinsights.com",
   "https://plausible.io",
+  "https://plausible.shipsolo.io",
 ];
 const MEASUREMENT_CONNECT_HOSTS = [
   ...MEASUREMENT_SCRIPT_HOSTS,
@@ -204,6 +205,45 @@ function contactError(status, error) {
   return Response.json({ ok: false, error }, { status, headers: { "Cache-Control": "no-store" } });
 }
 
+// POST /api/_site/events — the site's own measurement sink, one row per
+// event in D1 (owner-accounts.md "Events"): task_start, task_complete,
+// export, baseline_save, baseline_compare and page_view. No delete path; the
+// 90-day purge is a separately authorized owner action, never a trigger.
+const EVENT_NAMES = new Set(["task_start", "task_complete", "export", "baseline_save", "baseline_compare", "page_view"]);
+
+function eventError(status, error) {
+  return Response.json({ ok: false, error }, { status, headers: { "Cache-Control": "no-store" } });
+}
+
+async function handleEvents(request, env) {
+  if (request.method !== "POST") return eventError(405, "method_not_allowed");
+  if (!env.DB) return eventError(503, "storage_unavailable");
+  let payload;
+  try {
+    payload = await request.json();
+  } catch {
+    return eventError(400, "invalid_json");
+  }
+  const name = typeof payload.name === "string" ? payload.name : "";
+  if (!EVENT_NAMES.has(name)) return eventError(400, "invalid_name");
+  const path = typeof payload.path === "string" ? payload.path.slice(0, 500) : "";
+  if (!path.startsWith("/")) return eventError(400, "invalid_path");
+  const sid = typeof payload.sid === "string" ? payload.sid.slice(0, 64) : "";
+  if (!sid) return eventError(400, "invalid_sid");
+  const props = payload.props && typeof payload.props === "object" && !Array.isArray(payload.props) ? payload.props : {};
+  try {
+    const bytes = new Uint8Array(8);
+    crypto.getRandomValues(bytes);
+    const id = "evt_" + Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
+    await env.DB.prepare(
+      "INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid) VALUES (?, ?, ?, ?, ?, ?)"
+    ).bind(id, name, path, JSON.stringify(props), new Date().toISOString(), sid).run();
+    return Response.json({ ok: true, id }, { headers: { "Cache-Control": "no-store" } });
+  } catch {
+    return eventError(500, "storage_error");
+  }
+}
+
 async function handleContact(request, env) {
   if (request.method !== "POST") return contactError(405, "method_not_allowed");
   if (!env.DB) return contactError(503, "storage_unavailable");
@@ -258,7 +298,9 @@ export default {
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
-    if (new URL(request.url).pathname === "/api/_site/contact") return handleContact(request, env);
+    const apiPath = new URL(request.url).pathname;
+    if (apiPath === "/api/_site/contact") return handleContact(request, env);
+    if (apiPath === "/api/_site/events") return handleEvents(request, env);
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
