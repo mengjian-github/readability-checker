@@ -323,7 +323,7 @@ export default function FleschKincaidCalculator({ t }: { t: UiStrings }) {
               data-jtbd-action="calculate"
               aria-disabled={!(source.trim() || words.trim() || sentences.trim() || syllables.trim())}
             >
-              {source.trim() || words.trim() || sentences.trim() || syllables.trim() ? t.fkCalc : t.fkCalcNotReady}
+              {t.fkCalc}
             </button>
           </div>
           <div className="rc-editor-actions">

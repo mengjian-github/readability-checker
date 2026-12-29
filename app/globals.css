@@ -430,3 +430,41 @@ main p a:not(.ss-button):not([class*="btn"]), .rc-section-body a, .ss-article a 
 
 main article a { text-decoration: underline; text-underline-offset: 3px; color: #0f3d6e; }
 main article a:hover { color: #082544; }
+
+/* Primary run action: solid accent fill at full contrast on narrow screens;
+   on desktop the available file step leads until text or a file is ready. */
+.rc-tool .rc-primary[aria-disabled="true"],
+.rc-tool .rc-primary[aria-disabled="false"] {
+  background: var(--accent);
+  color: #FFFFFF;
+  border-color: var(--accent);
+  opacity: 1;
+}
+@media (min-width: 861px) {
+  .rc-tool .rc-primary[aria-disabled="true"] {
+    width: auto;
+    background: var(--surface-alt);
+    color: var(--text);
+    border: 2px solid var(--line);
+    box-shadow: none;
+    min-height: 44px;
+    font-weight: 600;
+  }
+  .rc-tool .rc-primary[aria-disabled="false"] {
+    min-height: 56px;
+    font-size: 18px;
+    font-weight: 700;
+  }
+  .rc-tool label.rc-choose.ss-secondary,
+  .rc-tool label.rc-choose.ss-secondary:hover {
+    background: var(--accent);
+    color: #FFFFFF;
+    border: 2px solid var(--accent);
+    min-height: 52px;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 700;
+  }
+}
+.rc-home-more { max-width: var(--rc-measure); margin: 0 auto; padding: 0 24px 8px; }
+.rc-home-more p { margin: 0 0 10px; }

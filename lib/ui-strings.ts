@@ -74,7 +74,7 @@ const primary = {
   fkManualHint: "Paste text above to fill the counts automatically, or type your own three counts.",
   fkCalc: "Calculate Flesch–Kincaid",
   fkCalcNotReady: "Enter counts or text first",
-  fkSourceLabel: "Text to count (optional)",
+  fkSourceLabel: "Text to calculate from (optional)",
   fkCounted: "Counts filled from your text",
   manualWordsLabel: "Words",
   manualSentencesLabel: "Sentences",

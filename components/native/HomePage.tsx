@@ -1,5 +1,5 @@
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
-import { HeroTool } from "@/components/Layout";
+import { HeroTool, Section } from "@/components/Layout";
 import { uiStringsFor } from "@/lib/ui-strings";
 import ReadabilityChecker from "./ReadabilityChecker";
 import { PageSections, PageFaq, PageClosing } from "./PageSections";
@@ -17,7 +17,20 @@ export default function HomePage({ content, config }: NativeRouteProps) {
         <HeroTool id="tool" title={content.h1 ?? content.title} intro={content.heroText}>
           <ReadabilityChecker t={t} capability="readability-check" />
         </HeroTool>
-        <PageSections sections={content.sections} />
+        <PageSections
+          sections={content.sections.filter(
+            (section) => !["how-it-works", "worked-example", "editing-habits", "limitations"].includes(section.id),
+          )}
+        />
+        <Section id="go-deeper" title="Go deeper on the guide pages">
+          <p>
+            The full walkthroughs live where you need them: how the math works, a worked example
+            before and after editing, and the limits worth knowing are on the{" "}
+            <a href="/reading-level-checker/">reading level checker guide</a>, and the step-by-step
+            count method is on the <a href="/flesch-kincaid-calculator/">Flesch–Kincaid calculator</a>{" "}
+            page.
+          </p>
+        </Section>
         <PageFaq faq={content.faq ?? []} title="Questions readers ask" />
         <PageClosing href="#tool" label={t.check} line={t.emptyResultBody} />
       </main>
