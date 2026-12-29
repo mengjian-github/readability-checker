@@ -215,31 +215,34 @@ async function handleContact(request, env) {
   }
   const email = typeof payload.email === "string" ? payload.email.trim() : "";
   const message = typeof payload.message === "string" ? payload.message.trim() : "";
+  const name = typeof payload.name === "string" ? payload.name.trim().slice(0, 200) : "";
   if (!EMAIL_RE.test(email) || email.length > 200) return contactError(400, "invalid_email");
   if (!message || message.length > 5000) return contactError(400, "invalid_message");
-  const visitKey =
+  const ipKey =
     request.headers.get("x-shipsite-qa-visit") ||
     request.headers.get("cf-connecting-ip") ||
     "unknown";
+  const path = typeof payload.page === "string" ? payload.page.slice(0, 200) : "/contact/";
+  // The platform contract (owner-accounts.md): the Studio inbox reads
+  // shipsite_contact_messages (id, path, payload JSON, created_at ISO time).
+  const record = { name, email, message, ip: ipKey };
   try {
     const since = new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString();
     const { results } = await env.DB.prepare(
-      "SELECT COUNT(*) AS n FROM contact_messages WHERE visit_key = ? AND created_at >= ?"
+      "SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE json_extract(payload, '$.ip') = ? AND created_at >= ?"
     )
-      .bind(visitKey, since)
+      .bind(ipKey, since)
       .all();
     if ((results?.[0]?.n ?? 0) >= 5) return contactError(429, "rate_limited");
     const bytes = new Uint8Array(8);
     crypto.getRandomValues(bytes);
     const id = "msg_" + Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
     await env.DB.prepare(
-      "INSERT INTO contact_messages (id, email, message, page_path, visit_key, created_at) VALUES (?, ?, ?, ?, ?, ?)"
+      "INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?, ?, ?, ?)"
     ).bind(
       id,
-      email,
-      message,
-      typeof payload.page === "string" ? payload.page.slice(0, 200) : "/contact/",
-      visitKey,
+      path,
+      JSON.stringify(record),
       new Date().toISOString()
     ).run();
     return Response.json({ ok: true, id }, { headers: { "Cache-Control": "no-store" } });
