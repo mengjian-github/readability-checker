@@ -4,7 +4,7 @@ import { useMemo, useRef, useState } from "react";
 import { analyze, fmt2, fmt3, type Analysis } from "@/lib/readability";
 import type { UiStrings } from "@/lib/ui-strings";
 
-const MAX_CHARS = 50000;
+const MAX_CHARS = 200000;
 const MAX_FILE_BYTES = 5 * 1024 * 1024;
 
 const DEFAULT_SAMPLE = `Thank you for the draft you sent on Tuesday. Our review found the pricing table clear and the onboarding steps easy to follow. One section needs a simpler opening. The paragraph on data retention uses long words and carries three clauses in one sentence. Readers skimming on a phone may stop there. We suggest two short sentences instead. The call to action works well because it names one action. Please send the revised pages by Friday so we can keep the launch date. If the edits take longer, we can move the review to the following week without touching the schedule.`;
@@ -255,7 +255,7 @@ export default function ReadabilityChecker({
           </div>
 
           <div className="rc-editor-actions">
-            <button type="button" className="rc-quiet-link rc-sample" onClick={trySample}>
+            <button type="button" className="rc-quiet-link rc-sample" data-shipsite-example="true" onClick={trySample}>
               {t.trySample}
             </button>
             {isSample || prevRef.current ? (
@@ -268,6 +268,9 @@ export default function ReadabilityChecker({
             </button>
           </div>
           <p className="rc-hint">{t.sourceHint}</p>
+          {isSample ? (
+            <p className="rc-hint" data-shipsite-example-credit>{t.sampleCredit}</p>
+          ) : null}
         </div>
 
         <div className="rc-scoreboard" data-tool-output data-state={state} ref={resultAnchorRef}>

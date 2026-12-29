@@ -4,7 +4,7 @@ import { useState } from "react";
 import { analyze, fmt2, fmt3, gradeBandFor, type Analysis } from "@/lib/readability";
 import type { UiStrings } from "@/lib/ui-strings";
 
-const MAX_CHARS = 50000;
+const MAX_CHARS = 200000;
 const MAX_FILE_BYTES = 5 * 1024 * 1024;
 
 type ErrorCode = "no-words" | "too-large" | "too-long" | "not-txt" | "counts" | "generic";
@@ -221,6 +221,9 @@ export default function FleschKincaidCalculator({ t }: { t: UiStrings }) {
             rows={6}
             spellCheck={false}
           />
+          {isSample ? (
+            <p className="rc-hint" data-shipsite-example-credit>{t.sampleCredit}</p>
+          ) : null}
           <div
             className={`rc-drop${dragOver ? " rc-drop-over" : ""}`}
             onDragOver={(e) => {
@@ -324,7 +327,7 @@ export default function FleschKincaidCalculator({ t }: { t: UiStrings }) {
             </button>
           </div>
           <div className="rc-editor-actions">
-            <button type="button" className="rc-quiet-link rc-sample" onClick={trySample}>
+            <button type="button" className="rc-quiet-link rc-sample" data-shipsite-example="true" onClick={trySample}>
               {t.trySample}
             </button>
             {prevSource !== null ? (
