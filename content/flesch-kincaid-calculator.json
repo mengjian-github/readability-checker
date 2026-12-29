@@ -1,0 +1,156 @@
+{
+  "title": "Readability Checker: Flesch Kincaid Calculator",
+  "description": "Free Flesch Kincaid calculator for Flesch Reading Ease and Grade Level from text or manual counts, with visible constants, checked arithmetic and syllable notes.",
+  "h1": "Flesch Calculator for Flesch-Kincaid Ease and Grade",
+  "heroText": "This Flesch Kincaid calculator gives you Flesch Reading Ease and Flesch-Kincaid Grade Level from an English passage or from word, sentence and syllable counts you enter yourself. Every result comes with the two ratios and formula arithmetic laid out, so you can verify the answer with a pocket calculator instead of trusting a black box.",
+  "ctas": [
+    {
+      "label": "Calculate my Flesch scores",
+      "href": "/flesch-kincaid-calculator/",
+      "primary": true
+    },
+    {
+      "label": "Check US grade level by passage",
+      "href": "/reading-level-checker/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Use the Flesch Kincaid calculator",
+      "body": "Start from English prose or three counts you already trust. This Flesch Kincaid calculator runs the arithmetic locally in your browser, free and without sign-in, and never transmits or stores what you paste.",
+      "steps": [
+        {
+          "title": "Choose passage mode or manual counts",
+          "body": "When you have a draft, paste the passage and review its word count, sentence count and syllable count before reading either score. When you are auditing a spreadsheet, a textbook report or someone else's claim, enter the three totals directly so counting differences cannot muddy the check. Manual counts are the faster route whenever a publisher gives you totals measured under its own rules. This Flesch Kincaid calculator accepts both paths because the formulas themselves only ever see three numbers, whatever route produced them."
+        },
+        {
+          "title": "Read both scores side by side",
+          "body": "Flesch Reading Ease runs on a roughly 0 to 100 scale where higher numbers mean easier reading, while Flesch-Kincaid Grade Level estimates the US school grade a reader would typically have reached. They share the same two building blocks: average sentence length and average syllables per word. Seeing both outputs together stops a common mistake, treating one scale as a conversion of the other. A passage can sit near ease 60 and still report grade 9.91, because the equations weight the ratios differently."
+        },
+        {
+          "title": "Check the arithmetic line, not just the badge",
+          "body": "The result area shows average sentence length, average syllables per word, the weighted terms and the final subtraction. A transparent Flesch Kincaid calculator treats that breakdown as part of the answer, not decoration. If your hand calculation differs, compare each intermediate ratio first and only then question the formula. A discrepancy in the fourth decimal place usually points to rounding too early, whereas a whole-grade gap almost always points back to a different word, sentence or syllable total. Keeping the arithmetic visible makes either diagnosis quick."
+        },
+        {
+          "title": "Watch the short-input warning",
+          "body": "Very brief passages are flagged as unreliable for a mathematical reason: on thirty words, adding one short sentence cuts average sentence length sharply, and two or three technical terms can push average syllables per word upward. Use a Flesch Kincaid calculator on a passage that represents the real document rather than a headline or a single slogan. For a book chapter or web page, test a few separate sections as well as the whole file, because an average can hide one dense page behind three breezy ones."
+        }
+      ]
+    },
+    {
+      "id": "constants",
+      "title": "Formula constants and ratios",
+      "body": "A Flesch Kincaid calculator combines two averages with fixed published constants. Keep full decimal precision through the intermediate steps and round only the final answer.",
+      "steps": [
+        {
+          "title": "Write down the two averages first",
+          "body": "Let W be the number of words, S the number of sentences and Y the number of syllables. Average sentence length, written ASL, is W ÷ S. Average syllables per word, written ASW, is Y ÷ W. For 100 words, 5 sentences and 150 syllables, ASL is 20 and ASW is 1.5. Neither ratio has units beyond words per sentence and syllables per word. Computing both ratios cleanly before touching the constants prevents the order-of-operations slips that cause most hand-check errors."
+        },
+        {
+          "title": "Flesch Reading Ease constants",
+          "body": "The reading ease equation is 206.835 − 1.015 × ASL − 84.6 × ASW. The constant 206.835 is the baseline when both ratios are zero, which never occurs in real prose. The 1.015 multiplier prices each additional word per sentence, and the much larger 84.6 multiplier prices each extra syllable per word. That size difference explains why syllable estimation deserves more care than people expect: the syllable ratio carries roughly eighty-three times the weight of the sentence-length ratio inside this equation."
+        },
+        {
+          "title": "Flesch-Kincaid grade constants",
+          "body": "The grade equation is 0.39 × ASL + 11.8 × ASW − 15.59. Here longer sentences and heavier words push the estimated grade upward, which is the opposite direction from reading ease. The subtracted 15.59 shifts the line to match US schooling levels. Notice that 0.39 and 1.015 move with sentence length in opposite directions relative to the two scales: an extra-long sentence raises the grade modestly through 0.39 and lowers ease through 1.015 at the same time."
+        },
+        {
+          "title": "Round once, at the end",
+          "body": "A repeating average like 143 syllables over 97 words equals 1.474226804…, so truncating it to 1.47 before multiplying by 84.6 or 11.8 introduces a visible shift in both results. In a hand check, carry six decimal places on ASW and two or four on ASL until the final multiplication is finished. Our Flesch Kincaid calculator keeps full machine precision internally and displays rounded values for reading, which is why your calculator screen and our displayed subtotal can differ in the last digit while the final rounded score agrees."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked example with checked output",
+      "body": "Run these three sets of numbers through a Flesch Kincaid calculator as fixtures. Each one is worked through with exact intermediate values before any rounding.",
+      "steps": [
+        {
+          "title": "Fixture one: the 100, 5, 150 benchmark",
+          "body": "Take 100 words, 5 sentences and 150 syllables. ASL = 100 ÷ 5 = 20, and ASW = 150 ÷ 100 = 1.5. For ease: 1.015 × 20 = 20.30 and 84.6 × 1.5 = 126.90, so 206.835 − 20.30 − 126.90 = 59.635. For grade: 0.39 × 20 = 7.8 and 11.8 × 1.5 = 17.7, so 7.8 + 17.7 − 15.59 = 9.91. Those two exact outputs, ease 59.635 and grade 9.91, are the benchmark fixture this page checks against. A Flesch Kincaid calculator giving anything else on these totals has failed a basic check."
+        },
+        {
+          "title": "What grade 9.91 tells a writer",
+          "body": "Flesch-Kincaid Grade Level of 9.91 points to roughly ninth- to tenth-grade US school reading, not to a measure of how intelligent the audience is. Grade level interpretation works best when you compare the result with who will read the piece: a general-public newsletter usually aims lower than a technical brief written for specialists. Across the site, results also map onto a four-band grade interpretation alongside an estimated reading time. Treat that reading time estimate as a planning figure for headings, summaries and email length rather than a stopwatch measurement of any one person."
+        },
+        {
+          "title": "Fixture two: editing the same material",
+          "body": "Suppose a revision leaves 120 words and 6 sentences but trims syllabic bulk to 168 syllables. ASL stays 20 because 120 ÷ 6 is 20, while ASW drops to 1.4 because 168 ÷ 120 is exactly 1.4. Ease becomes 206.835 − 20.30 − 84.6 × 1.4 = 206.835 − 20.30 − 118.44 = 68.095. Grade becomes 0.39 × 20 + 11.8 × 1.4 − 15.59 = 7.8 + 16.52 − 15.59 = 8.73. Between fixtures one and two, sentence length never changed; the whole gain came from ASW falling by 0.1. In before and after comparison work, isolating which ratio moved tells you whether your edit shortened sentences, simplified vocabulary, or merely cut filler."
+        },
+        {
+          "title": "Fixture three: ratios that do not terminate",
+          "body": "Now try 97 words, 4 sentences and 143 syllables. ASL = 97 ÷ 4 = 24.25 exactly, while ASW = 143 ÷ 97 = 1.4742268041…. With full precision, the ease terms are 1.015 × 24.25 = 24.61375 and 84.6 × ASW = 124.71958763, giving 206.835 − 24.61375 − 124.71958763 = 57.50166237, which rounds to 57.502 or 57.50. The grade terms are 0.39 × 24.25 = 9.4575 and 11.8 × ASW = 17.39587629, giving 9.4575 + 17.39587629 − 15.59 = 11.26337629, which rounds to 11.26. If you rounded ASW to 1.47 first, you would report about 57.91 instead of 57.50, a gap large enough to fail a careful audit."
+        },
+        {
+          "title": "Troubleshoot a mismatch in four passes",
+          "body": "First, confirm that both calculations used the same three raw totals; never compare our sentence count against your word processor's word count without checking. Second, verify the ratio order: sentence length divides words by sentences, never sentences by words. Third, check signs: both formulas subtract for ease and add for grade before the constant offset. Fourth, look at decimal precision with fixture three in mind. When you want to test a fix on the prose itself, the main checker at [our free Flesch and grade tool](/) highlights difficult sentences and compares edits, while this Flesch Kincaid calculator stays focused on transparent arithmetic."
+        }
+      ]
+    },
+    {
+      "id": "syllable-estimation",
+      "title": "Syllable count and syllable estimation",
+      "body": "Syllables drive both formulas hard, yet English spelling makes an exact syllable count harder to automate than counting spaces. Every Flesch Kincaid calculator inherits that estimation error.",
+      "steps": [
+        {
+          "title": "How syllable estimation works",
+          "body": "Most browser tools estimate syllables from spelling patterns: vowel groups, common prefixes and suffixes, and adjustments for silent endings such as the final e in \"rate\" compared with \"rat\". That approach is fast and deterministic for ordinary prose, which is why the same passage gives the same syllable count on every run. It is still an estimate rather than a pronunciation dictionary lookup. Words borrowed from other languages, brand names and scientific terms often break the usual vowel-group rules, so a passage heavy in those terms can carry a slightly biased syllable total."
+        },
+        {
+          "title": "Ten syllables can move ease by 8.46 points",
+          "body": "You can measure the stakes yourself in a Flesch Kincaid calculator. On a 100-word passage, ten extra syllables move ASW from, say, 1.40 to 1.50 because 10 ÷ 100 is 0.10. Flesch Reading Ease then falls by 84.6 × 0.10 = 8.46 points, and Flesch-Kincaid Grade Level rises by 11.8 × 0.10 = 1.18 grades, without a single sentence getting longer. The lesson is not to panic over one syllable; it is to distrust tiny samples where ten syllables represent a large share of the text. On a 1,000-word passage, the same ten-syllable disagreement shifts ASW by only 0.01, moving ease by just 0.846 points."
+        },
+        {
+          "title": "Punctuation and spoken word forms",
+          "body": "Contractions such as \"don't\" or \"we're\" count by their spoken syllables, not by the apostrophe or the two written halves, and the counting logic is designed around those forms rather than treating the mark as a space. Decimals such as 3.14 contain a full stop that must not be read as the end of a sentence. Abbreviations like \"Dr.\" or \"e.g.\" pose a similar trap for sentence splitting. Bullet lists and line breaks also confuse naive splitters that equate every newline with a period. If a passage is packed with numbered citations or decimal measurements, inspect the reported sentence total before trusting the grade."
+        },
+        {
+          "title": "Audit a disputed count by hand",
+          "body": "When a score looks wrong, count syllables in a small, representative paragraph yourself: clap or tap each spoken beat and write the total beside the software's figure. Multiply any per-paragraph difference by the number of paragraphs to see whether it could explain the gap, then enter your verified totals into the manual fields of this Flesch Kincaid calculator. That separates a formula question from a counting question in minutes. If you are evaluating how a US grade target reads for an audience, the dedicated [reading level checker for US grade bands](/reading-level-checker/) presents the school-grade result and passage-focused view."
+        },
+        {
+          "title": "Use scores to serve plain language",
+          "body": "The honest purpose of syllable estimation and formula scores is to flag text difficulty, not to reward gaming an equation. Replacing \"utilize\" with \"use\" or \"commence\" with \"start\" genuinely reduces syllables and often helps the reader; deleting necessary qualifiers just to shorten sentences can make plain language worse. A medical instruction, legal notice or safety label must stay accurate first. Use the score drop as a prompt to re-read the passage aloud, cut needless jargon and split sentences that carry three ideas at once, then check whether a real reader can act on the text without rereading. Local processing also means you can test sensitive drafts; our [privacy policy for browser-local checks](/privacy/) explains how your text is handled."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Flesch-Kincaid questions",
+      "body": "Practical answers on spreadsheets, languages, cross-tool differences and reporting a score cleanly."
+    },
+    {
+      "id": "calculate-your-scores",
+      "title": "Check your own numbers",
+      "body": "Enter a passage or your three counts above and compare the displayed arithmetic with your own check."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I write a spreadsheet formula for both Flesch scores?",
+      "answer": "Yes. Suppose words are in cell B1, sentences in B2 and syllables in B3. Reading ease is =206.835-1.015*(B1/B2)-84.6*(B3/B1), and Flesch-Kincaid Grade Level is =0.39*(B1/B2)+11.8*(B3/B1)-15.59. Leave cell formatting to the final display step so the spreadsheet keeps full precision underneath. That makes a spreadsheet a handy cross-check for our Flesch Kincaid calculator, especially when auditing a table of chapter averages."
+    },
+    {
+      "question": "Does Flesch-Kincaid work for Spanish, French or other languages?",
+      "answer": "No. Both equations and their constants were fitted to English prose, and syllable estimation relies on English spelling and pronunciation patterns. Applying the English constants to Spanish, French or any other language produces numbers with no validated school-grade meaning. Use a formula developed and calibrated for that language instead. Even within English, nonstandard dialect vocabulary or heavy borrowed terminology can make estimated counts less tidy than ordinary prose."
+    },
+    {
+      "question": "Why do two tools disagree on the same paragraph?",
+      "answer": "Almost always because their underlying counts differ before either formula runs. One counter may split on \"e.g.\" or a bullet line, treat a hyphenated compound as one word or two, or estimate a technical term with an extra syllable. Since a small ASW shift changes both scores, first compare word, sentence and syllable totals side by side. Once all three totals match, two faithful implementations of the equations must agree."
+    },
+    {
+      "question": "How long should a passage be before I trust the result?",
+      "answer": "There is no magic word count where sampling error vanishes, but very short snippets earn the short-input warning for good reason. One added sentence or two multisyllabic names can swing a 40-word sample dramatically. Use at least a complete, self-contained section that resembles what your audience actually reads, and compare several sections rather than one polished paragraph. Treat the result as a description of this sample, not a fixed property of your whole book or site."
+    },
+    {
+      "question": "Which numbers should I cite when reporting a readability score?",
+      "answer": "Name each scale in full: Flesch Reading Ease and Flesch-Kincaid Grade Level are different metrics, so \"a Flesch score of 9\" is ambiguous. State both values to a sensible precision, such as 59.64 and grade 9.91, and include the word, sentence and syllable totals used. Adding the totals lets a colleague reproduce the calculation or spot a later dispute about counting rules, which a lone score can never do."
+    },
+    {
+      "question": "Can a low grade score prove that my writing is clear?",
+      "answer": "No. A short sentence made of simple words can still state a false instruction, omit a condition or bury the point at the end of a paragraph. The formulas measure only average sentence length and estimated syllables per word; they do not check logic, order of ideas, factual accuracy or whether a reader knows a specialist term. Use a good score as an invitation to test the passage with a reader, never as a certificate that plain language communication has been achieved."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Readability Checker Contact",
+  "description": "Contact Readability Checker through the message form for a score question, a feature request, general site feedback, privacy help or a deletion request.",
+  "h1": "Contact Readability Checker",
+  "heroText": "Use the message form on this page to reach the person who runs Readability Checker. The site keeps your message for the owner, who reads and answers it directly.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What you can write about",
+      "body": "Choose the closest subject and give enough context for someone who cannot see your screen. Short excerpts are usually more useful than an entire document.",
+      "items": [
+        {
+          "title": "An unexpected result",
+          "body": "Include the exact input passage, the counts and scores shown, and the result or sentence boundary you expected. Mention abbreviations, decimals or unusual punctuation."
+        },
+        {
+          "title": "A feature request",
+          "body": "Describe the writing task you are trying to finish and what an ideal result would look like. Requests for exported formats should name the file format."
+        },
+        {
+          "title": "Privacy or deletion",
+          "body": "State whether you are asking about browser-local processing or correspondence sent through the form. Never include passwords or sensitive third-party information."
+        }
+      ]
+    },
+    {
+      "id": "what-to-include",
+      "title": "Details that speed up a reply",
+      "body": "For a reproducible scoring question, paste a minimal sample and say which page you used. Leave a reply address where the owner can reach you; messages without one can still be read but may be impossible to answer."
+    },
+    {
+      "id": "outside-scope",
+      "title": "What this site cannot help with",
+      "body": "Readability Checker does not provide paid editing, ghostwriting, legal review or a formal reading assessment of an individual. Because drafts are never stored on a server, lost browser text and deleted local downloads cannot be recovered. Scoring features can be compared on the [reading level checker](/reading-level-checker/) or the [Flesch-Kincaid calculator](/flesch-kincaid-calculator/)."
+    },
+    {
+      "id": "response-expectations",
+      "title": "When to expect an answer",
+      "body": "Messages are reviewed by one person rather than a staffed support desk, so response times vary. Clear, self-contained reports are answered before messages that only say a score looks wrong. For data handling details, see the [privacy policy](/privacy/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contact Readability Checker",
+    "url": "https://readability-checker.com/contact/"
+  }
+}

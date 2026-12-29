@@ -1,0 +1,59 @@
+{
+  "title": "Readability Checker Privacy Policy",
+  "description": "Readability Checker processes editor text in your browser. Learn what is never stored, how contact messages are handled, and how to request deletion.",
+  "h1": "Privacy Policy",
+  "heroText": "Readability Checker is an independent site run by its owner. Your pasted or imported writing stays in your browser during scoring, and the editor does not require an account.",
+  "ctas": [
+    {
+      "label": "Open Readability Checker",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "editor-text",
+      "title": "Editor text stays local",
+      "body": "Scoring and export run on your device rather than on a writing server. Your draft is not transmitted or stored by the site when you use the [free Flesch and grade level tool](/).",
+      "items": [
+        {
+          "title": "Nothing uploaded",
+          "body": "Pasted text and TXT files are read locally. Closing or resetting the page clears the active editor session from the page."
+        },
+        {
+          "title": "Scores stay local",
+          "body": "Text difficulty results, word count and difficult sentences are calculated in the browser. Exported TXT and CSV files go directly to your downloads."
+        }
+      ]
+    },
+    {
+      "id": "contact-records",
+      "title": "Contact form records",
+      "body": "Messages sent through the contact form are kept by the site's backend for its owner to read and answer. A message may contain your name, reply address and the details you choose to include."
+    },
+    {
+      "id": "retention-rights",
+      "title": "Keeping and removing messages",
+      "body": "Contact correspondence is kept only while it is useful for resolving your request and maintaining an appropriate record. Ask to review, correct or delete your message through the [contact form](/contact/)."
+    },
+    {
+      "id": "technical-and-policy",
+      "title": "Technical data and changes",
+      "body": "Ordinary page delivery can involve short-lived technical logs needed for security and reliable hosting; these are separate from editor content. Material changes to this policy are posted on this page. Read the [cookie policy](/cookies/) for browser storage details and the [terms of use](/terms/) for service conditions."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy Policy",
+    "url": "https://readability-checker.com/privacy/",
+    "author": {
+      "@type": "Organization",
+      "name": "Readability Checker"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Readability Checker"
+    }
+  }
+}

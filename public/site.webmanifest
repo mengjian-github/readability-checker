@@ -1,0 +1,16 @@
+{
+  "name": "Readability Checker",
+  "short_name": "Readability Checker",
+  "description": "Check readability free in your browser: Flesch Reading Ease, Flesch-Kincaid grade level, word counts and hard-sentence hints. Your text never leaves your device.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f3f7f5",
+  "theme_color": "#f3f7f5",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

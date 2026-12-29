@@ -1,0 +1,54 @@
+{
+  "title": "Readability Checker Terms of Use",
+  "description": "Readability Checker terms covering fair use, estimate limits, ownership of your writing, liability boundaries and changes to the free browser tool.",
+  "h1": "Terms of Use",
+  "heroText": "These terms govern your use of Readability Checker, an independent free writing-analysis site run by its owner. Using the site means you accept these terms.",
+  "ctas": [
+    {
+      "label": "Use Readability Checker",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "acceptable-use",
+      "title": "Fair and lawful use",
+      "body": "Use the site only for lawful purposes and do not interfere with its availability, probe its security without permission, or misrepresent its scores as an official certification. Automated abuse that degrades service for others is not permitted."
+    },
+    {
+      "id": "score-limits",
+      "title": "What scores mean",
+      "body": "Flesch and grade scores are formula-based estimates of text difficulty, not measurements of a reader's understanding. Syllable counts and sentence boundaries are estimates, and short passages can produce unreliable results. The [Flesch-Kincaid calculator](/flesch-kincaid-calculator/) shows its arithmetic so you can check it."
+    },
+    {
+      "id": "ownership",
+      "title": "Your writing and this site",
+      "body": "You retain whatever rights you hold in text you paste and in files you export. You are responsible for having permission to use third-party material. The site's code, layout and original explanatory copy belong to their respective owner and are protected by applicable intellectual-property law."
+    },
+    {
+      "id": "warranty-liability",
+      "title": "No guarantee of fitness",
+      "body": "The service is provided as available, without a guarantee of uninterrupted access or fitness for a particular purpose. Scores are not legal, medical, educational-placement or professional editorial advice. Nothing here excludes liability or consumer rights that applicable law does not allow to be excluded."
+    },
+    {
+      "id": "changes-and-privacy",
+      "title": "Changes and related policies",
+      "body": "Features and these terms may be updated as the site develops; continued use after a posted change means the revised terms apply to later use. Personal-data handling is described in the [privacy policy](/privacy/). Questions can be sent through the [contact page](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of Use",
+    "url": "https://readability-checker.com/terms/",
+    "author": {
+      "@type": "Organization",
+      "name": "Readability Checker"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Readability Checker"
+    }
+  }
+}

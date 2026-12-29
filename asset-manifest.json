@@ -1,0 +1,9 @@
+{
+  "available": [
+    "/images/entities/below-grade-7.svg",
+    "/images/entities/grades-7-8.svg",
+    "/images/entities/grades-9-12.svg",
+    "/images/entities/above-grade-12.svg"
+  ],
+  "missing": []
+}
