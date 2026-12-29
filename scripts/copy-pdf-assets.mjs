@@ -24,8 +24,11 @@ if (["app", "components", "lib"].some(directory => importsPdf(join(root, directo
     const source = join(packageRoot, name);
     if (!statSync(source).isDirectory()) throw new Error(`Missing PDF engine resource directory: ${name}`);
   }
+  const workerSource = join(packageRoot, "legacy", "build", "pdf.worker.min.mjs");
+  if (!existsSync(workerSource)) throw new Error("Missing PDF engine worker file");
   mkdirSync(target, { recursive: true });
   for (const name of resources) cpSync(join(packageRoot, name), join(target, name), { recursive: true, force: true });
+  cpSync(workerSource, join(target, "pdf.worker.min.mjs"), { force: true });
   writeFileSync(join(target, "engine-version.json"), JSON.stringify({ package: "pdfjs-dist", version: pkg.version, resources }));
   console.log(`PDF engine resources prepared from pdfjs-dist ${pkg.version}`);
 } else {

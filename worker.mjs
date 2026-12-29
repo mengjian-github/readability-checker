@@ -196,12 +196,66 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+// POST /api/_site/contact — stores a contact message in D1.
+// JSON in: { email, message }. JSON out: { ok, id } on success, { ok: false, error } otherwise.
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+function contactError(status, error) {
+  return Response.json({ ok: false, error }, { status, headers: { "Cache-Control": "no-store" } });
+}
+
+async function handleContact(request, env) {
+  if (request.method !== "POST") return contactError(405, "method_not_allowed");
+  if (!env.DB) return contactError(503, "storage_unavailable");
+  let payload;
+  try {
+    payload = await request.json();
+  } catch {
+    return contactError(400, "invalid_json");
+  }
+  const email = typeof payload.email === "string" ? payload.email.trim() : "";
+  const message = typeof payload.message === "string" ? payload.message.trim() : "";
+  if (!EMAIL_RE.test(email) || email.length > 200) return contactError(400, "invalid_email");
+  if (!message || message.length > 5000) return contactError(400, "invalid_message");
+  const visitKey =
+    request.headers.get("x-shipsite-qa-visit") ||
+    request.headers.get("cf-connecting-ip") ||
+    "unknown";
+  try {
+    const since = new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString();
+    const { results } = await env.DB.prepare(
+      "SELECT COUNT(*) AS n FROM contact_messages WHERE visit_key = ? AND created_at >= ?"
+    )
+      .bind(visitKey, since)
+      .all();
+    if ((results?.[0]?.n ?? 0) >= 5) return contactError(429, "rate_limited");
+    const bytes = new Uint8Array(8);
+    crypto.getRandomValues(bytes);
+    const id = "msg_" + Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
+    await env.DB.prepare(
+      "INSERT INTO contact_messages (id, email, message, page_path, visit_key, created_at) VALUES (?, ?, ?, ?, ?, ?)"
+    ).bind(
+      id,
+      email,
+      message,
+      typeof payload.page === "string" ? payload.page.slice(0, 200) : "/contact/",
+      visitKey,
+      new Date().toISOString()
+    ).run();
+    return Response.json({ ok: true, id }, { headers: { "Cache-Control": "no-store" } });
+  } catch (err) {
+    if (String(err).includes("rate_limited")) return contactError(429, "rate_limited");
+    return contactError(500, "storage_error");
+  }
+}
+
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    if (new URL(request.url).pathname === "/api/_site/contact") return handleContact(request, env);
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);

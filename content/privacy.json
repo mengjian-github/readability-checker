@@ -27,6 +27,11 @@
       ]
     },
     {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as word and sentence counts) to keep the tool working, and imported TXT files are read locally and never copied to a server."
+    },
+    {
       "id": "contact-records",
       "title": "Contact form records",
       "body": "Messages sent through the contact form are kept by the site's backend for its owner to read and answer. A message may contain your name, reply address and the details you choose to include."
