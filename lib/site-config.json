@@ -1389,6 +1389,8 @@
     }
   ],
   "footerNote": "An independent free readability tool with no affiliation to paid editor or scoring brands. Scores are formula estimates from your text; your draft is processed in your browser and never uploaded.",
+  "contactEmail": "hello@readability-checker.com",
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-9ZDSEL8QCD",
     "plausible": {
