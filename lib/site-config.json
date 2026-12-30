@@ -1393,6 +1393,8 @@
   "attribution": false,
   "analyticsTags": {
     "ga4": "G-9ZDSEL8QCD",
+    "clarity": "100wtwj90g0",
+    "gtm": "GTM-MMRM5XJD",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "readability-checker.com"
