@@ -1,9 +1,13 @@
 {
   "available": [
-    "/images/entities/below-grade-7.svg",
-    "/images/entities/grades-7-8.svg",
-    "/images/entities/grades-9-12.svg",
-    "/images/entities/above-grade-12.svg"
+    "/images/entities/words-per-sentence.svg",
+    "/images/entities/syllables-per-word.svg",
+    "/images/entities/flesch-reading-ease.svg",
+    "/images/entities/flesch-kincaid-grade.svg",
+    "/images/entities/everyday-reading.svg",
+    "/images/entities/middle-school.svg",
+    "/images/entities/high-school.svg",
+    "/images/entities/college-and-above.svg"
   ],
   "missing": []
 }

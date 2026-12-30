@@ -1,11 +1,11 @@
 {
-  "title": "Readability Checker Terms of Use",
-  "description": "Readability Checker terms covering fair use, estimate limits, ownership of your writing, liability boundaries and changes to the free browser tool.",
+  "title": "Terms of Use - Readability Checker",
+  "description": "The terms of use for Readability Checker cover acceptable use, what Flesch and grade scores mean, service limits, and how to reach us.",
   "h1": "Terms of Use",
-  "heroText": "These terms govern your use of Readability Checker, an independent free writing-analysis site run by its owner. Using the site means you accept these terms.",
+  "heroText": "These terms govern your use of Readability Checker. By using the site, you agree to them. The service is free and runs inside your browser. Read the [privacy policy](/privacy/) alongside these rules so you know how your text and messages are handled.",
   "ctas": [
     {
-      "label": "Use Readability Checker",
+      "label": "Use the checker",
       "href": "/",
       "primary": true
     }
@@ -13,35 +13,61 @@
   "sections": [
     {
       "id": "acceptable-use",
-      "title": "Fair and lawful use",
-      "body": "Use the site only for lawful purposes and do not interfere with its availability, probe its security without permission, or misrepresent its scores as an official certification. Automated abuse that degrades service for others is not permitted."
+      "title": "Acceptable use",
+      "body": "You keep full ownership of every draft you check here. Please check only text you have the right to use, and follow the laws that apply to you.",
+      "items": [
+        {
+          "title": "Plain text input",
+          "body": "Paste plain text or import a plain text file. Do not try to break the site, overload it, or use automated scripts to scrape it."
+        },
+        {
+          "title": "Lawful use",
+          "body": "Do not use the service to plan harm, break intellectual property rights, or mislead others about what a score proves."
+        }
+      ]
     },
     {
       "id": "score-limits",
       "title": "What scores mean",
-      "body": "Flesch and grade scores are formula-based estimates of text difficulty, not measurements of a reader's understanding. Syllable counts and sentence boundaries are estimates, and short passages can produce unreliable results. The [Flesch-Kincaid calculator](/flesch-kincaid-calculator/) shows its arithmetic so you can check it."
+      "body": "Flesch Reading Ease and Flesch-Kincaid Grade Level give estimates of reading ease. The syllable count uses rules of thumb, so a rare word can shift the result slightly.",
+      "items": [
+        {
+          "title": "A guide, not a verdict",
+          "body": "A formula cannot judge facts, tone, or story flow. Use the score as one signal beside your own judgment."
+        },
+        {
+          "title": "School and work choices",
+          "body": "Teachers, editors, and employers make their own calls. Do not treat one grade band as a guarantee of who will understand a text."
+        }
+      ]
     },
     {
-      "id": "ownership",
-      "title": "Your writing and this site",
-      "body": "You retain whatever rights you hold in text you paste and in files you export. You are responsible for having permission to use third-party material. The site's code, layout and original explanatory copy belong to their respective owner and are protected by applicable intellectual-property law."
+      "id": "service-and-liability",
+      "title": "Service and liability",
+      "body": "We offer the tools as they are, without a promise of constant availability or zero errors. Local results can vary if a browser cuts a task short.",
+      "items": [
+        {
+          "title": "Back up your work",
+          "body": "Keep your own copy of important drafts. Close or refresh a page and your unsaved text on screen can disappear."
+        },
+        {
+          "title": "Limits of responsibility",
+          "body": "To the extent the law allows, Readability Checker and its owner do not accept liability for indirect losses that follow from relying on a score or losing screen text."
+        }
+      ]
     },
     {
-      "id": "warranty-liability",
-      "title": "No guarantee of fitness",
-      "body": "The service is provided as available, without a guarantee of uninterrupted access or fitness for a particular purpose. Scores are not legal, medical, educational-placement or professional editorial advice. Nothing here excludes liability or consumer rights that applicable law does not allow to be excluded."
-    },
-    {
-      "id": "changes-and-privacy",
-      "title": "Changes and related policies",
-      "body": "Features and these terms may be updated as the site develops; continued use after a posted change means the revised terms apply to later use. Personal-data handling is described in the [privacy policy](/privacy/). Questions can be sent through the [contact page](/contact/)."
+      "id": "changes-and-contact",
+      "title": "Changes and contact",
+      "body": "We may update these terms when the site changes. The date or content on this page shows the current rules. You can try the [reading level checker](/reading-level-checker/) or [Flesch calculator](/flesch-kincaid-calculator/) under them at any time. Questions belong in our [contact form](/contact/)."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "Terms of Use",
-    "url": "https://readability-checker.com/terms/",
+    "description": "Terms of use for Readability Checker.",
+    "mainEntityOfPage": "https://readability-checker.com/terms/",
     "author": {
       "@type": "Organization",
       "name": "Readability Checker"

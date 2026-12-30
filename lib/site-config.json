@@ -9,8 +9,8 @@
     {
       "path": "/",
       "contentKey": "home",
-      "title": "Readability Checker: Free Flesch & Grade Level Tool",
-      "description": "Free readability checker that runs in your browser. Paste text to get Flesch Reading Ease, grade level, counts, hard-sentence hints and TXT/CSV exports.",
+      "title": "Readability Checker - Free Flesch & Grade Level Tool",
+      "description": "Free readability checker for Flesch Reading Ease, Flesch-Kincaid Grade Level, word and syllable counts, hard sentences, and TXT or CSV export.",
       "index": true,
       "canonical": "/",
       "navLabel": "Checker",
@@ -22,7 +22,7 @@
       "compositionIdOrTemplateFamily": "route:/",
       "coverageMode": "direct_screen",
       "representativeScreenId": null,
-      "designIrHash": "43ee8da69e4b38021b503abac1e81471ca68a16a8da71ec3de70b07d43ef6e62",
+      "designIrHash": "0d8892e5811b5918b31100ac56393bc45556173d0c8ddb5d653f6953f42f5d30",
       "requiredStates": [
         "empty",
         "selected_or_uploaded",
@@ -40,15 +40,15 @@
         "download",
         "replace_or_reset"
       ],
-      "copyContractRef": "copy:e86b9cbcdff85151b09c0ef135ef4b09a18d09933fc44ed26ba97cd3d0fc01f9",
+      "copyContractRef": "copy:485ff1872e72a7a804710f25cec0529e8007141000eb77203b90fc9bef343695",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-29"
+      "lastModified": "2026-12-30"
     },
     {
       "path": "/reading-level-checker/",
       "contentKey": "reading-level-checker",
-      "title": "Readability Checker: Reading Level Checker for US Grade",
-      "description": "Use Readability Checker as a free reading level checker for US grade level, Flesch Reading Ease, reading time and sentence-by-sentence editing hints.",
+      "title": "Readability Checker - Reading Level Checker for US Grades",
+      "description": "Check the US grade level of your text with Flesch-Kincaid, reading time and hard-sentence hints. Free, private and local, with TXT and CSV export.",
       "index": true,
       "canonical": "/reading-level-checker/",
       "navLabel": "Reading Level",
@@ -60,7 +60,7 @@
       "compositionIdOrTemplateFamily": "route:/reading-level-checker/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "f93c1de77b86b524f3a2f4c1540a9a05c6e5e17e427c60185c72f4c17b51b27f",
+      "designIrHash": "72e8ad8c0d1cc7cf4f9656cc0b24edfefd44ad32d646b0494a9f277906187b6d",
       "requiredStates": [
         "ready"
       ],
@@ -68,15 +68,15 @@
         "navigate_context",
         "follow_contextual_cta"
       ],
-      "copyContractRef": "copy:d701683a2037932d189c5b20967e07977d25d16cfc81934e2af9225951f6fb7b",
+      "copyContractRef": "copy:fc437f27ba212e56b6d0c4780e0b82d2c0e23f21d39a58436d155bb5136ab19b",
       "verdict": "not_applicable",
       "lastModified": "2026-12-30"
     },
     {
       "path": "/flesch-kincaid-calculator/",
       "contentKey": "flesch-kincaid-calculator",
-      "title": "Readability Checker: Flesch Kincaid Calculator",
-      "description": "Free Flesch Kincaid calculator for Flesch Reading Ease and Grade Level from text or manual counts, with visible constants, checked arithmetic and syllable notes.",
+      "title": "Flesch Kincaid Calculator - Readability Checker",
+      "description": "Use this free Flesch Kincaid calculator to compute Flesch Reading Ease and Grade Level with visible constants, step-by-step arithmetic and syllable checks.",
       "index": true,
       "canonical": "/flesch-kincaid-calculator/",
       "navLabel": "Flesch Calculator",
@@ -88,7 +88,7 @@
       "compositionIdOrTemplateFamily": "route:/flesch-kincaid-calculator/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "0eca5acc08e2e3e197c79f53d6d37e79691f37d7f00868d58862332baad4d9a4",
+      "designIrHash": "b2b1df1b0411e3dc803a3751c055d749c7874129252ed7968bba2c3cbbc149f6",
       "requiredStates": [
         "ready"
       ],
@@ -96,15 +96,15 @@
         "navigate_context",
         "follow_contextual_cta"
       ],
-      "copyContractRef": "copy:b397b4a015bd38a50dcac13bd7bcd355d8e15670d51cd7469bc857dd84141251",
+      "copyContractRef": "copy:b71242086e1c83001e40b26dfb2866401347ad26cd97231ba31388a83b534ce0",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-29"
+      "lastModified": "2026-12-30"
     },
     {
       "path": "/privacy/",
       "contentKey": "privacy",
-      "title": "Readability Checker Privacy Policy",
-      "description": "Readability Checker processes editor text in your browser. Learn what is never stored, how contact messages are handled, and how to request deletion.",
+      "title": "Privacy Policy - Readability Checker",
+      "description": "Readability Checker runs in your browser and never uploads or stores your text. Read how we handle contact messages, security logs, and cookies.",
       "index": true,
       "canonical": "/privacy/",
       "navLabel": "Privacy",
@@ -116,7 +116,7 @@
       "compositionIdOrTemplateFamily": "route:/privacy/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "16fc6781df46534dfb8bfcce31f3b80830bb2125af27c9c3c4e6c3fdc6be5649",
+      "designIrHash": "4c5eb9cdc5590e640e2ac6e9ab2fa47066a3cd57dcf4aa4e1808b19920e03ea1",
       "requiredStates": [
         "ready"
       ],
@@ -124,15 +124,15 @@
         "navigate_document",
         "return_to_product"
       ],
-      "copyContractRef": "copy:3f14070e1bde6a613ceff3ba89cfecdcb73c9526d2eb77398fd860d08def3ab8",
+      "copyContractRef": "copy:9d9e9bd101f3b987adbd9b36475c5288d180a21c059cf59572decae94651666e",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-29"
+      "lastModified": "2026-12-30"
     },
     {
       "path": "/terms/",
       "contentKey": "terms",
-      "title": "Readability Checker Terms of Use",
-      "description": "Readability Checker terms covering fair use, estimate limits, ownership of your writing, liability boundaries and changes to the free browser tool.",
+      "title": "Terms of Use - Readability Checker",
+      "description": "The terms of use for Readability Checker cover acceptable use, what Flesch and grade scores mean, service limits, and how to reach us.",
       "index": true,
       "canonical": "/terms/",
       "navLabel": "Terms",
@@ -144,7 +144,7 @@
       "compositionIdOrTemplateFamily": "route:/terms/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "c2c287ed664827d297e8c6f3a1a354266350815ad5609086161720c51c962db0",
+      "designIrHash": "319f82d047941a54f9906e8c532d26006c1ad2c5aaea86e843fffc304e285206",
       "requiredStates": [
         "ready"
       ],
@@ -152,26 +152,26 @@
         "navigate_document",
         "return_to_product"
       ],
-      "copyContractRef": "copy:4d971cc9915aaac02e39623dc2b170bc052f20a25b712aa92f476208a3687bd0",
+      "copyContractRef": "copy:5d72ab564f5ab0150a1e6316768179f74a6141043711a116f7e6e1135545f041",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-29"
+      "lastModified": "2026-12-30"
     },
     {
       "path": "/contact/",
       "contentKey": "contact",
-      "title": "Readability Checker Contact",
-      "description": "Contact Readability Checker through the message form for a score question, a feature request, general site feedback, privacy help or a deletion request.",
-      "index": false,
+      "title": "Contact - Readability Checker",
+      "description": "Contact Readability Checker through the message form on this page. Report a score that looks wrong, suggest a feature, or ask a privacy question.",
+      "index": true,
       "canonical": "/contact/",
-      "navLabel": "Readability Checker Contact",
+      "navLabel": "Contact - Readability Checker",
       "routeArchetype": "article_guide",
-      "indexPolicy": "noindex",
+      "indexPolicy": "index",
       "publicExposure": true,
       "routeCompositionRequired": true,
       "compositionIdOrTemplateFamily": "route:/contact/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "75a4f142d368abcc92d9b162b7b57d24cf0a5c4868c36107b08a38fa0af77102",
+      "designIrHash": "5358c8a35a6137b8ae730735ac5c23396c9474a68bc3e92ab4d53a3de754d664",
       "requiredStates": [
         "ready"
       ],
@@ -179,26 +179,26 @@
         "navigate_context",
         "follow_contextual_cta"
       ],
-      "copyContractRef": "copy:5c8b503737fcd116c3ba4ea88a4fd63cea48f057c8e7f5fa6dbc191687bb8119",
+      "copyContractRef": "copy:c875954d8d8e3e9a3040c1d4fd4d61d6757aa6f0cc008c2b964e64b009ffc167",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-29"
+      "lastModified": "2026-12-30"
     },
     {
       "path": "/cookies/",
       "contentKey": "cookies",
-      "title": "Readability Checker Cookie Policy",
-      "description": "Readability Checker does not need cookies for its core checker and never stores your editor text in cookies. Learn about essential cookies and browser controls.",
-      "index": false,
+      "title": "Cookie Policy - Readability Checker",
+      "description": "Readability Checker uses no advertising or tracking cookies and never replays your editing. Learn how cookies and browser controls work here.",
+      "index": true,
       "canonical": "/cookies/",
-      "navLabel": "Readability Checker Cookie Policy",
+      "navLabel": "Cookie Policy - Readability Checker",
       "routeArchetype": "legal",
-      "indexPolicy": "noindex",
+      "indexPolicy": "index",
       "publicExposure": true,
       "routeCompositionRequired": true,
       "compositionIdOrTemplateFamily": "route:/cookies/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "001fd2840b3ee81ba5aef9dfbc155a74ca7b04d5d938c13e1dd4c956dce57e1a",
+      "designIrHash": "3371a7de13bf2855268df8bb1ca5b19441afbb5237f99df33b343613117bc95b",
       "requiredStates": [
         "ready"
       ],
@@ -206,9 +206,9 @@
         "navigate_document",
         "return_to_product"
       ],
-      "copyContractRef": "copy:f2132eac00ce5983fdea3d3361f789b191efdcca20d360227aa872d5f8f9fcaf",
+      "copyContractRef": "copy:60e187db4b8c892817c2acb0effefdcf160c3ae290dd21c81d4bf7ebd14d24a2",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-29"
+      "lastModified": "2026-12-30"
     }
   ],
   "nav": [
@@ -234,10 +234,10 @@
   ],
   "navMore": [],
   "design": {
-    "background": "#f3f7f5",
+    "background": "#f2f6f5",
     "surface": "#ffffff",
-    "text": "#16241f",
-    "accent": "#0f5c52",
+    "text": "#102b2e",
+    "accent": "#0b6b63",
     "font": "system-ui, sans-serif"
   },
   "visual": {
@@ -250,7 +250,11 @@
     "backgroundTexture": "",
     "dataDisplay": "",
     "iconLanguage": "",
-    "sectionSequence": [],
+    "sectionSequence": [
+      "tool",
+      "faq",
+      "tool"
+    ],
     "density": "comfortable",
     "motion": "subtle",
     "motionMotifs": [
@@ -258,24 +262,24 @@
       "",
       ""
     ],
-    "typeScale": 1.28,
+    "typeScale": 1.25,
     "headingWeight": 600,
     "headingCase": "none",
-    "contentMeasure": 68,
+    "contentMeasure": 72,
     "maxWidth": 1200,
     "colors": {
-      "background": "#f3f7f5",
+      "background": "#f2f6f5",
       "surface": "#ffffff",
-      "text": "#16241f",
-      "accent": "#0f5c52",
-      "secondary": "#dcebe6",
+      "text": "#102b2e",
+      "accent": "#0b6b63",
+      "secondary": "#d7eae6",
       "gradient": {
         "angle": 195,
-        "from": "#d8e4e1",
-        "to": "#afc9c4"
+        "from": "#d6e5e3",
+        "to": "#adccc9"
       },
-      "font": "'DM Sans', 'Helvetica Neue', Arial, sans-serif",
-      "headingFont": "'Newsreader', Georgia, serif"
+      "font": "\"Public Sans\", system-ui, sans-serif",
+      "headingFont": "\"IBM Plex Sans\", system-ui, sans-serif"
     },
     "variantDefaults": {
       "hero": "",
@@ -287,29 +291,29 @@
       "steps": "",
       "table": "",
       "faq": "",
-      "statusStrip": "",
       "actions": "",
-      "form": ""
+      "prose": "",
+      "notReady": "Not-ready (disabled) state of the Primary button: aria-disab"
     },
-    "aestheticDirection": "",
+    "aestheticDirection": "proof-bench teal",
     "customDialect": {
       "space": {
         "related": 1.05,
         "group": 1.1,
-        "section": 1.05
+        "section": 1.15
       },
       "displayFloorBoost": 1,
       "textureOpacity": 0,
       "motion": {
-        "duration": 0.5,
-        "distance": 0.5,
-        "ease": "cubic-bezier(0.2,0,0.2,1)"
+        "duration": 0.6,
+        "distance": 0.6,
+        "ease": "cubic-bezier(0.2,0,0,1)"
       }
     },
     "firstScreenBrief": "",
     "brandVoice": {
-      "headline": "A score you can check by hand.",
-      "lede": "Paste an English draft for Flesch scores, grade band and hardest-sentence fixes, then save a baseline and export proof after editing."
+      "headline": "A score you can check on paper.",
+      "lede": "Paste an English draft, see which sentences raise its grade, and export a report that matches the screen."
     },
     "signatureObject": "",
     "subjectInventory": []
@@ -319,305 +323,228 @@
       "type": "shell",
       "children": [
         {
-          "type": "nav",
-          "variant": "常规页眉：左端年级尺印记与 Readability Checker 字标，紧邻成组三链接 Checker、Reading"
+          "type": "nav"
         },
         {
           "type": "group",
-          "variant": "HeroTool 首屏舞台：冷调纸白底上只有一行紧凑左对齐 H1（Readability Checker）与横贯内容宽的",
+          "variant": "HeroTool 首屏舞台：#0B6B63 深青绿平涂场从页眉下连续铺到工作台与短答底部；内部只放一行白字 H1、横贯内",
           "children": [
             {
               "type": "hero",
-              "variant": "只有冻结 H1 Readability Checker 一行贴内容左缘；无导语、眉标、徽章、图片或按钮在 H1 与工具之",
+              "variant": "只渲染冻结 opening 的单行 H1 'Readability Checker'，白字 600，字号约 32px；不",
               "emphasis": "lead"
             },
             {
               "type": "tool",
-              "variant": "一整块纸白工作台（白底、2px 深青灰边、16px 圆角），内部 data-split：左半为空白的文稿 textare",
-              "source": "tool",
+              "variant": "横贯内容宽的白色 ToolFrame（2px #0B6B63 边、14px 圆角、24px 内边距、id=tool、da",
               "emphasis": "lead",
-              "collapse": "stack",
-              "capability": "readability-check"
-            },
-            {
-              "type": "statusStrip",
-              "variant": "贴工作台底边的单行 role=status 活文本，无胶囊框：空闲提示本地计算不上传，成功报分数与字数摘要或短稿警示，错"
+              "capability": "readability-workbench"
             },
             {
               "type": "prose",
-              "variant": "工作台正下方 ss-hero-intro：完整渲染冻结 opening 短答段（不含重复 H1），并接 brand_vo"
+              "variant": "HeroTool intro：在白色工作台正下方、仍在深青绿舞台内，左对齐行宽 72ch 完整渲染冻结 data-cop"
             }
           ]
         },
         {
-          "type": "row",
-          "variant": "参考对开页：左栏怎么算四步与右栏四档解释表共享上缘，段间靠留白分层次",
-          "children": [
-            {
-              "type": "steps",
-              "variant": "完整标题、导语与四个有序条目；普通阿拉伯数字与正文同字号用深青色，不补零、不加框，标题在上说明在下",
-              "source": "how-it-works",
-              "span": 5,
-              "collapse": "stack"
-            },
-            {
-              "type": "table",
-              "variant": "完整三列四行表格，表头下 2px 深青线，偶行浅青阶底，年级范围 tabular-nums；手机重排为带列名标签的行卡",
-              "source": "interpreting-scores",
-              "span": 7,
-              "mobilePresentation": "cards"
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "variant": "手算证明行：左栏文字交代手算例，右栏图版以代码几何展示四段标尺落点",
-          "children": [
-            {
-              "type": "prose",
-              "variant": "完整渲染标题与手算算术正文，关键分数用 tabular-nums，不在正文外再复述一遍数值",
-              "source": "worked-example",
-              "span": 5,
-              "collapse": "stack"
-            },
-            {
-              "type": "media",
-              "variant": "设置 /images/grade-band-tally.png 图版：栏宽白底无描边 12px 圆角，下配 14px 小",
-              "label": "Four grade bands with the worked example marked in band three",
-              "span": 7
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "variant": "改稿与边界并列：左为可执行的改稿习惯，右为落在浅青阶色带上的诚实局限",
+          "type": "group",
+          "variant": "首屏之后的阅读弧：在 #F2F6F5 冷青纸白底上按访客的追问顺序排布，统一共享左缘，用留白和 #D7EAE6 平涂色阶",
           "children": [
             {
               "type": "cards",
-              "variant": "四条无框题文行，标题 20px 在上、正文在下，共享左缘，不画小图标砖",
-              "source": "editing-habits",
-              "span": 6,
-              "collapse": "stack"
+              "variant": "渲染 #tool 说明节的标题、导语与 8 条题文项：无框无图标题文行，三列桌面排布（手机单列），标题 Public S",
+              "source": "tool"
             },
             {
-              "type": "cards",
-              "variant": "整组落在浅青 #DCEBE6 平涂色阶块上（12px 圆角内边距），四条无框题文行，无描边",
-              "source": "limitations",
-              "span": 6,
-              "collapse": "stack"
+              "type": "row",
+              "children": [
+                {
+                  "type": "steps",
+                  "variant": "完整渲染六步有序说明与其后的手算夹具表：步骤数字用正文同字号青绿普通数字（1–6，不补零不加圈），标题在上说明在下；夹具",
+                  "source": "how-it-works",
+                  "span": 7
+                },
+                {
+                  "type": "cards",
+                  "variant": "渲染四档解释节的标题、导语与 6 条题文项；顶部代码绘制一条四档分段色尺（Everyday reading 6.0 /",
+                  "source": "grade-bands",
+                  "span": 5
+                }
+              ]
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "steps",
+                  "variant": "渲染基线对比六步；第 5 步旁用代码绘制 120 词下 4 句到 8 句的差值小条（grade 16.76 → 7.96",
+                  "source": "worked-comparison",
+                  "span": 7
+                },
+                {
+                  "type": "media",
+                  "variant": "放置栏宽原创抽象图版 /images/sentence-length-rhythm.png，12px 圆角无描边，图注",
+                  "span": 5
+                }
+              ]
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "八条改写经验分两列无框题文行排布（手机单列），保留 Federal Plain Language Guidelines",
+                  "source": "editing-tips",
+                  "span": 6
+                },
+                {
+                  "type": "cards",
+                  "variant": "整组放在 #D7EAE6 平涂色阶带内（16px 圆角、24px 内边距），六条局限无框题文行两列排布，保留指向 Dig",
+                  "source": "limitations",
+                  "span": 6
+                }
+              ]
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "steps",
+                  "variant": "四步改稿例纵向排布；引号中的原句与改写句用 3px #0B6B63 左缘旗标强调，21→14 词与 10.5→7 平均句",
+                  "source": "editable-example",
+                  "span": 6
+                },
+                {
+                  "type": "cards",
+                  "variant": "六类使用人群排成两列无框题文行（手机单列），标题 20px 600、正文 17px，不戴图标砖。",
+                  "source": "audience-use-cases",
+                  "span": 6
+                }
+              ]
+            },
+            {
+              "type": "faq",
+              "variant": "完整渲染页面 data-copy='faq' 的 6 组问答为单列原生 details/summary：summary"
             }
           ]
-        },
-        {
-          "type": "cards",
-          "variant": "标题与导语下三条无框题文行排成三列（手机单列），同一承诺只在此讲一次",
-          "source": "privacy-and-files",
-          "collapse": "stack"
         },
         {
           "type": "actions",
-          "variant": "深青 #0F5C52 平涂收尾带横贯内容宽（16px 圆角），右端带四段标尺端点几何，只放一条带下划线的浅色工具动词链接",
-          "label": "Run the check"
+          "variant": "全页唯一收尾带：#102B2E 深墨平涂块（14px 圆角、28px 内边距）横贯内容宽，内放一句简短回到工具的引导与唯"
         },
         {
-          "type": "footer",
-          "variant": "纸白底页脚：左列印记、字标与 footer_note，右列 Tool 与 Trust 两组链接，覆盖全部七个公开路由"
+          "type": "footer"
         }
       ]
     }
   },
   "routeCompositions": {
-    "/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav",
-            "variant": "常规左中右页眉：印记与字标居左，三个工具链接成组紧随，右端安静回 #tool 动作"
-          },
-          {
-            "type": "group",
-            "variant": "HeroTool 首屏舞台，H1、整宽工作台、台底活状态与工具下短答依次排列",
-            "children": [
-              {
-                "type": "hero",
-                "variant": "一行冻结 H1 Readability Checker，无导语眉标图片",
-                "emphasis": "lead"
-              },
-              {
-                "type": "tool",
-                "variant": "整宽白纸工作台：左空白编辑器与导入/示例，右深青读数板带两项大分数、四段标尺游标、代入算式、难句定位、基线差值与两个导出",
-                "source": "tool",
-                "emphasis": "lead",
-                "collapse": "stack",
-                "capability": "readability-check"
-              },
-              {
-                "type": "statusStrip",
-                "variant": "贴台底 role=status 单行状态"
-              },
-              {
-                "type": "prose",
-                "variant": "工具正下方冻结 opening 短答段与品牌 headline/lede"
-              }
-            ]
-          },
-          {
-            "type": "row",
-            "children": [
-              {
-                "type": "steps",
-                "variant": "四步普通数字题文行",
-                "source": "how-it-works",
-                "span": 5,
-                "collapse": "stack"
-              },
-              {
-                "type": "table",
-                "variant": "四档三列表格，手机转带标签行卡",
-                "source": "interpreting-scores",
-                "span": 7,
-                "mobilePresentation": "cards"
-              }
-            ]
-          },
-          {
-            "type": "row",
-            "children": [
-              {
-                "type": "prose",
-                "variant": "手算例正文",
-                "source": "worked-example",
-                "span": 5,
-                "collapse": "stack"
-              },
-              {
-                "type": "media",
-                "variant": "四段年级标尺图版 /images/grade-band-tally.png，栏宽无框配小字图注",
-                "label": "Grade bands figure",
-                "span": 7
-              }
-            ]
-          },
-          {
-            "type": "row",
-            "children": [
-              {
-                "type": "cards",
-                "variant": "四条无框题文行",
-                "source": "editing-habits",
-                "span": 6,
-                "collapse": "stack"
-              },
-              {
-                "type": "cards",
-                "variant": "浅青阶色带上的四条无框边界行",
-                "source": "limitations",
-                "span": 6,
-                "collapse": "stack"
-              }
-            ]
-          },
-          {
-            "type": "cards",
-            "variant": "三条无框题文行",
-            "source": "privacy-and-files",
-            "collapse": "stack"
-          },
-          {
-            "type": "actions",
-            "variant": "深青收尾带内唯一一条带下划线的浅色动词链接 Run the check 指向 #tool",
-            "label": "Run the check"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
     "/reading-level-checker/": {
       "root": {
         "type": "shell",
         "children": [
           {
-            "type": "nav",
-            "variant": "与首页完全相同的页眉壳"
+            "type": "nav"
           },
           {
-            "type": "stack",
-            "variant": "HeroTool 首屏舞台：一行冻结 H1 Reading Level Checker for US Grade Lev",
+            "type": "group",
+            "variant": "与首页同一 #0B6B63 HeroTool 舞台和白色 ToolFrame（id=tool）：只有冻结 H1 'Rea",
             "children": [
               {
                 "type": "hero",
-                "variant": "只放冻结 H1 Reading Level Checker for US Grade Levels 一行，不放导语与徽章",
-                "emphasis": "lead"
+                "variant": "只渲染冻结 H1 'Reading Level Checker'（单行白字）。"
               },
               {
                 "type": "tool",
-                "variant": "与首页同一引擎同一控件族的宽工作台，预设突出 Flesch-Kincaid Grade Level 大读数与四档年级标尺",
-                "source": "tool",
+                "variant": "复用首页工作台控件家族与边框圆角，但结果轨把 US grade number 与四档 Band 标签设为最大读数，FRE",
                 "emphasis": "lead",
-                "collapse": "stack",
-                "capability": "reading-level-check"
+                "capability": "reading-level-checker"
               },
               {
                 "type": "prose",
-                "variant": "工具正下方渲染冻结 opening 的说明短答（H1 不重复，primary CTA 锚点指到本页 #tool）"
+                "variant": "HeroTool intro：工具正下方完整渲染冻结 opening 短答段（白字，≤72ch），不重复本页 CTA 链"
               }
             ]
           },
           {
-            "type": "row",
-            "children": [
-              {
-                "type": "cards",
-                "variant": "四个年级档位的题文行，档位名用深青 20px 标题，含义在下",
-                "source": "grade-bands",
-                "span": 6,
-                "collapse": "stack"
-              },
-              {
-                "type": "prose",
-                "variant": "年级手算例说明正文，68 字符行宽",
-                "source": "worked-example",
-                "span": 6,
-                "collapse": "stack"
-              }
-            ]
+            "type": "cards",
+            "variant": "渲染工具说明节三步与两条要点，采用无框题文行，说明本页与首页同一引擎但先看年级与先改哪句。",
+            "source": "tool"
+          },
+          {
+            "type": "steps",
+            "variant": "四步说明在上、冻结算术对照表在下（表头 2px 墨色线、偶行 #E6F0EE、数字 tabular-nums），完整保留",
+            "source": "worked-example"
+          },
+          {
+            "type": "table",
+            "variant": "真实三列四档表，上方代码绘制同比例四档色尺；表格 caption 全宽，手机重排为带 Band / Flesch-Kin",
+            "source": "grade-bands"
           },
           {
             "type": "row",
             "children": [
               {
                 "type": "steps",
-                "variant": "三条改难句步骤，普通数字深青、标题在上说明在下",
-                "source": "editing-hardest-sentences",
-                "span": 7,
-                "collapse": "stack"
+                "variant": "三条计数与阅读时长说明，普通青绿数字序号，标题在上正文在下。",
+                "source": "counts-and-time",
+                "span": 6
               },
               {
+                "type": "steps",
+                "variant": "四条难句修改原则，配代码绘制的长句切分为两句的示意短条（纯几何、无虚构分数）。",
+                "source": "hard-sentences",
+                "span": 6
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
                 "type": "cards",
-                "variant": "浅青阶平涂色带上的排错与边界题文行",
-                "source": "limits-and-troubleshooting",
-                "span": 5,
-                "collapse": "stack"
+                "variant": "四档边界/标点边界说明排成无框题文行两列（手机单列）。",
+                "source": "edge-cases",
+                "span": 6
+              },
+              {
+                "type": "steps",
+                "variant": "四步基线与导出说明，旁边以一行简洁差值示例样式展示 grade delta 与 word delta 如何一起看（取自本",
+                "source": "before-after-export",
+                "span": 6
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "整组落在 #D7EAE6 平涂色阶带上（16px 圆角、内边距），作为诚实边界与隐私块。",
+            "children": [
+              {
+                "type": "steps",
+                "variant": "三条局限题文行，墨色文字，无警示框堆砌。",
+                "source": "limitations",
+                "span": 6
+              },
+              {
+                "type": "steps",
+                "variant": "两条本地隐私要点与内链，完整保留链接。",
+                "source": "privacy",
+                "span": 6
               }
             ]
           },
           {
             "type": "faq",
-            "variant": "单列原生 details 折叠问答，无卡片框无分割线，问题 20px，点击区 ≥44px，置于收尾动作之前",
+            "variant": "先渲染 #faq 节标题与导语，再把 data-copy='faq' 的 6 组问答渲染为单列原生 details/su",
             "source": "faq"
           },
           {
             "type": "actions",
-            "variant": "深青平涂收尾带，完整保留 closing-tool 冻结标题与正文，唯一带下划线的浅色工具动词链接 'Check my",
-            "source": "closing-tool",
-            "label": "Check my text now"
+            "variant": "收尾带 #102B2E 深墨平涂（圆角 14px、内边距 28px）：渲染冻结标题 'Ready to check yo",
+            "source": "try-your-draft"
           },
           {
-            "type": "footer",
-            "variant": "与首页相同页脚"
+            "type": "footer"
           }
         ]
       }
@@ -627,70 +554,95 @@
         "type": "shell",
         "children": [
           {
-            "type": "nav",
-            "variant": "与首页完全相同的页眉壳"
+            "type": "nav"
           },
           {
             "type": "group",
-            "variant": "HeroTool 首屏舞台：一行冻结 H1、整宽双模式计算台与台底短答",
+            "variant": "同一 #0B6B63 HeroTool 舞台与白色 ToolFrame（id=tool），H1 只放一行冻结题名。",
             "children": [
               {
                 "type": "hero",
-                "variant": "只放冻结 H1 Flesch Calculator for Flesch-Kincaid Ease and Grade，",
-                "emphasis": "lead"
+                "variant": "只渲染冻结 H1 'Flesch Calculator for Flesch Kincaid Scores'（单行白字，"
               },
               {
                 "type": "tool",
-                "variant": "同一宽工作台族，预设文本/手动计数切换：默认文本输入框空白，More options 或安静切换展开 Words、Sen",
-                "source": "tool",
+                "variant": "计算工作台：左侧粘贴 textarea 与 Import TXT，右侧常显三枚并排手动计数输入（Word count /",
                 "emphasis": "lead",
-                "collapse": "stack",
                 "capability": "flesch-kincaid-calculator"
               },
               {
                 "type": "prose",
-                "variant": "工具正下方冻结 opening 说明短答（H1 不重复，页内链接指向 #tool）"
+                "variant": "工具正下方完整渲染冻结 opening 短答段（白字 ≤72ch）。"
               }
             ]
+          },
+          {
+            "type": "cards",
+            "variant": "工具说明节的三步与四要点排成无框题文行，链接保留。",
+            "source": "tool"
+          },
+          {
+            "type": "steps",
+            "variant": "渲染常量节五步与四个术语项；两条公式用大一号墨色 IBM Plex Mono 平涂色阶块单独陈列（背景 #FFFFFF、",
+            "source": "constants"
+          },
+          {
+            "type": "steps",
+            "variant": "七步手算算例纵向可读排布，右侧或下方配代码绘制的两行算式代入树（纯文字排版节点，不是图片），完整保留 20.3、126.",
+            "source": "worked-example"
           },
           {
             "type": "row",
             "children": [
               {
-                "type": "cards",
-                "variant": "两条公式常量题文行，常数以 tabular-nums 大一号深青字呈现，下接常数说明",
-                "source": "constants",
-                "span": 6,
-                "collapse": "stack"
+                "type": "steps",
+                "variant": "五条音节估算说明，标题在上正文在下。",
+                "source": "syllable-estimation",
+                "span": 6
               },
               {
-                "type": "prose",
-                "variant": "100/5/150 手算核对正文，算式分步成行、不堆长段",
-                "source": "worked-example",
-                "span": 6,
-                "collapse": "stack"
+                "type": "steps",
+                "variant": "五条分词约定说明，与左栏共享顶缘和序号样式。",
+                "source": "counting-conventions",
+                "span": 6
               }
             ]
           },
           {
-            "type": "prose",
-            "variant": "音节估算规则正文，左侧正文 68 字符宽，旁边留一条代码绘制的音节计数小刻度示意（非图片文件）",
-            "source": "syllable-estimation"
+            "type": "row",
+            "variant": "整组放在 #D7EAE6 平涂色阶带上，边界与改写各说一次。",
+            "children": [
+              {
+                "type": "steps",
+                "variant": "五条排障说明，保留本页原文链接。",
+                "source": "limits-and-troubleshooting",
+                "span": 6
+              },
+              {
+                "type": "steps",
+                "variant": "四条改写比例说明，指向首页对比页的链接保留。",
+                "source": "editing-for-clarity",
+                "span": 6
+              }
+            ]
+          },
+          {
+            "type": "steps",
+            "variant": "手数 12 词小段的四步完整渲染；用代码绘制的 12 格音节小方格标出 W=12、Y=12，结果 116.145 与 -",
+            "source": "hand-counting"
           },
           {
             "type": "faq",
-            "variant": "单列原生 details 折叠问答，无框无底线，问题 20px，点击区 ≥44px",
+            "variant": "渲染 #faq 标题、导语和 data-copy='faq' 六组问答，单列原生 details/summary，样式与",
             "source": "faq"
           },
           {
             "type": "actions",
-            "variant": "深青平涂收尾带承载冻结标题与段落，唯一带下划线的浅色工具动词链接 'Calculate my Flesch scores",
-            "source": "calculate-your-scores",
-            "label": "Calculate my Flesch scores"
+            "variant": "深墨 #102B2E 收尾带：渲染冻结标题与段落，放唯一一条浅青下划线动作链接 'Calculate my Flesch",
+            "source": "try-your-own-text"
           },
           {
-            "type": "footer",
-            "variant": "与首页相同页脚"
+            "type": "footer"
           }
         ]
       }
@@ -703,40 +655,34 @@
             "type": "nav"
           },
           {
-            "type": "hero",
-            "variant": "纸白场上紧凑页题：只一行 Newsreader 页标题 Privacy Policy，下接一句说明页用途的冻结导语（无眉"
-          },
-          {
-            "type": "row",
-            "variant": "法律文档阅读结构：左为吸顶页内目录窄栏，右为 68 字符行宽正文组",
+            "type": "group",
+            "variant": "轻量文档页头：不用深青整屏舞台，只用 #F2F6F5 底与左对齐文档标题区，行宽 68ch。",
             "children": [
               {
-                "type": "group",
-                "span": 9,
-                "children": [
-                  {
-                    "type": "prose",
-                    "variant": "完整标题与段落，68 字符行宽，行高 1.65",
-                    "source": "editor-text"
-                  },
-                  {
-                    "type": "prose",
-                    "variant": "完整标题与段落，段距半行到一行",
-                    "source": "contact-records"
-                  },
-                  {
-                    "type": "prose",
-                    "variant": "完整标题与段落",
-                    "source": "retention-rights"
-                  },
-                  {
-                    "type": "prose",
-                    "variant": "完整标题与段落，文内联系链接指 /contact/",
-                    "source": "technical-and-policy"
-                  }
-                ]
+                "type": "hero",
+                "variant": "渲染冻结 H1 'Privacy'（或冻结 h1 原文）与 opening heroText 段，下方保留指向首页工具的"
               }
             ]
+          },
+          {
+            "type": "prose",
+            "variant": "法律正文统一 17px/1.7、行宽 70ch、段间距至少 0.8 行，节标题 IBM Plex Sans 600 26",
+            "source": "what-we-handle"
+          },
+          {
+            "type": "prose",
+            "variant": "放在 #D7EAE6 平涂色阶带中的本地处理说明（16px 圆角、24px 内边距），让零上传承诺一眼可定位。",
+            "source": "local-processing"
+          },
+          {
+            "type": "prose",
+            "variant": "无框正文节，保留内链。",
+            "source": "cookies-and-sessions"
+          },
+          {
+            "type": "prose",
+            "variant": "无框正文节，保留联系页内链；页尾由 footer 提供全站导航，不另加卡片式 CTA。",
+            "source": "your-choices"
           },
           {
             "type": "footer"
@@ -752,33 +698,34 @@
             "type": "nav"
           },
           {
-            "type": "hero",
-            "variant": "纸白场上紧凑页题：一行 Terms of Use 页标题与简短导语"
+            "type": "group",
+            "variant": "轻量文档页头，与隐私、Cookie 页完全同一模板。",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "渲染冻结 H1 与 opening heroText 正文段落（链接用 inline 链接样式）。"
+              }
+            ]
           },
           {
             "type": "prose",
-            "variant": "居中的 68 字符阅读栏，完整标题与段落",
+            "variant": "17px/1.7 正文，行宽 70ch，段落与列表有清晰间距。",
             "source": "acceptable-use"
           },
           {
             "type": "prose",
-            "variant": "放在浅青 #DCEBE6 平涂色阶带上的完整标题与段落，突出分数只是估算的边界，色块内边距充足",
+            "variant": "放在 #D7EAE6 色阶带中的分数限制说明，强调估算属性，不重复其他节。",
             "source": "score-limits"
           },
           {
             "type": "prose",
-            "variant": "与首段同一左缘的阅读栏",
-            "source": "ownership"
+            "variant": "无框正文节。",
+            "source": "service-and-liability"
           },
           {
             "type": "prose",
-            "variant": "与首段同一左缘的阅读栏，段落分行舒展",
-            "source": "warranty-liability"
-          },
-          {
-            "type": "prose",
-            "variant": "与首段同一左缘的阅读栏，保留指向隐私与联系页的原文链接",
-            "source": "changes-and-privacy"
+            "variant": "无框正文节，保留联系页链接。",
+            "source": "changes-and-contact"
           },
           {
             "type": "footer"
@@ -794,29 +741,16 @@
             "type": "nav"
           },
           {
-            "type": "hero",
-            "variant": "紧凑联系页题带：一行与导航同义的页标题和一句可联系到的说明"
-          },
-          {
-            "type": "row",
-            "variant": "上半屏即见联系动作：左为工作表单，右为写什么与附什么两组指引，组距清晰",
+            "type": "group",
+            "variant": "联系页开场：白/浅青底左对齐标题区，紧跟可见的真实联系表单，不让访客先读长文。",
             "children": [
               {
-                "type": "group",
-                "span": 5,
-                "collapse": "stack",
-                "children": [
-                  {
-                    "type": "prose",
-                    "variant": "写什么说明正文",
-                    "source": "what-to-write"
-                  },
-                  {
-                    "type": "prose",
-                    "variant": "建议附带信息题文行",
-                    "source": "what-to-include"
-                  }
-                ]
+                "type": "hero",
+                "variant": "渲染冻结 H1 'Contact' 与 opening 正文段；opening 里的 'Open the checker"
+              },
+              {
+                "type": "actions",
+                "variant": "表单内的 Primary button（primary button）提交控件：visible label 'Send"
               }
             ]
           },
@@ -824,18 +758,16 @@
             "type": "row",
             "children": [
               {
-                "type": "prose",
-                "variant": "超出支持范围说明",
-                "source": "outside-scope",
-                "span": 6,
-                "collapse": "stack"
+                "type": "cards",
+                "variant": "三条建议内容排成无框题文行，桌面三行（不与表单并排挤压表单），保留计算器内链。",
+                "source": "what-to-include",
+                "span": 7
               },
               {
                 "type": "prose",
-                "variant": "回复预期说明，不再重复上面的字段清单或状态行",
-                "source": "response-expectations",
-                "span": 6,
-                "collapse": "stack"
+                "variant": "落在 #D7EAE6 平涂色阶带上的边界说明（12px 圆角、24px 内边距），完整保留隐私政策链接。",
+                "source": "limits-and-expectations",
+                "span": 5
               }
             ]
           },
@@ -853,23 +785,144 @@
             "type": "nav"
           },
           {
-            "type": "hero",
-            "variant": "纸白场紧凑 Cookie Policy 页题与一句核心结论：核心检查器不需要 Cookie"
+            "type": "group",
+            "variant": "轻量文档页头，与隐私、条款页一致。",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "渲染冻结 H1 与 opening heroText 段（含隐私政策内链）。"
+              }
+            ]
           },
           {
             "type": "prose",
-            "variant": "68 字符行宽完整正文，核心检查器不用 Cookie 的结论在首段直说",
-            "source": "core-checker"
+            "variant": "标题加导语加两条题文项，17px/1.7 正文、行宽 70ch。",
+            "source": "what-sets-cookies"
           },
           {
             "type": "prose",
-            "variant": "与上段同一左缘的完整正文",
-            "source": "necessary-cookies"
+            "variant": "放在 #D7EAE6 色阶带上的本地工作与浏览器控制说明，保留首页与联系页内链。",
+            "source": "local-work-and-controls"
           },
           {
-            "type": "prose",
-            "variant": "放在浅青阶色带上的完整标题与段落，说明浏览器清理与拦截方式，内链 /privacy/ 与 /contact/",
-            "source": "browser-controls"
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "group",
+            "variant": "HeroTool 首屏舞台：#0B6B63 深青绿平涂场从页眉下连续铺到工作台与短答底部；内部只放一行白字 H1、横贯内",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "只渲染冻结 opening 的单行 H1 'Readability Checker'，白字 600，字号约 32px；不",
+                "emphasis": "lead"
+              },
+              {
+                "type": "tool",
+                "variant": "横贯内容宽的白色 ToolFrame（2px #0B6B63 边、14px 圆角、24px 内边距、id=tool、da",
+                "emphasis": "lead",
+                "capability": "readability-workbench"
+              },
+              {
+                "type": "prose",
+                "variant": "HeroTool intro：在白色工作台正下方、仍在深青绿舞台内，左对齐行宽 72ch 完整渲染冻结 data-cop"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "variant": "首屏之后的阅读弧：在 #F2F6F5 冷青纸白底上按访客的追问顺序排布，统一共享左缘，用留白和 #D7EAE6 平涂色阶",
+            "children": [
+              {
+                "type": "cards",
+                "variant": "渲染 #tool 说明节的标题、导语与 8 条题文项：无框无图标题文行，三列桌面排布（手机单列），标题 Public S",
+                "source": "tool"
+              },
+              {
+                "type": "row",
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "完整渲染六步有序说明与其后的手算夹具表：步骤数字用正文同字号青绿普通数字（1–6，不补零不加圈），标题在上说明在下；夹具",
+                    "source": "how-it-works",
+                    "span": 7
+                  },
+                  {
+                    "type": "cards",
+                    "variant": "渲染四档解释节的标题、导语与 6 条题文项；顶部代码绘制一条四档分段色尺（Everyday reading 6.0 /",
+                    "source": "grade-bands",
+                    "span": 5
+                  }
+                ]
+              },
+              {
+                "type": "row",
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "渲染基线对比六步；第 5 步旁用代码绘制 120 词下 4 句到 8 句的差值小条（grade 16.76 → 7.96",
+                    "source": "worked-comparison",
+                    "span": 7
+                  },
+                  {
+                    "type": "media",
+                    "variant": "放置栏宽原创抽象图版 /images/sentence-length-rhythm.png，12px 圆角无描边，图注",
+                    "span": 5
+                  }
+                ]
+              },
+              {
+                "type": "row",
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "八条改写经验分两列无框题文行排布（手机单列），保留 Federal Plain Language Guidelines",
+                    "source": "editing-tips",
+                    "span": 6
+                  },
+                  {
+                    "type": "cards",
+                    "variant": "整组放在 #D7EAE6 平涂色阶带内（16px 圆角、24px 内边距），六条局限无框题文行两列排布，保留指向 Dig",
+                    "source": "limitations",
+                    "span": 6
+                  }
+                ]
+              },
+              {
+                "type": "row",
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "四步改稿例纵向排布；引号中的原句与改写句用 3px #0B6B63 左缘旗标强调，21→14 词与 10.5→7 平均句",
+                    "source": "editable-example",
+                    "span": 6
+                  },
+                  {
+                    "type": "cards",
+                    "variant": "六类使用人群排成两列无框题文行（手机单列），标题 20px 600、正文 17px，不戴图标砖。",
+                    "source": "audience-use-cases",
+                    "span": 6
+                  }
+                ]
+              },
+              {
+                "type": "faq",
+                "variant": "完整渲染页面 data-copy='faq' 的 6 组问答为单列原生 details/summary：summary"
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "variant": "全页唯一收尾带：#102B2E 深墨平涂块（14px 圆角、28px 内边距）横贯内容宽，内放一句简短回到工具的引导与唯"
           },
           {
             "type": "footer"
@@ -881,133 +934,117 @@
   "capabilities": [],
   "toolSpecs": [
     {
-      "id": "readability-check",
+      "id": "readability-workbench",
       "title": "Readability Checker",
       "jtbd": "From pasted/imported English text (TXT =1 MB), compute locally Flesch Reading Ease and Flesch-Kincaid Grade, word/sentence/syllable counts, reading time, grade band, hard-sentence flags with hints, baseline deltas, and TXT/CSV exports.",
       "inputs": [
         {
-          "id": "source",
+          "id": "text",
           "kind": "text",
-          "label": "Draft text",
-          "placeholder": "Paste your own draft here…",
+          "label": "Paste English text",
+          "help": "Plain English text. Starts empty; changes after scoring clear the old result and disable exports until checked again.",
+          "placeholder": "Paste English text here",
           "multiline": true,
           "typical": {
             "kind": "text",
-            "profile": "an English article, policy notice or client memo of 100–800 words pasted from a document or email"
+            "profile": "300-2,000 words of English prose from an article, policy notice or client draft"
           }
         },
         {
           "id": "file",
           "kind": "file",
-          "label": "Import TXT file",
+          "label": "Import TXT",
+          "help": "Reads a UTF-8 plain text file up to 1 MB into the editor locally; never uploads it.",
           "required": true,
           "typical": {
             "kind": "document",
-            "profile": "a plain-text UTF-8 .txt draft under 1 MB"
+            "profile": "UTF-8 .txt document up to 1 MB of English prose"
           }
-        },
-        {
-          "id": "words",
-          "kind": "number",
-          "label": "Words"
-        },
-        {
-          "id": "sentences",
-          "kind": "number",
-          "label": "Sentences"
-        },
-        {
-          "id": "syllables",
-          "kind": "number",
-          "label": "Syllables"
         }
       ],
       "output": {
-        "label": "Flesch scores, grade band, sentence flags and exportable report",
-        "description": "Result root carries [data-tool-output] and data-state (idle|working|success|error). Formula: FRE = 206.835 - 1.015*(W/S) - 84.6*(Y/W); FK = 0.39*(W/S) + 11.8*(Y/W) - 15.59. Score cards show FRE and FK"
+        "label": "Flesch scores, grade band and revision report",
+        "description": "Deterministic local engine. Tokenization ignores bullet glyphs, keeps contractions (don't, it's) as one word, keeps decimals (3.14) and common abbreviations (Dr., e.g.) from creating false sentence br"
       },
       "acceptance": [
         {
-          "id": "fixture-100-5-150",
+          "id": "exact-hand-ratios-text",
           "given": {
-            "source": "The library board met on Tuesday to review the new reading room policy for all local branches across the county. Visitors can borrow up to ten books at one time and return them to any branch desk without a fee. Staff at the front desk can answer questions about overdue notices and printing credits during regular opening hours every week. Hard sentences often hide a plain request inside extra clauses that make readers stop and check the main point twice. Cut the middle section and explain the basic point clearly so every reader can act on it today without support."
+            "text": "The cat sat on the mat. Small birds sing in tall trees."
           },
           "expect": [
             {
               "kind": "contains",
-              "value": "59.635"
+              "value": "Flesch Reading Ease: 116.145"
             },
             {
               "kind": "contains",
-              "value": "9.91"
+              "value": "Flesch-Kincaid Grade: -1.45"
             },
             {
               "kind": "contains",
-              "value": "Grades 9–12"
-            }
-          ],
-          "expectedState": "success"
-        },
-        {
-          "id": "txt-file-upload",
-          "given": {},
-          "expect": [
-            {
-              "kind": "contains",
-              "value": "83.32"
+              "value": "Words: 12"
             },
             {
               "kind": "contains",
-              "value": "2.88"
-            }
-          ],
-          "files": {
-            "file": {
-              "name": "clean-water.txt",
-              "mimeType": "text/plain",
-              "base64": "VGhlIHdhdGVyIGlzIHZlcnkgY2xlYW4u"
-            }
-          },
-          "expectedState": "success"
-        },
-        {
-          "id": "short-input-warning",
-          "given": {
-            "source": "Short plain words only. Twelve words here do not make a long draft."
-          },
-          "expect": [
-            {
-              "kind": "contains",
-              "value": "Fewer than 100 words"
+              "value": "Syllables: 12"
             },
             {
-              "kind": "non-empty"
+              "kind": "contains",
+              "value": "unreliable"
             }
-          ],
-          "expectedState": "success"
+          ]
         },
         {
-          "id": "punctuation-only-error",
+          "id": "flags-hard-sentence-and-locates",
           "given": {
-            "source": "! ? ; : —"
+            "text": "This is a small test of a long line that has more than ten words in it right now for each of us."
           },
           "expect": [
             {
               "kind": "contains",
-              "value": "No English words to score yet"
+              "value": "23-word sentence"
+            },
+            {
+              "kind": "contains",
+              "value": "Flesch-Kincaid Grade: 5.18"
             }
           ],
-          "expectedState": "error"
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "assert-count",
+              "target": "[data-hard-sentence]",
+              "min": 1,
+              "max": 1
+            },
+            {
+              "do": "click",
+              "target": "[data-hard-sentence]"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "Split"
+            }
+          ]
         },
         {
-          "id": "baseline-and-export-flow",
+          "id": "baseline-revision-and-export",
           "given": {
-            "source": "The library board met on Tuesday to review the new reading room policy for all local branches across the county. Visitors can borrow up to ten books at one time and return them to any branch desk without a fee. Staff at the front desk can answer questions about overdue notices and printing credits during regular opening hours every week. Hard sentences often hide a plain request inside extra clauses that make readers stop and check the main point twice. Cut the middle section and explain the basic point clearly so every reader can act on it today without support."
+            "text": "The cat sat on the mat. Small birds sing in tall trees."
           },
           "expect": [
             {
               "kind": "contains",
-              "value": "9.91"
+              "value": "Flesch Reading Ease: 119.19"
+            },
+            {
+              "kind": "contains",
+              "value": "Flesch-Kincaid Grade: -2.62"
             }
           ],
           "actions": [
@@ -1017,99 +1054,77 @@
             },
             {
               "do": "click",
-              "target": "Mark current run as baseline"
+              "target": "Set as baseline"
+            },
+            {
+              "do": "type",
+              "target": "textarea",
+              "text": "The cat sat. Small birds sing. Trees sway now."
+            },
+            {
+              "do": "click",
+              "target": "@primary"
             },
             {
               "do": "assert-text",
               "target": "[data-tool-output]",
-              "contains": "Baseline saved"
+              "contains": "-2.62"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "-1.17"
             },
             {
               "do": "download",
-              "target": "Export TXT report",
+              "target": "Export TXT",
               "type": "txt"
             },
             {
               "do": "download",
-              "target": "Export per-sentence CSV",
+              "target": "Export CSV",
               "type": "csv"
             }
           ]
-        }
-      ],
-      "execution": "client",
-      "privacy": "in-browser",
-      "privacyNote": "All counting, scoring and file generation run locally in the visitor's browser tab. Editor text and imported files are never sent over the network, never stored on a server, and never written to cooki"
-    },
-    {
-      "id": "reading-level-check",
-      "title": "Reading Level Checker",
-      "jtbd": "From pasted English text, report the US school grade level with a four-band interpretation and list the hardest sentences with editing hints, so the writer knows what to fix first; same local engine as the homepage checker.",
-      "inputs": [
+        },
         {
-          "id": "source",
-          "kind": "text",
-          "label": "Draft text",
-          "placeholder": "Paste your English draft here to find its US grade level…",
-          "multiline": true,
-          "typical": {
-            "kind": "text",
-            "profile": "a client-facing English memo, policy paragraph or web page draft of 100–600 words whose US school grade needs checking"
+          "id": "imports-txt-locally",
+          "given": {},
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Words: 5"
+            },
+            {
+              "kind": "contains",
+              "value": "Sentences: 2"
+            },
+            {
+              "kind": "contains",
+              "value": "Syllables: 5"
+            },
+            {
+              "kind": "contains",
+              "value": "unreliable"
+            }
+          ],
+          "files": {
+            "file": {
+              "name": "sample.txt",
+              "mimeType": "text/plain",
+              "base64": "VGhlIGNhdCBzYXQuIEJpcmRzIHNpbmcu"
+            }
           }
-        }
-      ],
-      "output": {
-        "label": "US school grade level, four-band interpretation and ranked hard sentences",
-        "description": "Result container [data-tool-output] leads with 'Flesch-Kincaid Grade Level' and its 2-decimal value (e.g. 9.91), plus Flesch Reading Ease and the substitution line showing '= 59.635' for W=100,S=5,Y=1"
-      },
-      "acceptance": [
-        {
-          "id": "grade-level-and-band",
-          "given": {
-            "source": "The library board met on Tuesday to review the new reading room policy for all local branches across the county. Visitors can borrow up to ten books at one time and return them to any branch desk without a fee. Staff at the front desk can answer questions about overdue notices and printing credits during regular opening hours every week. Hard sentences often hide a plain request inside extra clauses that make readers stop and check the main point twice. Cut the middle section and explain the basic point clearly so every reader can act on it today without support."
-          },
-          "expect": [
-            {
-              "kind": "contains",
-              "value": "9.91"
-            },
-            {
-              "kind": "contains",
-              "value": "Grades 9–12"
-            },
-            {
-              "kind": "contains",
-              "value": "59.635"
-            }
-          ],
-          "expectedState": "success"
         },
         {
-          "id": "over-20-word-sentence-flagged",
+          "id": "punctuation-only-error",
           "given": {
-            "source": "This single sentence carries far too many separate clauses and side notes for a busy reader to hold in working memory at once today. The water is clean. Bring your card."
+            "text": "... !!! ??? ---"
           },
           "expect": [
             {
               "kind": "contains",
-              "value": "Over 20 words"
-            },
-            {
-              "kind": "contains",
-              "value": "working memory at once today"
-            }
-          ],
-          "expectedState": "success"
-        },
-        {
-          "id": "no-english-words-error",
-          "given": {
-            "source": "! ? ; : —"
-          },
-          "expect": [
-            {
-              "kind": "contains",
-              "value": "No English words to score yet"
+              "value": "Enter English words"
             }
           ],
           "expectedState": "error"
@@ -1117,7 +1132,148 @@
       ],
       "execution": "client",
       "privacy": "in-browser",
-      "privacyNote": "Runs entirely on the visitor's device with the same deterministic engine as the homepage. No text, count or flagged sentence is transmitted or stored; no sign-in is required."
+      "privacyNote": "All counting, syllable estimation, formulas, baseline snapshots and TXT/CSV file generation run in the visitor's browser tab. Pasted or imported text is never sent to a server, stored in an account or"
+    },
+    {
+      "id": "reading-level-checker",
+      "title": "Reading Level Checker",
+      "jtbd": "From pasted English text, report the US school grade level with a four-band interpretation and list the hardest sentences with editing hints, so the writer knows what to fix first; same local engine as the homepage checker.",
+      "inputs": [
+        {
+          "id": "text",
+          "kind": "text",
+          "label": "Paste English text",
+          "help": "Starts empty. Try a sample loads an original passage you can edit; changing text clears old results and downloads.",
+          "placeholder": "Paste an English passage to check its US grade level",
+          "multiline": true,
+          "typical": {
+            "kind": "text",
+            "profile": "250-1,500 words of English handout, web copy or notice prose"
+          }
+        },
+        {
+          "id": "file",
+          "kind": "file",
+          "label": "Import TXT",
+          "help": "Imports a plain text .txt file up to 1 MB locally.",
+          "required": true,
+          "typical": {
+            "kind": "document",
+            "profile": "UTF-8 .txt document up to 1 MB of English prose"
+          }
+        }
+      ],
+      "output": {
+        "label": "US school grade, four-band meaning and priority sentence fixes",
+        "description": "Same local tokenizer, syllable estimator and unrounded Flesch formulas as readability-workbench, preset grade-first. Inside [data-tool-output] render prominent lines 'Grade level: FKGL' (at most 2 dec"
+      },
+      "acceptance": [
+        {
+          "id": "grade-and-band-first",
+          "given": {
+            "text": "The cat sat on the mat. Small birds sing in tall trees."
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Grade level: -1.45"
+            },
+            {
+              "kind": "contains",
+              "value": "Band: Everyday reading"
+            },
+            {
+              "kind": "contains",
+              "value": "Flesch Reading Ease: 116.145"
+            },
+            {
+              "kind": "contains",
+              "value": "unreliable"
+            }
+          ]
+        },
+        {
+          "id": "priority-hard-sentence-queue",
+          "given": {
+            "text": "This is a small test of a long line that has more than ten words in it right now for each of us."
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "23-word sentence"
+            },
+            {
+              "kind": "contains",
+              "value": "Grade level: 5.18"
+            },
+            {
+              "kind": "contains",
+              "value": "Band: Middle school"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "assert-count",
+              "target": "[data-hard-sentence]",
+              "min": 1
+            },
+            {
+              "do": "click",
+              "target": "[data-hard-sentence]"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "Split"
+            }
+          ]
+        },
+        {
+          "id": "grade-file-import",
+          "given": {},
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Grade level:"
+            },
+            {
+              "kind": "contains",
+              "value": "Band:"
+            },
+            {
+              "kind": "contains",
+              "value": "Words: 5"
+            }
+          ],
+          "files": {
+            "file": {
+              "name": "handout.txt",
+              "mimeType": "text/plain",
+              "base64": "VGhlIGNhdCBzYXQuIEJpcmRzIHNpbmcu"
+            }
+          }
+        },
+        {
+          "id": "grade-empty-punctuation-error",
+          "given": {
+            "text": "?! ... ;;;"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Enter English words"
+            }
+          ],
+          "expectedState": "error"
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Uses the identical in-browser JavaScript engine as the home checker; no text transmission, storage, account or session replay."
     },
     {
       "id": "flesch-kincaid-calculator",
@@ -1125,48 +1281,70 @@
       "jtbd": "From pasted English text or manually entered word, sentence and syllable counts, compute Flesch Reading Ease and Flesch-Kincaid Grade Level showing the formula constants and the arithmetic so results can be checked by hand.",
       "inputs": [
         {
-          "id": "source",
+          "id": "text",
           "kind": "text",
-          "label": "Draft text",
-          "placeholder": "Paste English text to count words, sentences and syllables for you…",
+          "label": "Paste English text",
+          "help": "Used when all three manual count fields are left empty. Changing text or any manual count clears previous results.",
+          "placeholder": "Paste English text to derive the three counts",
           "multiline": true,
           "typical": {
             "kind": "text",
-            "profile": "an English passage whose Flesch constants and arithmetic the visitor wants to inspect"
+            "profile": "150-1,200 words of English prose"
           }
         },
         {
-          "id": "words",
+          "id": "word-count",
           "kind": "number",
-          "label": "Words"
+          "label": "Word count",
+          "help": "Positive whole number W. Fill W, S and Y together for manual mode; when all three are filled they take precedence over text.",
+          "placeholder": "100"
         },
         {
-          "id": "sentences",
+          "id": "sentence-count",
           "kind": "number",
-          "label": "Sentences"
+          "label": "Sentence count",
+          "help": "Positive whole number S.",
+          "placeholder": "5"
         },
         {
-          "id": "syllables",
+          "id": "syllable-count",
           "kind": "number",
-          "label": "Syllables"
+          "label": "Syllable count",
+          "help": "Whole number Y at least equal to W (Y = W).",
+          "placeholder": "150"
+        },
+        {
+          "id": "file",
+          "kind": "file",
+          "label": "Import TXT",
+          "help": "Loads a .txt file up to 1 MB into the text box locally.",
+          "required": true,
+          "typical": {
+            "kind": "document",
+            "profile": "UTF-8 .txt document up to 1 MB of English prose"
+          }
         }
       ],
       "output": {
-        "label": "Flesch Reading Ease and Flesch-Kincaid Grade with visible constants and substitu",
-        "description": "Result container [data-tool-output] displays constants explicitly: FRE = 206.835 − 1.015 × (W/S) + −84.6 × (Y/W) written plainly as '206.835 - 1.015 × (words/sentences) - 84.6 × (syllables/words)' and"
+        "label": "Both Flesch scores with constants and step-by-step substitutions",
+        "description": "If any manual count field is non-empty: require all three to be integers with W=1, S=1 and Y=W; otherwise return data-state='error' with exact message 'Syllable count must be at least the word count.'"
       },
       "acceptance": [
         {
-          "id": "manual-canonical-fixture",
+          "id": "canonical-100-5-150-fixture",
           "given": {
-            "words": "100",
-            "sentences": "5",
-            "syllables": "150"
+            "word-count": "100",
+            "sentence-count": "5",
+            "syllable-count": "150"
           },
           "expect": [
             {
               "kind": "contains",
-              "value": "206.835"
+              "value": "ASL = 20"
+            },
+            {
+              "kind": "contains",
+              "value": "ASW = 1.5"
             },
             {
               "kind": "contains",
@@ -1175,55 +1353,99 @@
             {
               "kind": "contains",
               "value": "9.91"
-            }
-          ],
-          "expectedState": "success"
-        },
-        {
-          "id": "manual-second-arithmetic",
-          "given": {
-            "words": "50",
-            "sentences": "5",
-            "syllables": "100"
-          },
-          "expect": [
-            {
-              "kind": "contains",
-              "value": "27.485"
             },
             {
               "kind": "contains",
-              "value": "11.91"
+              "value": "126.9"
             }
-          ],
-          "expectedState": "success"
+          ]
         },
         {
-          "id": "text-to-arithmetic",
+          "id": "dense-to-clear-ratios",
           "given": {
-            "source": "The library board met on Tuesday to review the new reading room policy for all local branches across the county. Visitors can borrow up to ten books at one time and return them to any branch desk without a fee. Staff at the front desk can answer questions about overdue notices and printing credits during regular opening hours every week. Hard sentences often hide a plain request inside extra clauses that make readers stop and check the main point twice. Cut the middle section and explain the basic point clearly so every reader can act on it today without support."
+            "word-count": "120",
+            "sentence-count": "4",
+            "syllable-count": "210"
           },
           "expect": [
             {
               "kind": "contains",
-              "value": "59.635"
+              "value": "ASL = 30"
             },
             {
               "kind": "contains",
-              "value": "9.91"
+              "value": "ASW = 1.75"
+            },
+            {
+              "kind": "contains",
+              "value": "28.335"
+            },
+            {
+              "kind": "contains",
+              "value": "16.76"
             }
-          ],
-          "expectedState": "success"
+          ]
         },
         {
-          "id": "symbol-only-error",
+          "id": "text-hand-count-negative-grade",
           "given": {
-            "source": "!!! ??? ;;;"
+            "text": "The cat sat on the mat. Small birds sing in tall trees."
           },
           "expect": [
             {
               "kind": "contains",
-              "value": "No English words to score yet"
+              "value": "ASL = 6"
+            },
+            {
+              "kind": "contains",
+              "value": "ASW = 1"
+            },
+            {
+              "kind": "contains",
+              "value": "116.145"
+            },
+            {
+              "kind": "contains",
+              "value": "-1.45"
+            }
+          ]
+        },
+        {
+          "id": "calculator-txt-import",
+          "given": {},
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "ASL = 2.5"
+            },
+            {
+              "kind": "contains",
+              "value": "ASW = 1"
+            },
+            {
+              "kind": "contains",
+              "value": "Words: 5"
+            }
+          ],
+          "files": {
+            "file": {
+              "name": "counts.txt",
+              "mimeType": "text/plain",
+              "base64": "VGhlIGNhdCBzYXQuIEJpcmRzIHNpbmcu"
+            }
+          }
+        },
+        {
+          "id": "rejects-syllables-below-words",
+          "given": {
+            "word-count": "100",
+            "sentence-count": "5",
+            "syllable-count": "40"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Syllable count must be at least the word count"
             }
           ],
           "expectedState": "error"
@@ -1231,7 +1453,7 @@
       ],
       "execution": "client",
       "privacy": "in-browser",
-      "privacyNote": "Manual arithmetic and text scoring both run locally in JavaScript in the page; no counts or pasted text leave the browser and nothing is saved."
+      "privacyNote": "Runs entirely in local JavaScript on typed counts or pasted/imported plain text; no server request carries draft content."
     }
   ],
   "runtimeRequirements": {
@@ -1253,10 +1475,10 @@
   "demandSelectionHash": "bf74fa4657d3e737d75841d97964eefeb7c4ed532beffeda00dba8c3076ededa",
   "assetPlan": [
     {
-      "path": "/images/entities/below-grade-7.svg",
-      "subject": "Below grade 7",
+      "path": "/images/entities/words-per-sentence.svg",
+      "subject": "Words per sentence",
       "purpose": "",
-      "alt": "Below grade 7",
+      "alt": "Words per sentence",
       "source": "ai-generated-original",
       "sourcePage": null,
       "license": "ai-generated-original",
@@ -1265,16 +1487,16 @@
       "role": "entity-icon",
       "route": null,
       "sectionId": null,
-      "recordKey": "Below grade 7",
+      "recordKey": "Words per sentence",
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null
     },
     {
-      "path": "/images/entities/grades-7-8.svg",
-      "subject": "Grades 7–8",
+      "path": "/images/entities/syllables-per-word.svg",
+      "subject": "Syllables per word",
       "purpose": "",
-      "alt": "Grades 7–8",
+      "alt": "Syllables per word",
       "source": "ai-generated-original",
       "sourcePage": null,
       "license": "ai-generated-original",
@@ -1283,16 +1505,16 @@
       "role": "entity-icon",
       "route": null,
       "sectionId": null,
-      "recordKey": "Grades 7–8",
+      "recordKey": "Syllables per word",
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null
     },
     {
-      "path": "/images/entities/grades-9-12.svg",
-      "subject": "Grades 9–12",
+      "path": "/images/entities/flesch-reading-ease.svg",
+      "subject": "Flesch Reading Ease",
       "purpose": "",
-      "alt": "Grades 9–12",
+      "alt": "Flesch Reading Ease",
       "source": "ai-generated-original",
       "sourcePage": null,
       "license": "ai-generated-original",
@@ -1301,16 +1523,16 @@
       "role": "entity-icon",
       "route": null,
       "sectionId": null,
-      "recordKey": "Grades 9–12",
+      "recordKey": "Flesch Reading Ease",
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null
     },
     {
-      "path": "/images/entities/above-grade-12.svg",
-      "subject": "Above grade 12",
+      "path": "/images/entities/flesch-kincaid-grade.svg",
+      "subject": "Flesch-Kincaid grade",
       "purpose": "",
-      "alt": "Above grade 12",
+      "alt": "Flesch-Kincaid grade",
       "source": "ai-generated-original",
       "sourcePage": null,
       "license": "ai-generated-original",
@@ -1319,13 +1541,85 @@
       "role": "entity-icon",
       "route": null,
       "sectionId": null,
-      "recordKey": "Above grade 12",
+      "recordKey": "Flesch-Kincaid grade",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/everyday-reading.svg",
+      "subject": "Everyday reading",
+      "purpose": "",
+      "alt": "Everyday reading",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Everyday reading",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/middle-school.svg",
+      "subject": "Middle school",
+      "purpose": "",
+      "alt": "Middle school",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Middle school",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/high-school.svg",
+      "subject": "High school",
+      "purpose": "",
+      "alt": "High school",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "High school",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/college-and-above.svg",
+      "subject": "College and above",
+      "purpose": "",
+      "alt": "College and above",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "College and above",
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null
     }
   ],
-  "recipeCss": ":root{--background:#F3F7F5;--surface:#FFFFFF;--surface-alt:#DCEBE6;--text:#16241F;--accent:#0F5C52;--on-accent:#FFFFFF;--line:#5E7F77;--radius:14px;--radius-control:9px;--flag-ink:#6E4B00;--font-heading:'Newsreader',Georgia,serif;--font-body:'DM Sans','Helvetica Neue',Arial,sans-serif}html{background:var(--background);color:var(--text);font-family:var(--font-body);font-size:16px;line-height:1.62}body{background:var(--background);color:var(--text);font-family:var(--font-body);-webkit-font-smoothing:antialiased}h1,h2,h3,h4{font-family:var(--font-heading);color:var(--text);letter-spacing:-0.015em;font-weight:600;text-wrap:balance}p,li{text-wrap:pretty}code,pre{font-family:'DM Sans','Helvetica Neue',Arial,sans-serif;font-variant-numeric:tabular-nums}.ss-header{background:var(--background)}.ss-header a{color:var(--text)}.ss-header a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:4px}.ss-header a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.ss-hero .ss-hero-head h1{font-family:var(--font-heading);font-weight:600;color:var(--text)}.ss-tool{background:var(--surface);color:var(--text);border:2px solid #B8CEC7;border-radius:16px;box-shadow:none}.ss-tool textarea,.ss-tool input[type='text'],.ss-tool input[type='number']{background:#FFFFFF;color:var(--text);border:2px solid var(--line);border-radius:var(--radius-control);font-family:var(--font-body);font-size:16px;line-height:1.55;padding:12px 14px;box-sizing:border-box}.ss-tool textarea:hover,.ss-tool input:hover{border-color:var(--accent)}.ss-tool textarea:focus-visible,.ss-tool input:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-color:var(--accent)}.ss-tool textarea::placeholder{color:#4E625C}.ss-tool details.ss-tool-more summary{color:var(--accent);font-weight:600;cursor:pointer;min-height:44px;display:flex;align-items:center}.ss-primary,.ss-primary[type='submit'],button.ss-primary{background:var(--accent);color:var(--on-accent);border:2px solid var(--accent);border-radius:var(--radius-control);font-family:var(--font-body);font-weight:600;min-height:48px;padding:10px 22px;cursor:pointer;box-shadow:none;transition:background-color 140ms ease,border-color 140ms ease}.ss-primary:hover:not([aria-disabled='true']):not(:disabled){background:#0B4A42;border-color:#0B4A42}.ss-primary:active:not([aria-disabled='true']):not(:disabled){background:#083A33;border-color:#083A33;transform:translateY(1px)}.ss-primary[aria-disabled='true'],.ss-primary:disabled{opacity:0.55;cursor:not-allowed}.ss-primary:focus-visible{outline:2px solid var(--text);outline-offset:3px}.ss-secondary,button.ss-secondary{background:var(--surface);color:var(--text);border:2px solid var(--line);border-radius:var(--radius-control);font-family:var(--font-body);font-weight:600;min-height:44px;padding:9px 16px;cursor:pointer;box-shadow:none}.ss-secondary:hover{background:var(--surface-alt);border-color:var(--accent);color:var(--accent)}.ss-secondary:active{background:#C9E0D8}.ss-secondary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.ss-secondary:disabled{opacity:0.55;cursor:not-allowed}a.rc-quiet-link,button.rc-quiet-link{background:none;border:0;color:var(--accent);text-decoration:underline;text-underline-offset:3px;font-weight:600;min-height:44px;padding:8px 4px;cursor:pointer;font-size:16px}a.rc-quiet-link:hover,button.rc-quiet-link:hover{color:#083A33;text-decoration-thickness:2px}.rc-drop{border:2px dashed var(--line);border-radius:12px;background:#F6FAF8;padding:14px 16px}.rc-drop:hover{border-color:var(--accent);background:var(--surface-alt)}.rc-scoreboard{background:var(--accent);color:#FFFFFF;border-radius:12px;padding:24px;box-shadow:none}.rc-scoreboard h3,.rc-scoreboard h2{color:#FFFFFF}.rc-scoreboard .rc-big-number{font-family:var(--font-body);font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-0.03em;color:#FFFFFF}.rc-scoreboard .rc-muted-on-teal{color:#E4F2ED}.rc-scale{position:relative}.rc-scale-track{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;height:12px}.rc-scale-track span{background:rgba(255,255,255,0.28)}.rc-scale-track span:nth-child(1){border-radius:6px 0 0 6px}.rc-scale-track span:nth-child(4){border-radius:0 6px 6px 0}.rc-scale-marker{height:16px;width:3px;background:#FFFFFF;position:relative}.rc-audit-line{font-variant-numeric:tabular-nums;color:#FFFFFF;background:rgba(255,255,255,0.12);border-radius:8px;padding:10px 12px;line-height:1.5}.rc-hard-sentence{border-left:4px solid var(--flag-ink);background:#FBF7EA;color:var(--text);padding:10px 12px;border-radius:0 8px 8px 0;cursor:pointer}.rc-hard-sentence:hover{background:#F5ECD4}.rc-hard-sentence:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.rc-hard-tag{color:#5E3F00;font-weight:600}.rc-diff-good{color:#B7F0DA;font-weight:700}.rc-table th,.ss-table th{border-bottom:2px solid var(--accent);color:var(--text);font-weight:600;text-align:left}.ss-table td,.rc-table td{font-variant-numeric:tabular-nums;border:0}.ss-table tbody tr:nth-child(even){background:var(--surface-alt)}details:not(.ss-tool-more){border:0;border-radius:10px;padding:4px 0}details:not(.ss-tool-more)>summary{color:var(--text);font-family:var(--font-heading);font-weight:600;font-size:20px;min-height:44px;cursor:pointer;padding:10px 0}details:not(.ss-tool-more)>summary:hover{color:var(--accent)}details:not(.ss-tool-more)>summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.rc-band-fill{background:var(--surface-alt);border-radius:16px}.rc-closing{background:var(--accent);color:#FFFFFF;border-radius:16px;box-shadow:none}.rc-closing h2,.rc-closing p{color:#FFFFFF}.rc-closing a{color:#FFFFFF;text-decoration:underline;text-underline-offset:4px;font-weight:600}.rc-closing a:hover{color:#D6F0E7}.rc-form input,.rc-form textarea,.rc-form select{background:#FFFFFF;color:var(--text);border:2px solid var(--line);border-radius:var(--radius-control);min-height:48px;padding:10px 14px;font-size:16px;box-sizing:border-box}form[data-shipsite-contact] input,form[data-shipsite-contact] textarea,form[data-shipsite-contact] select{background:#FFFFFF;color:var(--text);border:2px solid var(--line);border-radius:var(--radius-control);min-height:48px;padding:10px 14px;font-size:16px;box-sizing:border-box}form[data-shipsite-contact] input:focus-visible,form[data-shipsite-contact] textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}@keyframes rc-arrive{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}[data-tool-output][data-state='success'] .rc-scoreboard{animation:rc-arrive 180ms ease-out both}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:0.01ms!important;animation-iteration-count:1!important;transition-duration:0.01ms!important;scroll-behavior:auto!important}}",
+  "recipeCss": ":root{--background:#F2F6F5;--surface:#FFFFFF;--surface-alt:#D7EAE6;--text:#102B2E;--accent:#0B6B63;--on-accent:#FFFFFF;--secondary:#D7EAE6;--line:#5A7376;--muted:#3E5A5E;--error:#A31D1D;--radius:14px;--radius-control:10px}html{background:var(--background);color:var(--text);font-family:\"Public Sans\",system-ui,sans-serif;-webkit-font-smoothing:antialiased}body{background:var(--background);color:var(--text);font-family:\"Public Sans\",system-ui,sans-serif;font-size:17px;line-height:1.65}h1,h2,h3,.rc-display{font-family:\"IBM Plex Sans\",system-ui,sans-serif;color:inherit;letter-spacing:-0.015em;text-wrap:balance}p,li{text-wrap:pretty}.ss-header{background:var(--surface);color:var(--text)}.ss-header a{color:var(--text);text-decoration:none}.ss-header a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:4px}.ss-header nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 30px}.ss-header-brand{display:flex;align-items:center;gap:10px;font-family:\"IBM Plex Sans\",sans-serif;font-weight:600}.ss-hero{background:var(--accent);color:#FFFFFF}.ss-hero h1{color:#FFFFFF;font-size:clamp(28px,2.4vw,34px);line-height:1.2;font-weight:600;letter-spacing:-0.015em}.ss-hero-intro{color:#FFFFFF}.ss-hero-intro p{color:#FFFFFF;font-size:17px;line-height:1.6}.ss-hero-intro a{color:#D7EAE6;text-decoration:underline;text-underline-offset:3px}.ss-tool{background:var(--surface);color:var(--text);border:2px solid var(--accent);border-radius:14px;box-shadow:none}.ss-field-label{font-weight:600;color:var(--text);font-size:15px}.ss-field-control input,.ss-field-control textarea,.ss-input,.rc-manual input{width:100%;box-sizing:border-box;background:#FFFFFF;color:var(--text);border:2px solid #5A7376;border-radius:9px;padding:12px 14px;font:16px/1.5 \"Public Sans\",sans-serif;min-height:46px;outline:none}.ss-field-control textarea{min-height:236px;resize:vertical}.ss-field-control input:hover,.ss-field-control textarea:hover{border-color:var(--text)}.ss-field-control input:focus-visible,.ss-field-control textarea:focus-visible,.ss-input:focus-visible{border-color:var(--accent);outline:3px solid #BFE6E0;outline-offset:2px}.ss-primary,.rc-primary{background:var(--accent);color:#FFFFFF;border:2px solid var(--accent);border-radius:10px;min-height:50px;padding:12px 22px;font:600 16px/1.2 \"Public Sans\",sans-serif;cursor:pointer;box-shadow:none;transition:background-color 120ms ease,transform 120ms ease}.ss-primary:hover,.rc-primary:hover{background:#08524C;border-color:#08524C;color:#FFFFFF}.ss-primary:active,.rc-primary:active{background:#063E39;border-color:#063E39;transform:translateY(1px)}.ss-primary:focus-visible,.rc-primary:focus-visible,.ss-secondary:focus-visible{outline:3px solid #102B2E;outline-offset:3px}.ss-primary[aria-disabled=\"true\"],.rc-primary[aria-disabled=\"true\"],.ss-primary:disabled{background:#DCEEEB;color:#355F5A;border-color:#6A9993;cursor:not-allowed;opacity:1}.ss-secondary,.rc-secondary{background:#FFFFFF;color:var(--text);border:2px solid var(--text);border-radius:10px;min-height:48px;padding:11px 18px;font:600 15px/1.2 \"Public Sans\",sans-serif;cursor:pointer}.ss-secondary:hover,.rc-secondary:hover{background:var(--secondary);border-color:var(--accent);color:var(--accent)}.ss-secondary:active,.rc-secondary:active{background:#B8DCD5;transform:translateY(1px)}.rc-quiet{background:transparent;border:0;color:var(--accent);text-decoration:underline;text-underline-offset:3px;font-weight:600;min-height:44px;padding:8px 4px;cursor:pointer}.rc-quiet:hover{color:#063E39;background:#E6F0EE}.rc-drop{border:2px dashed #5A7376;border-radius:10px;background:#F7FAF9;padding:14px}.rc-drop:hover,.rc-drop.is-dragover{border-color:var(--accent);background:#D7EAE6}.rc-score{font-family:\"IBM Plex Sans\",sans-serif;font-weight:600;font-variant-numeric:tabular-nums;font-size:clamp(34px,3.4vw,46px);line-height:1.05;color:var(--text)}.rc-audit{font-family:\"IBM Plex Mono\",ui-monospace,monospace;font-size:15px;line-height:1.6;color:var(--text);background:#F2F6F5;border-radius:10px;padding:14px;overflow-wrap:anywhere}.rc-notice{background:#FFF4D6;color:#5C3B00;border-radius:8px;padding:10px 12px;font-size:14px;line-height:1.45}.rc-error{color:var(--error);background:#FBEAEA;border-radius:8px;padding:10px 12px;font-weight:600}.rc-band-track{display:grid;grid-template-columns:repeat(4,1fr);border-radius:8px;overflow:hidden;gap:3px}.rc-band-track span{padding:8px 6px;font-size:14px;font-weight:600;background:#D7EAE6;color:#102B2E}.rc-band-track span:nth-child(3),.rc-band-track span:nth-child(4){background:#0B6B63;color:#FFFFFF}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th{font-family:\"IBM Plex Sans\",sans-serif;font-weight:600;text-align:left;border-bottom:2px solid #102B2E;padding:12px 10px}td{border:0;padding:12px 10px;vertical-align:top}tbody tr:nth-child(even){background:#E6F0EE}details summary{cursor:pointer;min-height:48px;font-family:\"IBM Plex Sans\",sans-serif;font-weight:600;font-size:20px;display:flex;align-items:center}details summary:focus-visible{outline:3px solid var(--accent);outline-offset:4px;border-radius:6px}.rc-hard-row{display:block;text-align:left;background:#F2F6F5;border:0;border-left:4px solid var(--accent);border-radius:8px;padding:12px 14px;min-height:44px;color:var(--text);cursor:pointer}.rc-hard-row:hover,.rc-hard-row:focus-visible{background:#D7EAE6;outline:2px solid var(--accent);outline-offset:2px}.rc-delta{font-variant-numeric:tabular-nums;font-weight:600;color:var(--accent)}details.rc-more>summary{font-size:15px;color:var(--muted);min-height:44px}.rc-figure{margin:0}.rc-figure img{display:block;border-radius:12px;background:#E6F0EE}.rc-figure figcaption{font-size:14px;color:var(--muted);margin-top:10px}footer{background:#102B2E;color:#F2F6F5}footer a{color:#D7EAE6;text-decoration:underline;text-underline-offset:3px}footer a:focus-visible{outline:3px solid #FFFFFF;outline-offset:3px}.rc-tool-anim{animation:rc-arrive 180ms ease-out both}@keyframes rc-arrive{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}",
   "qualityData": {
     "cloudUploads": false,
     "retentionDays": 0,
@@ -1334,8 +1628,8 @@
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
     "executableCapabilityIds": [
-      "readability-check",
-      "reading-level-check",
+      "readability-workbench",
+      "reading-level-checker",
       "flesch-kincaid-calculator"
     ],
     "authE2E": true,
@@ -1343,8 +1637,8 @@
     "backendMode": "WORKER_REQUIRED"
   },
   "fontLinks": [
-    "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap",
-    "https://fonts.googleapis.com/css2?family=Newsreader:wght@400;700&display=swap"
+    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;700&display=swap"
   ],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
@@ -1367,28 +1661,28 @@
       ]
     },
     {
-      "title": "Trust and support",
+      "title": "Support and trust",
       "links": [
-        {
-          "label": "Privacy",
-          "href": "/privacy/"
-        },
-        {
-          "label": "Terms",
-          "href": "/terms/"
-        },
-        {
-          "label": "Cookies",
-          "href": "/cookies/"
-        },
         {
           "label": "Contact",
           "href": "/contact/"
+        },
+        {
+          "label": "Privacy Policy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of Use",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie Policy",
+          "href": "/cookies/"
         }
       ]
     }
   ],
-  "footerNote": "An independent free readability tool with no affiliation to paid editor or scoring brands. Scores are formula estimates from your text; your draft is processed in your browser and never uploaded.",
+  "footerNote": "It is an independent site run by its owner, not affiliated with Readable, Hemingway or Originality.ai. Scores are browser-local formula estimates, not judgments of grammar, accuracy or comprehension.",
   "contactEmail": "hello@readability-checker.com",
   "attribution": false,
   "analyticsTags": {

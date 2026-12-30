@@ -1,57 +1,74 @@
 {
-  "title": "Readability Checker Privacy Policy",
-  "description": "Readability Checker processes editor text in your browser. Learn what is never stored, how contact messages are handled, and how to request deletion.",
+  "title": "Privacy Policy - Readability Checker",
+  "description": "Readability Checker runs in your browser and never uploads or stores your text. Read how we handle contact messages, security logs, and cookies.",
   "h1": "Privacy Policy",
-  "heroText": "Readability Checker is an independent site run by its owner. Your pasted or imported writing stays in your browser during scoring, and the editor does not require an account.",
+  "heroText": "It is an independent site run by its owner, and your words stay yours. Readability Checker checks your draft inside your browser, so we never receive the text you paste or import. You can use the free readability checker without an account.",
   "ctas": [
     {
-      "label": "Open Readability Checker",
+      "label": "Check text privately",
       "href": "/",
       "primary": true
     }
   ],
   "sections": [
     {
-      "id": "editor-text",
-      "title": "Editor text stays local",
-      "body": "Scoring and export run on your device rather than on a writing server. Your draft is not transmitted or stored by the site when you use the [free Flesch and grade level tool](/).",
+      "id": "what-we-handle",
+      "title": "What we handle",
+      "body": "We ask for no name or email address when you check a draft. You share details with us only when you choose to write to us.",
       "items": [
         {
-          "title": "Nothing uploaded",
-          "body": "Pasted text and TXT files are read locally. Closing or resetting the page clears the active editor session from the page."
+          "title": "Contact messages",
+          "body": "When you use our contact form, we keep the message and the reply address you type so the owner can answer you."
         },
         {
-          "title": "Scores stay local",
-          "body": "Text difficulty results, word count and difficult sentences are calculated in the browser. Exported TXT and CSV files go directly to your downloads."
+          "title": "Security logs",
+          "body": "Our host, Cloudflare, processes standard web request data such as IP address, browser type, and visit time to block abuse and deliver pages."
         }
       ]
     },
     {
+      "id": "local-processing",
+      "title": "Where your text goes",
+      "body": "Your document never leaves your device. Local code counts words, syllables, and sentences on your machine, so nothing you write goes to our server.",
+      "items": [
+        {
+          "title": "How scores happen",
+          "body": "The browser checks the word count and sentence length to flag difficult sentences and estimate text difficulty without sending a line away. You can watch this on the [reading level checker](/reading-level-checker/)."
+        },
+        {
+          "title": "Imports stay local",
+          "body": "When you import a plain text file, the browser reads it on your device. We do not keep a copy or a backup of it."
+        }
+      ]
+    },
+    {
+      "id": "cookies-and-sessions",
+      "title": "Cookies and editor sessions",
+      "body": "We do not run session replay tools on the editor, so nobody watches your cursor or your drafts. We also do not sell personal data. Read our [cookie policy](/cookies/) for the full list of storage practices.",
+      "items": [
+        {
+          "title": "No ad profiles",
+          "body": "We do not build advertising profiles from the topics or grades you check."
+        }
+      ]
+    },
+    {
+      "id": "your-choices",
+      "title": "Your choices and questions",
+      "body": "Close the tab or clear the editor to remove your draft from the screen. For a privacy question or a deletion request about a message you sent us, use the [contact form](/contact/). You can also review the [terms of use](/terms/) before you reach out."
+    },
+    {
       "id": "your-files",
       "title": "Your Files",
-      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as word and sentence counts) to keep the tool working, and imported TXT files are read locally and never copied to a server."
-    },
-    {
-      "id": "contact-records",
-      "title": "Contact form records",
-      "body": "Messages sent through the contact form are kept by the site's backend for its owner to read and answer. A message may contain your name, reply address and the details you choose to include."
-    },
-    {
-      "id": "retention-rights",
-      "title": "Keeping and removing messages",
-      "body": "Contact correspondence is kept only while it is useful for resolving your request and maintaining an appropriate record. Ask to review, correct or delete your message through the [contact form](/contact/)."
-    },
-    {
-      "id": "technical-and-policy",
-      "title": "Technical data and changes",
-      "body": "Ordinary page delivery can involve short-lived technical logs needed for security and reliable hosting; these are separate from editor content. Material changes to this policy are posted on this page. Read the [cookie policy](/cookies/) for browser storage details and the [terms of use](/terms/) for service conditions."
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "Privacy Policy",
-    "url": "https://readability-checker.com/privacy/",
+    "description": "How Readability Checker protects your text and personal data.",
+    "mainEntityOfPage": "https://readability-checker.com/privacy/",
     "author": {
       "@type": "Organization",
       "name": "Readability Checker"

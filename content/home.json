@@ -1,207 +1,327 @@
 {
-  "title": "Readability Checker: Free Flesch & Grade Level Tool",
-  "description": "Free readability checker that runs in your browser. Paste text to get Flesch Reading Ease, grade level, counts, hard-sentence hints and TXT/CSV exports.",
+  "title": "Readability Checker - Free Flesch & Grade Level Tool",
+  "description": "Free readability checker for Flesch Reading Ease, Flesch-Kincaid Grade Level, word and syllable counts, hard sentences, and TXT or CSV export.",
   "h1": "Readability Checker",
-  "heroText": "Use this free readability checker to score your English draft in your browser, with nothing uploaded and no account required. Paste text or import a plain TXT file above to see Flesch Reading Ease, Flesch-Kincaid Grade Level, transparent word, sentence and syllable counts, an estimated reading time and the sentences hardest to follow. Each long sentence comes with a concrete editing hint, and saving a baseline lets you compare before and after edits before exporting the report as TXT or per-sentence CSV.",
+  "heroText": "This readability checker turns pasted English into two Flesch scores, clear counts, a reading time estimate, and a list of hard sentences to fix. It is free to use and needs no account or sign-up. Paste a draft, import a plain text file, or load the sample to see real numbers on the first screen. Each result comes from formulas you can check by hand.",
   "ctas": [
     {
       "label": "Check my text",
       "href": "/",
       "primary": true
-    },
-    {
-      "label": "Open the Flesch calculator",
-      "href": "/flesch-kincaid-calculator/",
-      "primary": false
     }
   ],
   "sections": [
     {
       "id": "tool",
-      "title": "Your scores, counts and next fixes",
-      "body": "This free readability checker starts with an empty editor: paste your own draft, or import a TXT file up to 1 MB. Nothing runs until you add text, and a sample is one explicit click away.",
-      "steps": [
+      "title": "What the checker gives you",
+      "body": "This readability checker scores pasted English or a plain text file right in your browser. The scores and their counts stay in one clear view.",
+      "items": [
         {
-          "title": "Give it text your way",
-          "body": "Type directly into the editor, paste a section copied from your document, or load a plain text TXT file up to 1 MB. The workspace starts empty so your own draft is never confused with demo copy in the readability checker. When you want to inspect the mechanics first, choose Try a sample to load a prepared passage, then replace it with your own paragraph and run the check again."
+          "title": "Paste or import a file",
+          "body": "Type or paste into the empty editor, or import a TXT file up to 1 MB. Rich text boxes and document layouts are not required."
         },
         {
-          "title": "Read the numbers together",
-          "body": "The readability checker report shows Flesch Reading Ease and Flesch-Kincaid Grade Level beside word count, sentence count and syllable count, so you can inspect the operands behind every result. You also get an estimated reading time and a four-band grade interpretation. Because the counts sit next to the scores, a surprising grade is something you can investigate rather than guess at."
+          "title": "Plain text rendered safely",
+          "body": "The checker accepts plain text only and renders it as text. Pasted HTML tags or script-like strings are shown as characters, never run as code."
         },
         {
-          "title": "Work through difficult sentences",
-          "body": "Sentences flagged as hard to read appear as a clickable list with practical editing hints. Selecting a flag brings you back to that sentence so you can shorten a long clause chain, replace a heavy noun phrase or check whether the opening words state the main point. After you revise inside the readability checker, the flagged list and summary figures refresh from the current text."
+          "title": "Two Flesch scores",
+          "body": "Readability Checker shows Flesch Reading Ease and Flesch-Kincaid Grade Level together. One tells you ease on a 0 to 100 style scale; the other maps to a US school grade."
         },
         {
-          "title": "Save a baseline and export",
-          "body": "Mark the first run as your baseline, keep editing in the same workspace, and compare the change in ease, grade level and average sentence length. When the draft is ready, the readability checker exports a readable TXT report for a client note or a per-sentence CSV for a spreadsheet review. Both files reflect the text currently in the editor, never an earlier run."
+          "title": "Counts you can trace",
+          "body": "The report shows word count, sentence count, and syllable count. Because these inputs stay visible, you can trace how the draft earned its numbers."
+        },
+        {
+          "title": "Reading time and grade band",
+          "body": "A reading time estimate turns length into minutes, and a four-band grade level interpretation puts the grade number into plain terms for general readers."
+        },
+        {
+          "title": "Difficult sentences flagged",
+          "body": "The report marks the sentences that push text difficulty up. Each flag sits beside a practical editing hint so you know which line to open first."
+        },
+        {
+          "title": "Sample, empty start, and reset",
+          "body": "Before you type, the editor starts empty. Choose Try a sample to load an original passage, edit it like your own text, or use Reset for a clean page."
+        },
+        {
+          "title": "Fresh results and exports",
+          "body": "Changing the input clears the old result and download so stale numbers never slip into a report. Export the readable draft as TXT or the sentence rows as CSV."
         }
       ]
     },
     {
       "id": "how-it-works",
-      "title": "How the math works",
-      "body": "This readability checker uses two published Flesch formulas that turn three counts into scores. Because the constants and operands are visible, you can check a result with a pocket calculator.",
+      "title": "The Flesch formulas, step by step",
+      "body": "Both scores come from two ratios: words per sentence and syllables per word. Longer sentences and longer words push the grade up and pull ease down.",
       "steps": [
         {
-          "title": "Flesch Reading Ease",
-          "body": "The ease formula is 206.835 minus 1.015 times average sentence length, minus 84.6 times average syllables per word. Average sentence length is words divided by sentences, and average syllables per word is syllables divided by words. A higher score means an easier read: long sentences pull the score down, and long words pull it down faster."
+          "title": "Gather three document counts",
+          "body": "Start with the word count W, the sentence count S, and the syllable count Y. These three totals are all the two formulas ask for. You can verify each total in the Readability Checker report before you trust the score."
         },
         {
-          "title": "Flesch-Kincaid Grade Level",
-          "body": "The grade formula is 0.39 times average sentence length, plus 11.8 times average syllables per word, minus 15.59. Its result estimates the US school grade needed to follow the text comfortably. Higher numbers point to more schooling, so cutting wordiness and splitting run-on sentences lowers the grade instead of raising it."
+          "title": "Find the two averages",
+          "body": "Divide W by S to get the mean sentence length. Then divide Y by W to get the mean syllables per word. For 100 words and 5 sentences, that first ratio is 20."
         },
         {
-          "title": "A worked example to verify",
-          "body": "Take exactly 100 words, 5 sentences and 150 syllables. Average sentence length is 100 divided by 5, which is 20. Syllables per word is 150 divided by 100, which is 1.5. Ease equals 206.835 minus 20.3 minus 126.9, giving 59.635. Grade equals 7.8 plus 17.7 minus 15.59, giving 9.91. This fixture is covered by automated checks."
+          "title": "Apply the Flesch Reading Ease constants",
+          "body": "The formula is 206.835 minus 1.015 times the sentence-length ratio, minus 84.6 times the syllables-per-word ratio. With a sentence ratio of 20 and a syllable ratio of 1.5, ease is 206.835 minus 20.3 minus 126.9, which equals 59.635."
         },
         {
-          "title": "How syllables are estimated",
-          "body": "Syllable counting is a deterministic estimate based on vowel groups and common English word endings, not a dictionary lookup for every pronunciation. Contractions such as don't and it's are expanded or resolved consistently so their vowel groups do not inflate a word. The same syllable counting rules run on every readability checker pass, which keeps repeated checks comparable."
+          "title": "Apply the grade level constants",
+          "body": "The Flesch-Kincaid Grade Level formula is 0.39 times the sentence ratio, plus 11.8 times the syllable ratio, minus 15.59. Using the same ratios gives 7.8 plus 17.7 minus 15.59, or grade 9.91."
         },
         {
-          "title": "Abbreviations, decimals and bullets",
-          "body": "Periods inside abbreviations, decimal numbers such as 3.14, and bullet markers should not be mistaken for full stops that end a sentence. The checker separates sentence boundaries from internal periods and ignores list markers when counting words. That care matters in technical memos where measurements, version numbers and initials appear in nearly every line measured by the readability checker. If you want to enter word, sentence and syllable totals yourself and watch the arithmetic step through, use the [Flesch-Kincaid calculator](/flesch-kincaid-calculator/)."
+          "title": "Check syllable estimation before hand math",
+          "body": "The tool estimates syllables for each word across the whole document and sums them for Y. Contractions, decimals, abbreviations, and bullet marks are handled during counting. A hand check uses the same three totals shown in the report."
+        },
+        {
+          "title": "Compare counts without pasting a draft",
+          "body": "When you only have totals from another document or spreadsheet, open the [Flesch-Kincaid calculator](/flesch-kincaid-calculator/). It accepts manual word, sentence, and syllable totals and prints the arithmetic line by line."
         }
-      ]
+      ],
+      "table": {
+        "caption": "Two more hand-checked count fixtures, with no rounding before the final display",
+        "columns": [
+          "Words",
+          "Sentences",
+          "Syllables",
+          "Flesch Reading Ease",
+          "Flesch-Kincaid Grade"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "100",
+              "5",
+              "120",
+              "85.015",
+              "6.37"
+            ]
+          },
+          {
+            "cells": [
+              "100",
+              "4",
+              "180",
+              "29.18",
+              "15.4"
+            ]
+          }
+        ]
+      }
     },
     {
-      "id": "interpreting-scores",
-      "title": "What the grade band means",
-      "body": "A grade number from the readability checker describes surface text difficulty, not the worth of your writing or the intelligence of your readers. Use the band and the counts to decide where to simplify.",
-      "steps": [
-        {
-          "title": "Four broad bands",
-          "body": "The four-band interpretation groups results into an everyday plain-language band, a general adult band, a secondary-school band and a college-level band. Lower bands in the readability checker suit public instructions, customer updates and patient handouts. Higher bands can fit specialist references, though even expert readers usually prefer instructions and summaries that reach their point without detours."
-        },
-        {
-          "title": "Ease and grade point opposite ways",
-          "body": "Flesch Reading Ease runs roughly from 0 to 100 for ordinary prose, with higher numbers meaning easier reading. Flesch-Kincaid moves in the other direction: 9.91 sits near a ninth-grade level. A passage can score 59.635 ease and 9.91 grade at the same time without contradiction, because one scale measures ease and the other names schooling."
-        },
-        {
-          "title": "Average sentence length",
-          "body": "Average sentence length is total words divided by total sentences, and it is often the fastest lever you have. In the verified 100-word fixture, five sentences of 20 words produce a heavier load than ten sentences of 10 words, even when the words themselves do not change. Check the distribution, not only the average, since one 65-word sentence can hide behind four short ones when a readability checker reports only the mean."
-        },
-        {
-          "title": "Reading time estimate",
-          "body": "The reading time estimate converts your word count into a rough duration for a reader moving through continuous English prose. Treat it as a planning figure for headings, summaries and email length rather than a stopwatch measurement of any one person. For a dedicated view of school-grade interpretation and audience fit, visit the [reading level checker for English text](/reading-level-checker/)."
-        }
-      ]
-    },
-    {
-      "id": "worked-example",
-      "title": "A before and after editing pass",
-      "body": "A readability checker gives you numbers that show a draft improved, while a side-by-side pass shows what changed. Use this short office notice to practise saving a baseline in the readability checker and comparing revisions.",
-      "steps": [
-        {
-          "title": "Original draft",
-          "body": "Paste this passage into the readability checker: \"All staff members are reminded that the submission of expense documentation is required to be completed by Friday afternoon, and any receipts that have not been attached to the appropriate reimbursement form may result in a delay in the processing of payment.\" Save the first run as your baseline and note which sentence is flagged."
-        },
-        {
-          "title": "First edit",
-          "body": "Rewrite the notice as: \"Submit your expense report by Friday afternoon. Attach every receipt to the reimbursement form. Missing receipts can delay payment.\" The revised version keeps Friday afternoon, the receipt requirement and the payment consequence. Run it and compare the new sentence count, average sentence length and Flesch-Kincaid grade against your saved baseline."
-        },
-        {
-          "title": "What the deltas show",
-          "body": "The delta view reports the direction and size of change from the baseline rather than asking you to memorize two sets of numbers. A rise in Flesch Reading Ease paired with a drop in grade level is the pattern you want after splitting a 40-word sentence. If a revision shortens the text but pushes a new long clause into the middle, the readability checker catches it in the flagged list."
-        },
-        {
-          "title": "Try it on your own section",
-          "body": "When you replace the sample with a page from your real project, change one variable at a time: first split sentences without cutting facts, then simplify vocabulary, then remove filler openings. Recording those passes separately teaches you which edit actually moved text difficulty for this audience. Keep each passage above 100 words when you want the readability checker reliability warning to stay silent."
-        }
-      ]
-    },
-    {
-      "id": "editing-habits",
-      "title": "Edits that lower the score",
-      "body": "The fastest gains come from structure and word choice you can check by eye. Federal plain-language guidance points to the same small set of habits.",
+      "id": "grade-bands",
+      "title": "How to read the grade and ease scores",
+      "body": "Higher Flesch Reading Ease means easier prose, while a lower Flesch-Kincaid grade points to an earlier US school level. Use the pair as a guide for your audience, not as a pass-or-fail stamp.",
       "items": [
         {
-          "title": "Put one main point per sentence",
-          "body": "Digital.gov's guide to writing for understanding advises short, clear sentences and direct structure ([Digital.gov](https://digital.gov/guides/plain-language/writing)). When two independent actions share one line with \"and\" or \"which\", give each action its own sentence so a busy reader does not have to hold both open."
+          "title": "Read ease as direction",
+          "body": "In Readability Checker, scores near 60 to 70 are commonly treated as plain English for a broad audience. Scores below 30 often come from dense papers with long words and clauses that run on."
         },
         {
-          "title": "Prefer everyday verbs",
-          "body": "Turn nominalizations back into verbs: write \"decide\" instead of \"make a decision\" and \"approve\" instead of \"give approval to\". Cutting three-word wrappers reduces both word count and syllables, which improves ease on both sides of the formula."
+          "title": "Read the grade as school level",
+          "body": "A grade result near 8 suggests text an average eighth-grade reader can follow. The decimal places come straight from the formula and do not measure small jumps in human skill."
         },
         {
-          "title": "Keep needed terms, explain them",
-          "body": "Plainlanguage.gov's guidance on concise sentences recommends saying only what readers need and cutting extra clauses ([Plain Language Guidelines](https://www.plainlanguage.gov/guidelines/concise/write-short-sentences/)). If a legal or clinical term must stay, define it in plain words right where it first appears rather than swapping in a vague synonym."
+          "title": "Use the four bands for quick triage",
+          "body": "The four-band label helps a team sort drafts fast. Open the lowest band first when you are editing a public notice, a help page, or a patient handout."
         },
         {
-          "title": "Use contractions naturally",
-          "body": "In customer emails and public notices, \"you'll\" and \"we're\" often read warmer and shorter than \"you will\" and \"we are\". Keep formal register where your setting demands it, and do not force contractions into legal notices where a precise full form avoids ambiguity."
+          "title": "Treat reading time as length context",
+          "body": "The reading time estimate grows with the word count and falls when you cut filler. It tells you how long the draft is, not whether the ideas are well organized."
+        },
+        {
+          "title": "Why two formulas, not six",
+          "body": "Some tools stack six readability formulas on one screen. This checker sticks to the two Flesch measures because their inputs and constants are easy to audit."
+        },
+        {
+          "title": "Need a grade-first workflow?",
+          "body": "If your brief names a target school grade, use the [reading level checker](/reading-level-checker/) to focus on the US grade result and its four-band label."
+        }
+      ]
+    },
+    {
+      "id": "worked-comparison",
+      "title": "A before and after comparison",
+      "body": "A single score tells you where a draft stands today. Saving a baseline lets you prove that an edit helped, using the before and after comparison rather than a guess.",
+      "steps": [
+        {
+          "title": "Save the baseline before editing",
+          "body": "Run Readability Checker on the untouched draft and save its numbers as the baseline. Keep that version open while you make changes so you can judge the edit against a fixed starting point."
+        },
+        {
+          "title": "Fix the longest flagged lines first",
+          "body": "Work through the difficult sentences from longest to shortest. Split one tangled sentence into two direct statements when each statement still carries one clear idea for the reader."
+        },
+        {
+          "title": "Swap heavy words for daily words",
+          "body": "Replace stiff terms with words a reader uses at home or at work. Cutting syllables per word lowers both Flesch formulas' syllable term without you having to cut the facts."
+        },
+        {
+          "title": "Rerun and read the delta values",
+          "body": "Run Readability Checker again on the edited text and compare the deltas against your baseline. A positive ease delta and a negative grade delta show that the draft moved toward easier reading."
+        },
+        {
+          "title": "Verify the change with a count fixture",
+          "body": "Take a count set of 120 words, 4 sentences, and 210 syllables. Its ease is 28.335 and its grade is 16.76. After editing to 120 words, 8 sentences, and 180 syllables, ease rises to 64.71 and grade falls to 7.96."
+        },
+        {
+          "title": "Keep a clean record of the revision",
+          "body": "Download the updated Readability Checker report once the text and numbers match your final draft. Because an edit invalidates old downloads, the file you save reflects the text that is on screen now."
+        }
+      ]
+    },
+    {
+      "id": "editing-tips",
+      "title": "Edits that make English easier to read",
+      "body": "The formulas reward shorter sentences and shorter words, and good editors do too. These habits improve plain language while keeping the meaning of a draft intact.",
+      "items": [
+        {
+          "title": "Shorten sentence length in two places",
+          "body": "Look for a sentence with two conjunctions such as and or which. End the first thought with a period and let the next sentence start with its subject."
+        },
+        {
+          "title": "Check words in each sentence",
+          "body": "Do not judge a paragraph by its total alone. Check the words in each sentence so one 45-word line does not hide among four tidy 12-word lines."
+        },
+        {
+          "title": "Prefer everyday verbs over noun phrases",
+          "body": "Write use instead of utilize and decide instead of make a determination. Small swaps like these cut syllable counts and make instructions feel direct."
+        },
+        {
+          "title": "Choose active subjects where you can",
+          "body": "Put the person or team doing the action near the start of the sentence. Readers spend less effort finding who must act and what happens next."
+        },
+        {
+          "title": "Cut throat-clearing openings",
+          "body": "Phrases like it is important to note that add words without adding facts. Start at the real verb or condition and keep the point easy to find."
+        },
+        {
+          "title": "Use flagged lines as annotated text",
+          "body": "Treat the list of hard sentences as annotated text for revision. Each note points to a concrete fix, such as a clause break or a simpler word."
+        },
+        {
+          "title": "Follow public plain writing practice",
+          "body": "The [Federal Plain Language Guidelines](https://www.plainlanguage.gov/guidelines/concise/write-short-paragraphs) stress writing for a specific audience under the Plain Writing Act of 2010. Shorter blocks help readers find duties and benefits."
+        },
+        {
+          "title": "Link the metric back to the task",
+          "body": "When Readability Checker flags a customer email or policy summary, keep its main question in view. A lower grade helps most when the answer to that question is still complete."
         }
       ]
     },
     {
       "id": "limitations",
-      "title": "Limits worth knowing",
-      "body": "This readability checker measures countable features of English prose. Knowing where the numbers wobble keeps you from treating a formula output as a verdict on quality.",
-      "steps": [
+      "title": "Limits and troubleshooting checks",
+      "body": "A readability checker is strict about math and blind to context. Know where counting gets tricky, and run these checks whenever a report looks surprising.",
+      "items": [
         {
-          "title": "Short input warning",
-          "body": "Passages under 100 words can swing sharply when you add or delete one sentence, so the readability checker labels short input as unreliable instead of presenting a tidy number as settled. A two-sentence email can jump several grades when you split one clause. Use short fragments for spot checks of phrasing, and paste a fuller section before relying on a grade band."
+          "title": "Short input can swing wildly",
+          "body": "One long word or one extra period moves a tiny sample far more than a full page. The checker flags short input as unreliable so you do not treat a two-line result as settled."
         },
         {
-          "title": "Syllables and special names",
-          "body": "Syllable estimation follows spelling patterns, so unusual proper names, borrowed words, acronyms read as letters and technical jargon can be miscounted by a syllable or two. Product codes and hyphenated compounds are another common source of drift. If a draft is packed with chemical names or model numbers, spot-check the syllable total on a small excerpt."
+          "title": "Syllable estimates are estimates",
+          "body": "Proper names, scientific terms, acronyms, and new brand words do not always follow common syllable patterns. A small syllable error shifts both scores, most strongly on short drafts."
         },
         {
-          "title": "What formulas cannot judge",
-          "body": "Neither Flesch formula checks whether a fact is true, whether an argument is complete, or whether your reader already knows the background. A passage can score an easy grade and still mislead someone through a missing condition. Studies of patient education materials, such as a [pediatric orthopedic readability analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC12906335/), use these formulas as screening measures alongside expert review, not as proof that instructions are safe or sufficient."
+          "title": "Periods inside abbreviations and decimals",
+          "body": "The sentence counter is built to handle common abbreviations, decimal numbers, and bullets. Even so, a list copied with missing punctuation can merge lines into one very long sentence."
         },
         {
-          "title": "Scope boundaries",
-          "body": "The readability checker works on English prose, not other languages, and it does not rewrite passages with AI, check grammar and spelling end to end, or guarantee acceptance by a regulator or client. It also does not fetch URLs, parse Word or PDF layouts, or score scanned pages. Paste the clean text of the passage you want measured so formatting wrappers do not distort the counts."
+          "title": "English text only",
+          "body": "The formulas and word rules are tuned for English. Pasting Spanish, French, or mixed-language copy will produce numbers that do not reflect how hard those words are to read."
+        },
+        {
+          "title": "A score is not a fact check",
+          "body": "Neither formula can tell whether a claim is true, kind, complete, or legal. Clear nonsense still earns an easy score, so review accuracy and audience fit separately."
+        },
+        {
+          "title": "Test with people for high-stakes pages",
+          "body": "Digital.gov recommends [testing content for understanding](https://digital.gov/guides/plain-language/test) early and revising again after feedback. Pair that human check with this readability checker when a notice affects health or money."
         }
       ]
     },
     {
-      "id": "privacy-and-files",
-      "title": "Private by design, portable results",
-      "body": "Your draft is processed by the browser on your own device. Nothing you paste is sent to a scoring server or saved in a site database.",
+      "id": "editable-example",
+      "title": "An editable two-sentence example",
+      "body": "Treat this worked example as a pair you can edit on paper, then paste into the editor yourself. Watch the word total change before you read the new scores.",
       "steps": [
         {
-          "title": "Plain text, rendered safely",
-          "body": "Input and imported files are treated strictly as plain text and rendered safely, so angle brackets or script-like strings in a draft never execute as markup. Only TXT imports are accepted, up to 1 MB, which keeps file handling predictable. Formatting such as bold or heading levels from a rich document is not carried into the score."
+          "title": "Start with this original wording",
+          "body": "Use these two lines as your input: “The committee shall undertake an evaluation of the applications.” and “Applicants must submit their forms prior to the expiration of the deadline.” Together they hold 21 words in 2 sentences, so the mean line length is 10.5 words."
         },
         {
-          "title": "No storage and no session replay",
-          "body": "This readability checker never transmits or stores pasted content, and it does not run session replay on the editor. Baseline figures for your current comparison live only in the open page so you can compare a revision. Read the [privacy policy](/privacy/) for the full account of what the browser handles and what is never collected."
+          "title": "Replace heavy phrases with direct verbs",
+          "body": "Change the first line to “The committee will review all the applications.” and the second to “Applicants must send their forms before Friday.” The meaning stays the same: a review will happen, and a due date still applies."
         },
         {
-          "title": "Fresh results or none",
-          "body": "Changing a single character after a run invalidates the displayed result and disables download of the old report until you check the updated text. Reset clears the editor, the baseline and the result together. This prevents you from exporting a certificate-like TXT report for draft A while looking at draft B. Usage and liability boundaries are set out in the [terms of use](/terms/)."
+          "title": "Count the visible length difference",
+          "body": "The revised pair has 14 words in 2 sentences, which brings the mean line length down to 7 words. Undertake and evaluation give way to review, while prior to the expiration of the deadline becomes before Friday."
+        },
+        {
+          "title": "Stop when the advice stops fitting",
+          "body": "In Readability Checker, use the flagged list to choose the next edit, not to chase a perfect number. If a hint asks you to cut a needed legal condition or a safety detail, keep the fact and find another way to phrase the line."
+        }
+      ]
+    },
+    {
+      "id": "audience-use-cases",
+      "title": "Who benefits from a measured draft",
+      "body": "Different teams care about different proof when a draft goes out. A readability checker gives reviewers one shared number to discuss beside their own subject knowledge.",
+      "items": [
+        {
+          "title": "Content and marketing teams",
+          "body": "Writers can match a landing page or newsletter to a brief that names a target school level. Checking drafts side by side keeps a campaign consistent when several people write for one audience."
+        },
+        {
+          "title": "Health and public service writers",
+          "body": "Clinic handouts and benefit notices often reach readers under stress. A plain draft gives those readers a better chance of finding eligibility rules, dose steps, or appointment details on the first read."
+        },
+        {
+          "title": "Legal and policy communicators",
+          "body": "Statutory terms may have to stay exact, yet the surrounding explanation can still be direct. Use the report on the explanatory passages where plain phrasing is allowed and most helpful to readers."
+        },
+        {
+          "title": "Freelance writers and editors",
+          "body": "A shared report gives a writer and an editor one reference point during a revision. It turns a vague comment that a draft feels heavy into a specific list of lines to open."
+        },
+        {
+          "title": "Support and documentation teams",
+          "body": "Help articles work best when a new user can follow steps without stopping to decode jargon. Run Readability Checker after updating screenshots or procedures, since added notes often lengthen instructions."
+        },
+        {
+          "title": "Nonprofit and grant teams",
+          "body": "Program summaries often mix budget detail with public goals. Measuring the public summary apart from the appendix shows whether everyday readers can follow the story of the work."
         }
       ]
     }
   ],
   "faq": [
     {
-      "question": "Can I check text in a language other than English?",
-      "answer": "No. Both Flesch formulas use constants calibrated for English word length and sentence rhythm, and the syllable estimator assumes English spelling patterns. Running Spanish, French or German prose through an English readability checker produces numbers without a valid grade meaning. Translate the passage into English first, or use a tool built and calibrated for the language you are writing in."
+      "question": "Is my draft uploaded or saved on a server?",
+      "answer": "No. Readability Checker runs in your browser, so your pasted or imported text is not transmitted to a server or stored by the site. The editor is not recorded with session replay. Use Reset to clear the page when you finish. See the [privacy policy](/privacy/) for the full data terms."
     },
     {
-      "question": "Why did my Markdown headings or links change the score?",
-      "answer": "The editor accepts plain text, so Markdown symbols such as hash marks, asterisks and bracketed URLs are treated as characters or words rather than hidden formatting. A long tracking URL pasted into a paragraph can inflate word and syllable estimates. Strip markup and paste descriptive link labels instead of raw URLs before running a final readability checker pass."
+      "question": "Why does my score differ from another readability checker?",
+      "answer": "Two tools often disagree because they estimate syllables by different rules, split sentences differently around abbreviations, or round ratios at different steps. Some sites also lead with another formula. Compare the three counts first. When word, sentence, and syllable totals match, the Flesch arithmetic should match too."
     },
     {
-      "question": "How do I open the per-sentence CSV cleanly?",
-      "answer": "Open the exported CSV in a spreadsheet program using its standard comma-separated import. Each row represents one detected sentence and its sentence-level measurements, so you can sort from the longest or highest-syllable rows downward. If a spreadsheet offers encoding options on import, choose UTF-8 so apostrophes and non-ASCII punctuation from your original draft display properly."
+      "question": "Can I import a Word document or PDF directly?",
+      "answer": "File import reads TXT files, so paste text from Word or a PDF instead of uploading those formats. Before scoring, remove running headers, page numbers, and broken line breaks from the pasted copy. Those fragments can distort sentence boundaries and give you a misleading result."
     },
     {
-      "question": "Does a grade of 9 mean only ninth graders can read it?",
-      "answer": "No. Grade bands estimate the US school level associated with the sentence length and syllable load, not a pass-or-fail test of a specific reader. Most adults read below their full ability when skimming on a phone, tired or under stress. Treat a ninth-grade band as a signal about reading effort, then judge whether your audience's situation calls for lighter prose."
+      "question": "Does Readability Checker rewrite sentences or detect AI text?",
+      "answer": "No. It flags difficult sentences and offers editing hints, such as splitting a clause or replacing a heavy word, but you make each change yourself. It also does not judge whether a person or an AI wrote a passage. Those jobs call for different tools and evidence."
     },
     {
-      "question": "Why is the tool free with no sign-up?",
-      "answer": "This readability checker is free because an independent owner runs it and all scoring happens on your own device rather than on paid server capacity. Because each check costs nothing per run on the site's side, there is no paid tier, subscription or credit balance to manage. You open the page, paste text and leave with your files."
+      "question": "Who runs Readability Checker, and is it affiliated with Readable?",
+      "answer": "It is an independent site run by its owner. It is not affiliated with, endorsed by, or sponsored by Readable, Hemingway, Originality.ai, or any other brand mentioned here. Names of outside brands identify their products only and do not imply a partnership or an official status."
     },
     {
-      "question": "What should I do if an abbreviation or decimal still looks miscounted?",
-      "answer": "First run the check again after removing surrounding punctuation such as parentheses or quotation marks attached to the token, because stray marks can interfere with boundary handling. Check whether a line break or unusual spacing split a phrase. For a critical figure, verify the total word and sentence counts against your document editor before trusting the derived grade to two decimal places."
+      "question": "Can I put the exported results in a client report?",
+      "answer": "Yes. You can attach the exported files to your draft records to show the measured scores and sentence notes for a revision. Treat them as formula outputs, not as a legal certification or a promise of reader comprehension. Review the [terms of use](/terms/) for acceptable use and warranty limits."
     }
   ],
   "schema": {
@@ -209,41 +329,67 @@
     "@graph": [
       {
         "@type": "SoftwareApplication",
+        "@id": "https://readability-checker.com/#software",
         "name": "Readability Checker",
         "url": "https://readability-checker.com/",
         "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any device with a modern web browser",
-        "isAccessibleForFree": true,
+        "operatingSystem": "Web browser",
+        "description": "Free browser-based readability checker for Flesch Reading Ease, Flesch-Kincaid Grade Level, text counts, hard-sentence flags, and exports.",
         "offers": {
           "@type": "Offer",
           "price": "0",
           "priceCurrency": "USD"
-        },
-        "featureList": [
-          "Flesch Reading Ease and Flesch-Kincaid Grade Level",
-          "Word, sentence and syllable counts",
-          "Hard-sentence flags with editing hints",
-          "Baseline comparison and TXT/CSV export",
-          "Browser-local processing"
-        ]
+        }
       },
       {
         "@type": "FAQPage",
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Can I check text in a language other than English?",
+            "name": "Is my draft uploaded or saved on a server?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Both Flesch formulas use constants calibrated for English word length and sentence rhythm, and the syllable estimator assumes English spelling patterns."
+              "text": "No. Readability Checker runs in your browser, so your pasted or imported text is not transmitted to a server or stored by the site. The editor is not recorded with session replay. Use Reset to clear the page when you finish."
             }
           },
           {
             "@type": "Question",
-            "name": "Why did my Markdown headings or links change the score?",
+            "name": "Why does my score differ from another readability checker?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The editor accepts plain text, so Markdown symbols such as hash marks, asterisks and bracketed URLs are treated as characters or words rather than hidden formatting."
+              "text": "Two tools often disagree because they estimate syllables by different rules, split sentences differently around abbreviations, or round ratios at different steps. Compare the word, sentence, and syllable totals first."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I import a Word document or PDF directly?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "File import reads TXT files, so paste text from Word or a PDF instead. Remove running headers, page numbers, and broken line breaks before scoring."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Readability Checker rewrite sentences or detect AI text?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It flags difficult sentences and offers editing hints, but you make each change yourself. It also does not judge whether a person or an AI wrote a passage."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who runs Readability Checker, and is it affiliated with Readable?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is an independent site run by its owner, not affiliated with, endorsed by, or sponsored by Readable, Hemingway, Originality.ai, or any other brand mentioned here."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I put the exported results in a client report?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can attach the exported files to your draft records to show measured scores and sentence notes, as formula outputs rather than a legal certification."
             }
           }
         ]

@@ -1,46 +1,60 @@
 {
-  "title": "Readability Checker Cookie Policy",
-  "description": "Readability Checker does not need cookies for its core checker and never stores your editor text in cookies. Learn about essential cookies and browser controls.",
+  "title": "Cookie Policy - Readability Checker",
+  "description": "Readability Checker uses no advertising or tracking cookies and never replays your editing. Learn how cookies and browser controls work here.",
   "h1": "Cookie Policy",
-  "heroText": "The Readability Checker editor works without tracking or advertising cookies. Your pasted text, imported TXT content and scores are processed in your browser rather than saved into cookies.",
+  "heroText": "We keep cookie use simple at Readability Checker. We do not use cookies to follow you across other websites, show ads, or build a profile of your writing. You can read more in our [privacy policy](/privacy/).",
   "ctas": [
     {
-      "label": "Open Readability Checker",
+      "label": "Check text now",
       "href": "/",
       "primary": true
     }
   ],
   "sections": [
     {
-      "id": "core-checker",
-      "title": "Cookies in the core tool",
-      "body": "Calculating scores, flagging sentences and exporting files do not depend on cookies. Refreshing or closing the page does not rely on a cookie to restore a draft, and no cookie contains your manuscript."
-    },
-    {
-      "id": "necessary-cookies",
-      "title": "Essential delivery cookies",
-      "body": "The hosting or security layer may set a strictly necessary cookie to protect page delivery, balance traffic or prevent abuse. These cookies support site operation and are not used to inspect or retain editor content."
-    },
-    {
-      "id": "browser-controls",
-      "title": "Managing cookies in your browser",
-      "body": "Most browsers let you view stored cookies, block non-essential cookies, or clear cookies for this site in its privacy settings. Blocking strictly necessary security cookies can interfere with normal page delivery. Clearing cookies never removes files you already exported.",
+      "id": "what-sets-cookies",
+      "title": "What this site sets",
+      "body": "We do not set our own advertising or analytics cookies on your browser. Our hosting provider, Cloudflare, may use short-lived security measures or process request data to block bots and attacks.",
       "items": [
         {
-          "title": "Delete site cookies",
-          "body": "Use your browser's site-data settings for readability-checker.com, then reload the page. This affects site cookies only, not files on your computer."
+          "title": "Security protection",
+          "body": "Cloudflare checks incoming web traffic so automated attacks cannot knock the site offline. This protection serves security, not ad targeting."
         },
         {
-          "title": "Separate from messages",
-          "body": "Cookies are different from a message you deliberately submit through the [contact form](/contact/). For how those records are handled, read the [privacy policy](/privacy/)."
+          "title": "No session replay",
+          "body": "We do not place scripts that record your screen, mouse movements, or the words you type into the editor."
+        }
+      ]
+    },
+    {
+      "id": "local-work-and-controls",
+      "title": "Local work and browser controls",
+      "body": "The checker runs inside your browser tab. It finds difficult sentences and measures text difficulty in memory, so it needs no tracking cookie to do its job. Your [Flesch reading ease](/) and grade results appear straight on your screen.",
+      "items": [
+        {
+          "title": "Managing cookies",
+          "body": "Most browsers let you block or delete cookies in their settings menu. Blocking cookies will not stop the readability tool from scoring your text."
+        },
+        {
+          "title": "Questions",
+          "body": "If you spot a cookie you think should not be here, tell us through the [contact page](/contact/) and name the browser you use."
         }
       ]
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Cookie Policy",
-    "url": "https://readability-checker.com/cookies/"
+    "@type": "Article",
+    "headline": "Cookie Policy",
+    "description": "Cookie practices for Readability Checker.",
+    "mainEntityOfPage": "https://readability-checker.com/cookies/",
+    "author": {
+      "@type": "Organization",
+      "name": "Readability Checker"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Readability Checker"
+    }
   }
 }

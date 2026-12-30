@@ -1,299 +1,320 @@
 {
-  "title": "Readability Checker: Reading Level Checker for US Grade",
-  "description": "Use Readability Checker as a free reading level checker for US grade level, Flesch Reading Ease, reading time and sentence-by-sentence editing hints.",
-  "h1": "Reading Level Checker for US Grade Levels",
-  "heroText": "A reading level checker turns English prose into a US school grade estimate, Flesch Reading Ease, and a clear list of sentences to simplify. Many writers also reach for a readability analyzer to do this same check. Readability Checker runs locally in your browser for free, with no account and no upload of your draft.",
+  "title": "Readability Checker - Reading Level Checker for US Grades",
+  "description": "Check the US grade level of your text with Flesch-Kincaid, reading time and hard-sentence hints. Free, private and local, with TXT and CSV export.",
+  "h1": "Reading Level Checker",
+  "heroText": "This reading level checker turns pasted English text or a plain TXT file into a US school grade result, a four-band meaning, and a short list of sentences to fix first. It is free, needs no account, and works without sending your words away.",
   "ctas": [
     {
-      "label": "Check my text now",
+      "label": "Check my reading level",
       "href": "/reading-level-checker/",
       "primary": true
-    },
-    {
-      "label": "Open the Flesch formula calculator",
-      "href": "/flesch-kincaid-calculator/",
-      "primary": false
     }
   ],
   "sections": [
     {
       "id": "tool",
-      "title": "Check your draft's grade",
-      "body": "Paste an English draft or import a plain-text TXT file up to 1 MB, then work from the overall grade estimate down to the individual sentences pulling it up. This reading level checker report keeps the underlying counts beside the scores so you can see what drove the result.",
+      "title": "Paste text, get a grade",
+      "body": "Give the tool English prose and it returns a grade number with the counts behind it. This reading level checker runs locally in your browser, so the page can score, flag and export without an upload step.",
       "items": [
         {
-          "title": "Local by design",
-          "body": "The formulas run in your browser. Pasted content is never transmitted or stored, and the editor has no session replay recording what you type."
+          "title": "Plain text in, safe text out",
+          "body": "Only plain text is read and rendered, so pasted markup or script-like text is treated as words, never as live code."
         },
         {
-          "title": "Plain text handled safely",
-          "body": "Input is treated as plain text and rendered safely. Import is limited to TXT files up to 1 MB, which is far larger than most articles and lessons."
-        },
-        {
-          "title": "A sample when you want one",
-          "body": "An original example lets you inspect the report shape before pasting client or personal work, and a reset returns you to a clean workspace."
-        },
-        {
-          "title": "When numbers come first",
-          "body": "For a transparent walkthrough of the constants themselves, open the [Flesch-Kincaid formula calculator](/flesch-kincaid-calculator/) and compare its hand-checkable arithmetic with this report."
+          "title": "A clean reset",
+          "body": "Reset returns the workspace to a clean state, removing the current draft, its report and any baseline held for comparison."
         }
       ],
       "steps": [
         {
-          "title": "Give the checker clean prose",
-          "body": "Paste a chapter, article, lesson, email sequence or landing page into the editor, or load a TXT file. The report refreshes from the text currently in front of you; after an edit, an earlier result and its download no longer stand in for the new draft. Plain text keeps the input predictable, so strip document markup codes before judging the grade."
+          "title": "Add your draft",
+          "body": "Paste a passage straight into the empty editor, or import a TXT file up to 1 MB when the draft already lives in a plain text document. The input starts blank rather than hiding your box under demo words. If you want to see a result before using your own draft, choose Try a sample and the page supplies an original passage you can replace at any time."
         },
         {
-          "title": "Read the scores together",
-          "body": "Flesch Reading Ease moves in the opposite direction from school grade: higher ease generally means easier reading, while Flesch-Kincaid grade level estimates the US school grade needed to follow the text. Beside them sit word count, sentence count, syllable count and a reading time estimate. Treat the cluster as one diagnostic picture rather than crowning one decimal place as the verdict."
+          "title": "Read the main result",
+          "body": "The main result names a US school grade and pairs it with a plain-language band. Beside it sit the Flesch Reading Ease score, word count, sentence count and syllable count, plus an estimated reading time. Use the grade number when you need a school-level reference. Use the band when you are deciding whether a general audience is likely to find the passage comfortable."
         },
         {
-          "title": "Open the flagged sentences",
-          "body": "Difficult sentences are marked for attention with practical editing hints, which turns an abstract grade into an ordered to-do list. Start with a long sentence that also carries heavy syllable load, because changing it can lower both average sentence length and average syllables per word. Keep the meaning, qualifiers and factual precision intact while you revise."
-        },
-        {
-          "title": "Save the clean version",
-          "body": "Export a readable TXT when you want the revised prose back in your writing flow, or a per-sentence CSV when you want to review sentence level export rows in a spreadsheet. Use the baseline comparison to see before and after comparison deltas after a revision pass, rather than guessing whether your edits moved the numbers."
+          "title": "Act on what it finds",
+          "body": "Difficult sentences appear as clickable items with short editing hints, so you can jump from a high grade to a concrete line to revise. Open a flagged line, shorten or split it in the text, and watch the report respond to your edit. Any result or download from an older version is cleared when the input changes, which prevents an old report being mistaken for the new draft."
         }
       ]
     },
     {
-      "id": "grade-bands",
-      "title": "Four grade bands explained",
-      "body": "The reading level checker groups its grade level interpretation into 4 bands so a decimal result becomes a usable editorial decision. Match the band to the reader who actually has to act on your page, not to a vague ambition to sound educated.",
+      "id": "worked-example",
+      "title": "A hand-checked worked example",
+      "body": "You can check this engine with arithmetic rather than trust. The fixed test input has 100 words across 5 sentences and uses 150 estimated syllables, and the two scores follow directly from standard Flesch equations.",
       "steps": [
         {
-          "title": "Band one: below grade 7 — quick everyday reading",
-          "body": "Short sentences and familiar words put a passage here. This range suits a busy consumer checking a product label, a patient scanning aftercare instructions, or a reader on a small phone screen. Simple does not mean childish: precise verbs and concrete nouns can be plain and respectful at the same time. If your subject is technical, this band is often a realistic destination for the summary and call to action even when the full explanation runs higher."
+          "title": "Check the ease score",
+          "body": "Flesch Reading Ease equals 206.835 minus 1.015 times words per sentence, minus 84.6 times syllables per word. Substitute the fixture values and you get 206.835 - 20.3 - 126.9 = 59.635. Higher ease means easier prose, so 59.635 sits near plain, moderately easy material rather than very simple early-grade writing."
         },
         {
-          "title": "Band two: grades 7–8 — general public writing",
-          "body": "Many mainstream articles, help-centre pages and newsletters aim comfortably here. A reader can follow connected ideas without rereading every second line, while the writer still has room for necessary domain vocabulary. If a draft lands slightly above this band, inspect transition words and sentence openings before cutting content: buried subjects and late verbs often inflate difficulty more than the topic itself does."
+          "title": "Check the grade result",
+          "body": "The Flesch Kincaid Grade Level (often written with a hyphen as Flesch-Kincaid) equals 0.39 times words per sentence, plus 11.8 times syllables per word, minus 15.59. For the fixture that is 7.8 + 17.7 - 15.59 = 9.91. A value of 9.91 points to about the ninth grade, and it falls in the 9.0 to 12.9 high school band below."
         },
         {
-          "title": "Band three: grades 9–12 — informed adult reading",
-          "body": "Longer clauses, specialised nouns and multi-step arguments naturally pull prose into secondary-school territory. That can be appropriate for a policy explainer, professional guide or detailed tutorial aimed at readers with background knowledge. It becomes a problem when a general audience needs the same information, or when one paragraph mixes a simple instruction with three qualifications. Use the flagged sentences to find those pressure points."
+          "title": "Edit the passage yourself",
+          "body": "Load the sample in the editor, then change one long sentence into two shorter ones without adding hard words. The sentence count rises while the word count barely moves, so average sentence length falls and both formulas react. Change a few heavy words to shorter everyday words as well, and the syllable share drops too. Watching those two levers separately shows why cutting only word length or only sentence length gives different results."
         },
         {
-          "title": "Band four: above grade 12 — specialist density",
-          "body": "Academic abstracts, legal clauses and research-heavy briefs can land here because technical terms bring many syllables and sentences carry dense logic. Do not assume this proves sophistication; sometimes it proves only that three modifiers sit between a preposition and its noun. Keep this band for audiences who expect technical language, and provide a plain language summary for everyone else. For context on ease scores beside grade bands, see the [homepage Flesch and grade tool](/). For a reading level checker user writing technical documentation, a glossary and a plain summary can serve two audiences better than flattening every definition."
+          "title": "Verify your own numbers",
+          "body": "When you want to inspect the constants or enter counts by hand, open the [Flesch-Kincaid calculator for formula arithmetic](/flesch-kincaid-calculator/). That page lays out the same two equations with each term visible, which is handy when a score differs from a figure in a textbook. Here on the reading level checker page, the emphasis stays on the grade, the flagged lines and the next edit."
         }
       ],
       "table": {
-        "caption": "How to use the 4 grade bands when setting an editing target",
+        "caption": "Arithmetic for the 100-word fixture",
         "columns": [
-          "Band",
-          "Typical reader situation",
-          "Editorial move"
+          "Quantity",
+          "Substitution",
+          "Result"
         ],
         "rows": [
           {
             "cells": [
-              "Below grade 7",
-              "Skimming practical instructions on a phone",
-              "Use everyday verbs and cut preamble before cutting facts"
+              "Words per sentence",
+              "100 / 5",
+              "20 words"
             ]
           },
           {
             "cells": [
-              "Grades 7–8",
-              "Reading a general article or help page",
-              "Keep domain terms but unpack long introductory clauses"
+              "Syllables per word",
+              "150 / 100",
+              "1.5 syllables"
             ]
           },
           {
             "cells": [
-              "Grades 9–12",
-              "Reading with relevant background knowledge",
-              "Break up sentences that combine claims with several caveats"
+              "Flesch Reading Ease",
+              "206.835 - 1.015 x 20 - 84.6 x 1.5",
+              "59.635"
             ]
           },
           {
             "cells": [
-              "Above grade 12",
-              "Reading specialist or academic material by choice",
-              "Retain precision in the body and add a short plain summary"
+              "Flesch-Kincaid grade",
+              "0.39 x 20 + 11.8 x 1.5 - 15.59",
+              "9.91"
             ]
           }
         ]
       }
     },
     {
-      "id": "readability-analyzer",
-      "title": "Readability Analyzer: Another Name for This Check",
-      "lead": "A readability analyzer is another name for the same check this reading level checker performs. Paste an English draft in and it will analyze its readability, returning a US grade level estimate, a Flesch Reading Ease score and flagged hard sentences. For the full workspace with sample passages, exports and the main scoring tool, open the [main readability checker](/).",
-      "body": "The name on the label changes nothing about the arithmetic underneath: both terms refer to the Flesch Reading Ease and Flesch-Kincaid Grade Level formulas applied to the same count of sentences, words and syllables. Whichever term brought you here, the practical workflow is identical — measure the draft first, then shorten or split the flagged sentences that push the grade above your intended readers."
-    },
-    {
-      "id": "worked-example",
-      "title": "A worked example you can verify",
-      "body": "A reading level checker earns trust when its arithmetic can be checked by hand. Use the verified fixture below first, then paste its structure or your own five-sentence passage to watch real input and output differences.",
-      "items": [
-        {
-          "title": "Why decimals matter",
-          "body": "Keeping 59.635 and 9.91 at three decimal places exposes the exact arithmetic. A rounded display can hide a small discrepancy caused by intermediate rounding."
-        },
-        {
-          "title": "Where syllables wobble",
-          "body": "Syllable estimation is heuristic. Unusual proper nouns, coined brand terms and technical vocabulary may be segmented differently from a human pronunciation dictionary."
-        },
-        {
-          "title": "What the fixture does not prove",
-          "body": "Matching two formulas on 100 words proves computational fidelity. It does not prove that a paragraph is well organised, accurate or persuasive."
-        },
-        {
-          "title": "A fair editing test",
-          "body": "Change one property at a time during a practice run: sentence boundaries first, vocabulary second. You will learn which edits move which averages."
-        }
-      ],
+      "id": "grade-bands",
+      "title": "Four bands for a grade number",
+      "body": "A raw decimal like 9.91 is precise, but most writers want to know who that number suits. This reading level checker sorts Flesch-Kincaid results into 4 bands so a grade becomes a practical audience choice rather than an abstract score.",
       "steps": [
         {
-          "title": "Step 1 — Start from three exact operands",
-          "body": "The hand-calculated fixture has 100 words, 5 sentences and 150 syllables. Average sentence length is words divided by sentences: 100 ÷ 5 = 20 words per sentence. Average syllables per word is syllables divided by words: 150 ÷ 100 = 1.5 syllables per word. Write those two intermediate numbers down before touching either formula; rounding them early is a common source of disagreement."
+          "title": "Match the band to the reader",
+          "body": "A lower band is not automatically better writing. A college methods paper written at grade 5 may feel thin to specialists because necessary terms and qualifications have been stripped out. On the other hand, a public clinic leaflet at grade 13 can exclude readers who need the advice most. Start with the reader and the setting, then decide which of the four bands is a sensible target."
         },
         {
-          "title": "Step 2 — Calculate Flesch Reading Ease",
-          "body": "The ease equation is 206.835 − (1.015 × average sentence length) − (84.6 × average syllables per word). Substitute the operands: 206.835 − (1.015 × 20) − (84.6 × 1.5). That becomes 206.835 − 20.3 − 126.9 = 59.635. The checked output is ease 59.635, a score in the neighbourhood where a general adult reader still needs moderate attention."
+          "title": "Know where decimals land",
+          "body": "Boundary values follow the range shown in the table: 8.9 stays in the middle school band, while 9.0 moves into high school. Treat a result near a boundary as approximate rather than a hard wall. A tiny edit to one sentence can shift syllable ratios enough to cross the line, especially on a short passage. Aim for the middle of your target band when consistency matters."
         },
         {
-          "title": "Step 3 — Calculate Flesch-Kincaid grade",
-          "body": "The grade equation is (0.39 × average sentence length) + (11.8 × average syllables per word) − 15.59. Substitute the same averages without rounding: (0.39 × 20) + (11.8 × 1.5) − 15.59 = 7.8 + 17.7 − 15.59 = 9.91. So flesch kincaid grade level here is 9.91, corresponding roughly to the ninth-to-tenth-grade transition in this estimate, not an official placement decision."
+          "title": "Use grade level interpretation carefully",
+          "body": "Grade level interpretation describes sentence length and syllable density, not ideas. A passage about a simple topic can score high when its sentences ramble, and a passage about a complex idea can score low because its sentences are short. Pair the band with subject knowledge about your readers: prior knowledge, purpose and vocabulary all affect whether real people follow a paragraph."
+        }
+      ],
+      "table": {
+        "caption": "The four grade bands used on this page",
+        "columns": [
+          "Band",
+          "Flesch-Kincaid range",
+          "What it usually suits"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Everyday reading",
+              "Below 6.0",
+              "General notices, short web copy, instructions and wide-audience explainers"
+            ]
+          },
+          {
+            "cells": [
+              "Middle school",
+              "6.0 to 8.9",
+              "General articles, product guides, newsletters and school material for ages 11 to 14"
+            ]
+          },
+          {
+            "cells": [
+              "High school",
+              "9.0 to 12.9",
+              "Detailed explainers, policy summaries, student essays and informed general readers"
+            ]
+          },
+          {
+            "cells": [
+              "College and above",
+              "13.0 and higher",
+              "Academic papers, technical reference, specialist reports and dense professional prose"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "counts-and-time",
+      "title": "Counts behind the score",
+      "body": "Every grade comes from three counts, and seeing them side by side makes a surprising result easier to explain. The reading time estimate adds a length check alongside difficulty, since a passage can be easy per sentence yet still long to finish.",
+      "steps": [
+        {
+          "title": "Word and sentence counts",
+          "body": "The word count is the top figure in words per sentence, the average sentence length term in both equations. Sentence boundaries are read from ending punctuation and line structure, with care around abbreviations and decimals so a period inside a number is not treated as a full stop. Bullets and line breaks in pasted notes can create short units, which may pull the average sentence length down."
         },
         {
-          "title": "Step 4 — Try an editable five-sentence passage",
-          "body": "Load the original sample in the tool, then replace two abstract phrases with concrete verbs and split one long statement into two sentences of roughly equal length. Re-read the counts before the scores: a higher sentence count lowers average sentence length, and replacing a three-syllable word with a one-syllable synonym lowers syllable estimation per word. This is a worked example of mechanism, not a promise that every synonym swap improves the prose. Save the version you are testing so a reading level checker rerun compares like with like rather than two unrelated drafts."
+          "title": "Syllable estimation",
+          "body": "Syllable estimation counts vowel groups and common English spelling patterns rather than looking each word up in a fixed audio dictionary. That keeps the tool fast and fully local, and it handles ordinary words well. Rare names, coined terms, hyphenated compounds and silent-letter edge cases can be off by a syllable. Because syllables per word multiply by 11.8 in the grade formula, a small ratio change moves the grade."
         },
         {
-          "title": "Step 5 — Verify the differences honestly",
-          "body": "Compare your edited report with the baseline and ask why each metric moved. If syllable count barely changes after a sentence split, the grade can fall while reading ease rises only modestly; if you also simplify vocabulary, the syllable ratio drops too. For manual what-if checks with your own word, sentence and syllable totals, use the [calculator with visible formula constants](/flesch-kincaid-calculator/)."
+          "title": "Turning words into minutes",
+          "body": "In a reading level checker, the reading time figure is a planning aid for scripts, lessons and web pages. For scale, a reader moving at 200 words per minute covers 100 words in half a minute, or 30 seconds. Real reading speed changes with topic knowledge and purpose, so someone checking directions may skim while a student reading new theory slows down. Use the estimate to spot a talk that overruns its slot."
         }
       ]
     },
     {
-      "id": "editing-hardest-sentences",
-      "title": "Fix the sentences that raise the grade",
-      "body": "A reading level checker is most useful after the score, when it shows which sentences to rewrite first. Work through flagged lines by cause, because a long sentence and a syllable-heavy sentence ask for different edits.",
-      "items": [
-        {
-          "title": "Cut the empty runway",
-          "body": "Openers such as “it is important to note that” delay the subject. Start with the person or thing doing the action, and let the rest of the sentence follow."
-        },
-        {
-          "title": "Unstack nominalisations",
-          "body": "“Make a determination regarding the applicability of” hides three verbs inside nouns. “Decide whether the rule applies” keeps the actors visible and usually trims syllables."
-        },
-        {
-          "title": "Split at a real logical seam",
-          "body": "Break where the thought genuinely changes direction: cause to effect, condition to exception, or claim to evidence. A comma splice merely disguised with a full stop is not a clean split."
-        },
-        {
-          "title": "Prefer concrete verbs",
-          "body": "“Conduct an evaluation of the results” becomes “evaluate the results”; “provide assistance to customers” becomes “help customers.” The gain comes from ordinary words, not a smaller vocabulary."
-        },
-        {
-          "title": "Move exceptions into their own line",
-          "body": "When a main instruction carries two conditions and an exception, give the exception its own sentence. Readers can hold the main rule first and check the boundary second."
-        },
-        {
-          "title": "Keep necessary terms",
-          "body": "Never delete a technical term just to game a syllable ratio; a reading level checker measures averages, not which term is essential. Define it once, then use it consistently."
-        }
-      ],
+      "id": "hard-sentences",
+      "title": "Fix the sentences that push the grade",
+      "body": "A single average cannot tell you where a draft gets heavy. The reading level checker lists difficult sentences separately and attaches an editing hint to each one, giving you a work queue instead of leaving you to reread every paragraph.",
       "steps": [
         {
-          "title": "Before and after: one sentence, two decisions",
-          "body": "Before: “Following a comprehensive review of the existing submission procedures, it was determined that additional documentation would be required in order to facilitate a final decision.” After: “We reviewed the submission steps. Final decisions now require extra documentation.” The revision names who acts, removes passive throat-clearing and turns one 26-word load into two direct statements. Check the new report rather than assuming the cleaner style always drops the grade by a fixed amount."
+          "title": "Start with the longest lines",
+          "body": "Open the first flagged sentence and look at where its main verb arrives. When a sentence carries several clauses joined by which, that or because, split it at a natural stop and give each new sentence one clear job. In this reading level checker, sentence edits feed straight back into average length, so cutting one 45-word sentence into three short ones has a visible effect."
         },
         {
-          "title": "Before and after: precision without bloat",
-          "body": "Before: “The utilisation of moisture-resistant packaging is necessitated in environments characterised by elevated humidity levels.” After: “Use moisture-resistant packaging in humid rooms.” Here the meaning survives while institutional nouns give way to a verb and a concrete setting. In safety copy, keep every condition that changes when or where the instruction applies; brevity earns nothing if it removes a warning."
+          "title": "Reduce syllable load without dumbing down",
+          "body": "Swap inflated phrases for direct ones where meaning stays intact: use now rather than at the present time, or change make an adjustment to adjust. Keep exact technical terms when your reader needs them, because accuracy comes before a lower score. A practical editing hint points at the kind of friction in the line, but the choice of replacement word belongs to you."
         },
         {
-          "title": "Use the CSV for a focused editing pass",
-          "body": "Export per-sentence rows and sort your review session by the sentences you can improve without losing nuance. Rewrite a batch, return to the editor and run the current text again. This before and after comparison shows whether a whole section moved bands or whether one stubborn paragraph still sets the ceiling for the page."
+          "title": "Protect voice and rhythm",
+          "body": "Do not chop every sentence to the same short length. A steady beat of medium sentences with an occasional short line reads more naturally than a list of clipped statements, even though both can post similar counts. Work through a few flags, then read the paragraph aloud. If a cut breaks a logical link or removes a needed condition, restore the idea in clearer words."
         },
         {
-          "title": "Link the next check to your goal",
-          "body": "Once general prose is in shape, revisit the document's audience rather than chasing an ever-lower number. A children's activity sheet, a tax explainer and a chemistry handout deserve different targets. If you need a broad checker with the same local engine and formula context on one screen, the [main Readability Checker home tool](/) gives that wider workspace."
+          "title": "Plain language for real tasks",
+          "body": "Plain language means the reader can find and act on the main point, not that every word must come from a picture book. In public service text, put the action and deadline near the front. In teaching material, state the new term once and then use it consistently. Hard-sentence flags help you find blocks, while audience judgment decides what a finished paragraph should sound like."
         }
       ]
     },
     {
-      "id": "limits-and-troubleshooting",
-      "title": "Limits, edge cases and privacy",
-      "body": "Every syllable-based formula is an approximation of reading difficulty. Knowing where a reading level checker is shaky prevents you from over-editing a sound draft or trusting a number that should be flagged as unreliable.",
+      "id": "edge-cases",
+      "title": "Punctuation and short drafts",
+      "body": "Real drafts contain decimals, abbreviations, lists and contractions, and each can change a count. Knowing how the counter behaves helps you avoid chasing a score artifact that has little to do with how a person reads.",
       "steps": [
         {
-          "title": "Short inputs can be unreliable",
-          "body": "A single headline, a two-line caption or a short fragment can swing wildly when one word adds three syllables or one full stop changes the average. The tool flags short input as unreliable so you do not mistake a tiny denominator for a settled grade. Judge a paragraph or fuller passage for trend decisions, and treat microcopy checks as clues rather than verdicts."
+          "title": "Abbreviations and decimal points",
+          "body": "Periods appear inside values like 3.14 and inside short forms such as Dr. or e.g. A naive splitter treats each dot as the end of a sentence and inflates sentence count, which makes average sentence length look smaller than it is. This tool handles common abbreviations and decimal points when finding sentence ends, reducing false breaks in technical notes."
         },
         {
-          "title": "Abbreviations and decimals",
-          "body": "Periods in “Dr.”, “e.g.” or “3.14” do not all mark sentence boundaries. Local sentence splitting handles common abbreviations and decimal numbers so a decimal is less likely to be counted as two short sentences. Still scan the sentence count after pasting reference-heavy text: an unusual citation style or a string of initials can confuse punctuation-based boundaries."
+          "title": "Contractions and word joins",
+          "body": "Contractions such as don't and it's keep their spoken rhythm and count as one written word token, with syllables estimated from the spoken form rather than the apostrophe. Apostrophes in possessives work similarly. Very long strings joined by underscores or slashes behave differently from spaced prose, so clean copied code or file paths out of an editorial draft before scoring its reading level."
         },
         {
           "title": "Bullets, headings and fragments",
-          "body": "Bulleted lists often omit finite verbs and end without periods. That can make sentences look artificially long or leave fragments grouped in unexpected ways. If a list is meant to be read as separate instructions, write complete punctuated items during a test and compare; for ordinary prose, preserve the natural rhythm rather than adding full stops solely to feed the counter."
+          "body": "A list of ten short bullets without terminal periods can confuse sentence expectations if every line is counted as its own unit. Compare a bulleted procedure with its equivalent paragraph only when you know the format changed. Headings pasted above body copy may also behave like short fragments. For a like-for-like report, score the body copy on its own and judge labels separately."
         },
         {
-          "title": "Contractions and syllable estimation",
-          "body": "Contractions such as “don't” and “we're” are part of normal spoken rhythm and are handled in the count logic, but syllable estimation still relies on word patterns rather than audio pronunciation. Names like “Siobhan,” coined product names and specialist jargon can produce syllable counts that differ from how you say them. Spot-check a technical passage before you rewrite good terms."
-        },
-        {
-          "title": "What a grade cannot measure",
-          "body": "Neither Flesch formula knows whether your argument is logical, your examples are fair or your instructions are complete. Passive voice is not directly scored by these two equations; it may raise difficulty indirectly when passive phrasing adds words. A clear grade 10 passage can still mislead, and a dense grade 14 sentence can be exactly right for a specialist journal. That boundary is why a reading level checker belongs beside editorial judgement, never in place of it."
-        },
-        {
-          "title": "Privacy and clean exports",
-          "body": "Never paste content you are not allowed to process, even on a local tool, as a general workplace rule. Here processing stays in the browser, content is never transmitted or stored, and editor input is not recorded for session replay. Privacy details are stated on the [site privacy policy](/privacy/); to ask a product question, use the [contact page](/contact/) rather than emailing sensitive drafts."
+          "title": "Short input warning",
+          "body": "When a draft is only a sentence or two, one long word or one extra clause shifts the averages sharply. This reading level checker flags short input as unreliable rather than presenting a tiny-sample grade as settled fact. Add a fuller paragraph before making decisions from the number. Even on longer drafts, compare passages of similar purpose and length instead of ranking unlike documents against one another."
         }
       ]
     },
     {
-      "id": "closing-tool",
-      "title": "Run your own draft now",
-      "body": "Run this reading level checker on the passage your reader actually sees, then edit from the hardest sentences down.",
+      "id": "before-after-export",
+      "title": "Compare edits and keep a record",
+      "body": "Before and after comparison turns a vague hope of clearer writing into measurable change. Save a baseline result, revise the draft, and inspect baseline deltas for grade, ease and the underlying counts before you export the new version.",
       "steps": [
         {
-          "title": "Check the current text",
-          "body": "Paste your draft above or open the original sample, compare the four-band result with the reader you have in mind, and export the revised version only when the wording and its meaning both hold up."
+          "title": "Set a baseline, then revise",
+          "body": "Use the current report as your starting point when you have a first draft you want to improve. A negative change in grade paired with a positive change in Flesch Reading Ease usually means sentence length or syllable load went down. If the grade drops only because you deleted half the passage, the word-count delta will show that immediately and keep your interpretation honest."
+        },
+        {
+          "title": "Export clean text",
+          "body": "Download the readable TXT when you want to move the revised draft into another writing or publishing flow. Export uses the text as plain content, without live markup from the page. Because downloads are invalidated when the input changes after scoring, run a fresh check on the latest words before exporting so the file and its report describe the same version."
+        },
+        {
+          "title": "Use sentence level export",
+          "body": "A sentence level export in CSV gives one row per sentence so you can sort, filter or review lines in a spreadsheet. That format suits editors comparing revisions across a team or logging repeated trouble spots in a style guide. Keep the CSV beside the readable TXT: one file is for reading the whole piece, and the other is for inspecting sentence-level patterns."
+        },
+        {
+          "title": "Check another page for context",
+          "body": "If you want the full homepage workspace or a broader overview of scores and editing tips, use the [Readability Checker home tool](/). For students and teachers checking arithmetic rather than revising prose, the [formula-focused Flesch calculator](/flesch-kincaid-calculator/) shows each constant in the open. This reading level checker stays focused on grade bands and sentence fixes."
         }
       ]
+    },
+    {
+      "id": "limitations",
+      "title": "Limits worth knowing",
+      "body": "Formulas measure what formulas can see: sentence length and syllable ratios. They do not grade truth, logic, grammar, originality or whether a reader already knows the subject.",
+      "steps": [
+        {
+          "title": "Style judgments stay human",
+          "body": "Passive voice, jargon and unclear pronoun references can survive in a low-grade paragraph. A sentence such as The thing was handled by the team is short and simple by the numbers, yet it hides who did what. Treat the grade as a screening signal and read flagged context yourself. Clear structure and accurate wording still matter more than a decimal target."
+        },
+        {
+          "title": "Why another score differs",
+          "body": "Two tools may disagree when they count syllables or split sentences differently, or when one uses a different formula altogether. If a score you saw elsewhere does not match this reading level checker, compare word, sentence and syllable counts first. Identical counts should give identical Flesch arithmetic, while different counts explain the gap without either tool being broken."
+        },
+        {
+          "title": "Fixes when a report looks odd",
+          "body": "Blank input produces no meaningful grade, and stray punctuation without words should not be read as an assessment. If a result seems inflated, inspect syllable counts on names or technical tokens, and check whether pasted line breaks created tiny fragments. If a report seems too low, look for dense jargon packed into short sentences that the formula rewards."
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "title": "Private and local by default",
+      "body": "Drafts belong to their writer, including unfinished client work and internal school documents. Your text is processed locally and is never transmitted to or stored on a server for scoring.",
+      "steps": [
+        {
+          "title": "No session replay",
+          "body": "There is no session replay of the editor, so keystrokes, selections and pasted passages are not recorded into a playback log. Scoring does not require sign-in, cookies for identity or a hosted document library. Close or reset the page and the temporary working state is gone from your session rather than saved in an online account."
+        },
+        {
+          "title": "Read the policy or get in touch",
+          "body": "The [privacy policy for local text checking](/privacy/) states what the site does and does not keep. If a count or export behaves in a way you cannot explain, write through the form on the contact page with the non-sensitive input pattern, the result and what you expected, without sending private source material you cannot share."
+        }
+      ]
+    },
+    {
+      "id": "try-your-draft",
+      "title": "Ready to check your draft?",
+      "body": "Paste your passage above and choose Check my reading level to see its grade and first fixes."
     },
     {
       "id": "faq",
-      "title": "Answers on specific cases",
-      "body": "These final answers address cases that sit outside the grade-band table and the revision sequence above."
+      "title": "More reading level questions",
+      "body": "These answers cover specific checks that sit outside the sections above."
     }
   ],
   "faq": [
     {
-      "question": "Does flesch kincaid grade level mean a student in that exact school grade?",
-      "answer": "Not literally. A result such as 9.91 estimates reading difficulty using sentence length and syllable density; it is not a standardised reading assessment or a placement decision for a specific child. Readers with strong background knowledge or dyslexia-friendly layouts can have very different experiences of the same passage."
+      "question": "What is a reading level checker used for?",
+      "answer": "A reading level checker estimates the US school grade needed to read a passage comfortably, based on average sentence length and syllables per word. Writers use it on blog posts, emails, handouts and public notices to spot prose that is harder than intended. It works best on complete paragraphs rather than isolated lines."
     },
     {
-      "question": "Why did my score jump after I fixed a typo?",
-      "answer": "If the change altered a period, abbreviation or word boundary, it may have changed sentence count or syllable estimation. Tiny passages amplify that effect, which is why short-input warnings matter. Check the word, sentence and syllable counts first to find which denominator moved."
+      "question": "Is Flesch Reading Ease the same as grade level?",
+      "answer": "No. Flesch Reading Ease runs roughly from 0 to 100, and a higher number means easier reading. Flesch-Kincaid grade level uses a different scale: the number points to a US school grade, so lower means easier. Both use words per sentence and syllables per word, but their constants turn those ratios into different directions and units."
     },
     {
-      "question": "Should fiction dialogue aim for the general-public band?",
-      "answer": "Use dialogue naturally for the character and scene, then judge narration separately. Fragmented speech, dialect and one-word replies can distort averages or trip short-line behaviour. A reading time estimate is also only a planning figure for headings, summaries and email length rather than a stopwatch measurement of any one person."
+      "question": "Does a low grade mean the writing is good?",
+      "answer": "Not by itself. Short sentences and common words make prose easier to scan, but a passage can still be vague, biased, badly ordered or factually wrong at a low grade. Use the result to remove unnecessary friction, then judge accuracy, completeness and tone yourself. Specialist readers may also expect precise technical vocabulary that raises the score."
     },
     {
-      "question": "What is the difference between sentence level export and the readable TXT?",
-      "answer": "Sentence level export gives per-sentence CSV rows suited to sorting, annotation and before-and-after review in a spreadsheet. Readable TXT returns clean prose for drafting or sharing. Choose CSV when you are diagnosing individual lines and TXT when the paragraph flow is already the thing you want to carry forward."
+      "question": "Why did my grade jump after a small edit?",
+      "answer": "On a short passage, one added sentence or a few multisyllabic words changes the ratios sharply. On longer text, splitting a sentence can change punctuation handling if abbreviations are involved. Compare the word, sentence and syllable deltas rather than the grade alone. When the ratios move little, a jump across a decimal rounding boundary is usually tiny in practice."
     },
     {
-      "question": "What is a readability analyzer?",
-      "answer": "It is another term for a readability checker or a reading level checker. This page's tool does that job right here in your browser: paste an English draft to get a US grade level, Flesch Reading Ease score and flagged hard sentences, and follow the link in the Readability Analyzer section above to the site's main checker."
+      "question": "Can I use scores for non-English text?",
+      "answer": "The formulas and syllable rules are built for English prose. French, Spanish or German text has different spelling patterns, syllable counts and formula constants, so feeding it into this English model gives a misleading number even if words are counted. Translate or write the passage in English before relying on the grade and reading time."
     },
     {
-      "question": "Can I check a document written in another language?",
-      "answer": "The formulas and syllable logic are built for English. Paste English prose only. Other languages use different spelling-to-sound rules, sentence conventions and formula coefficients, so applying these equations to them produces a number with no dependable grade meaning."
-    },
-    {
-      "question": "Does a higher Flesch Reading Ease always mean better writing?",
-      "answer": "No. Ease rises when sentences get shorter and words carry fewer syllables, which helps many general-audience pages. Over-simplifying can strip necessary conditions or flatten a careful explanation. Match the score to the reader's knowledge and the stakes of the task rather than chasing the highest possible number."
+      "question": "Do I need to install anything or create an account?",
+      "answer": "No. The tool runs on this page without installation, sign-up or a paid plan. You can paste text or import a plain TXT file directly. Scoring stays on your device rather than creating a cloud document tied to your identity, and exported TXT or CSV files are generated from your current text."
     }
   ],
   "schema": {
@@ -301,17 +322,22 @@
     "@graph": [
       {
         "@type": "SoftwareApplication",
+        "@id": "https://readability-checker.com/reading-level-checker/#app",
         "name": "Readability Checker",
-        "url": "https://readability-checker.com/reading-level-checker/",
-        "applicationCategory": "EducationalApplication",
+        "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Web browser",
-        "isAccessibleForFree": true,
+        "url": "https://readability-checker.com/reading-level-checker/",
+        "description": "Free local English reading level checker with Flesch Reading Ease, Flesch-Kincaid grade level, four grade bands, reading time, hard-sentence hints and TXT/CSV export.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Readability Checker",
+          "url": "https://readability-checker.com/"
+        },
         "offers": {
           "@type": "Offer",
           "price": "0",
           "priceCurrency": "USD"
-        },
-        "description": "A browser-local English grade level and Flesch Reading Ease tool with sentence editing hints and TXT/CSV exports."
+        }
       },
       {
         "@type": "BreadcrumbList",
@@ -325,7 +351,7 @@
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "Reading Level",
+            "name": "Reading Level Checker",
             "item": "https://readability-checker.com/reading-level-checker/"
           }
         ]
@@ -335,18 +361,50 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Does flesch kincaid grade level mean a student in that exact school grade?",
+            "name": "What is a reading level checker used for?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Not literally. A result such as 9.91 estimates reading difficulty using sentence length and syllable density; it is not a standardised reading assessment or a placement decision for a specific child."
+              "text": "A reading level checker estimates the US school grade needed to read a passage comfortably, based on average sentence length and syllables per word. Writers use it on blog posts, emails, handouts and public notices to spot prose that is harder than intended. It works best on complete paragraphs rather than isolated lines."
             }
           },
           {
             "@type": "Question",
-            "name": "What is the difference between sentence level export and the readable TXT?",
+            "name": "Is Flesch Reading Ease the same as grade level?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sentence level export gives per-sentence CSV rows suited to sorting, annotation and before-and-after review in a spreadsheet. Readable TXT returns clean prose for drafting or sharing."
+              "text": "No. Flesch Reading Ease runs roughly from 0 to 100, and a higher number means easier reading. Flesch-Kincaid grade level uses a different scale: the number points to a US school grade, so lower means easier. Both use words per sentence and syllables per word, but their constants turn those ratios into different directions and units."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does a low grade mean the writing is good?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not by itself. Short sentences and common words make prose easier to scan, but a passage can still be vague, biased, badly ordered or factually wrong at a low grade. Use the result to remove unnecessary friction, then judge accuracy, completeness and tone yourself. Specialist readers may also expect precise technical vocabulary that raises the score."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why did my grade jump after a small edit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On a short passage, one added sentence or a few multisyllabic words changes the ratios sharply. On longer text, splitting a sentence can change punctuation handling if abbreviations are involved. Compare the word, sentence and syllable deltas rather than the grade alone. When the ratios move little, a jump across a decimal rounding boundary is usually tiny in practice."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use scores for non-English text?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The formulas and syllable rules are built for English prose. French, Spanish or German text has different spelling patterns, syllable counts and formula constants, so feeding it into this English model gives a misleading number even if words are counted. Translate or write the passage in English before relying on the grade and reading time."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to install anything or create an account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The tool runs on this page without installation, sign-up or a paid plan. You can paste text or import a plain TXT file directly. Scoring stays on your device rather than creating a cloud document tied to your identity, and exported TXT or CSV files are generated from your current text."
             }
           }
         ]
