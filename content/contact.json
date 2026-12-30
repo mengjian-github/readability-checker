@@ -1,49 +1,54 @@
 {
-  "title": "Readability Checker Contact",
-  "description": "Contact Readability Checker through the message form for a score question, a feature request, general site feedback, privacy help or a deletion request.",
-  "h1": "Contact Readability Checker",
-  "heroText": "Use the message form on this page to reach the person who runs Readability Checker. The site keeps your message for the owner, who reads and answers it directly.",
-  "ctas": [],
+  "title": "Contact - Readability Checker",
+  "description": "Contact Readability Checker through the message form on this page. Report a score that looks wrong, suggest a feature, or ask a privacy question.",
+  "h1": "Contact",
+  "heroText": "Write to us through the message form on this page. Tell us what happened and how to reply to you. We read the notes that come in and answer where a reply helps.",
+  "ctas": [
+    {
+      "label": "Open the checker",
+      "href": "/",
+      "primary": true
+    }
+  ],
   "sections": [
     {
-      "id": "what-to-write",
-      "title": "What you can write about",
-      "body": "Choose the closest subject and give enough context for someone who cannot see your screen. Short excerpts are usually more useful than an entire document.",
+      "id": "what-to-include",
+      "title": "What to include",
+      "body": "A clear note helps us give you a useful answer the first time. Pick the kind of message you are sending and add the details below.",
       "items": [
         {
-          "title": "An unexpected result",
-          "body": "Include the exact input passage, the counts and scores shown, and the result or sentence boundary you expected. Mention abbreviations, decimals or unusual punctuation."
+          "title": "A score that looks wrong",
+          "body": "Share the word count, sentence count, and syllable count on screen plus the result you expected. Include one or two short sample lines, not a whole private draft, since the tool itself keeps your text on your device."
         },
         {
-          "title": "A feature request",
-          "body": "Describe the writing task you are trying to finish and what an ideal result would look like. Requests for exported formats should name the file format."
+          "title": "A missing feature",
+          "body": "Describe the writing task you want to finish and what a new option would save you. Check our [Flesch calculator](/flesch-kincaid-calculator/) first in case it already does the job."
         },
         {
-          "title": "Privacy or deletion",
-          "body": "State whether you are asking about browser-local processing or correspondence sent through the form. Never include passwords or sensitive third-party information."
+          "title": "Privacy or deletion requests",
+          "body": "Tell us which message you want us to delete and give the reply address you used in the form. Do not send passwords or sensitive personal records."
         }
       ]
     },
     {
-      "id": "what-to-include",
-      "title": "Details that speed up a reply",
-      "body": "For a reproducible scoring question, paste a minimal sample and say which page you used. Leave a reply address where the owner can reach you; messages without one can still be read but may be impossible to answer."
-    },
-    {
-      "id": "outside-scope",
-      "title": "What this site cannot help with",
-      "body": "Readability Checker does not provide paid editing, ghostwriting, legal review or a formal reading assessment of an individual. Because drafts are never stored on a server, lost browser text and deleted local downloads cannot be recovered. Scoring features can be compared on the [reading level checker](/reading-level-checker/) or the [Flesch-Kincaid calculator](/flesch-kincaid-calculator/)."
-    },
-    {
-      "id": "response-expectations",
-      "title": "When to expect an answer",
-      "body": "Messages are reviewed by one person rather than a staffed support desk, so response times vary. Clear, self-contained reports are answered before messages that only say a score looks wrong. For data handling details, see the [privacy policy](/privacy/)."
+      "id": "limits-and-expectations",
+      "title": "What we cannot help with",
+      "body": "We cannot recover a draft you lost because your text never reaches our server. We also cannot edit a full manuscript for you or overturn a grade given by a school or publisher. Before sending private details, read our [privacy policy](/privacy/) to see how we handle your note."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Contact Readability Checker",
-    "url": "https://readability-checker.com/contact/"
+    "@type": "Article",
+    "headline": "Contact",
+    "description": "How to contact Readability Checker.",
+    "mainEntityOfPage": "https://readability-checker.com/contact/",
+    "author": {
+      "@type": "Organization",
+      "name": "Readability Checker"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Readability Checker"
+    }
   }
 }
