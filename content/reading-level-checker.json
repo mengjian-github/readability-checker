@@ -2,7 +2,7 @@
   "title": "Readability Checker: Reading Level Checker for US Grade",
   "description": "Use Readability Checker as a free reading level checker for US grade level, Flesch Reading Ease, reading time and sentence-by-sentence editing hints.",
   "h1": "Reading Level Checker for US Grade Levels",
-  "heroText": "A reading level checker turns English prose into a US school grade estimate, Flesch Reading Ease, and a clear list of sentences to simplify. Readability Checker runs locally in your browser for free, with no account and no upload of your draft.",
+  "heroText": "A reading level checker turns English prose into a US school grade estimate, Flesch Reading Ease, and a clear list of sentences to simplify. Many writers also reach for a readability analyzer to do this same check. Readability Checker runs locally in your browser for free, with no account and no upload of your draft.",
   "ctas": [
     {
       "label": "Check my text now",
@@ -117,6 +117,12 @@
           }
         ]
       }
+    },
+    {
+      "id": "readability-analyzer",
+      "title": "Readability Analyzer: Another Name for This Check",
+      "lead": "A readability analyzer is another name for the same check this reading level checker performs. Paste an English draft in and it will analyze its readability, returning a US grade level estimate, a Flesch Reading Ease score and flagged hard sentences. For the full workspace with sample passages, exports and the main scoring tool, open the [main readability checker](/).",
+      "body": "The name on the label changes nothing about the arithmetic underneath: both terms refer to the Flesch Reading Ease and Flesch-Kincaid Grade Level formulas applied to the same count of sentences, words and syllables. Whichever term brought you here, the practical workflow is identical — measure the draft first, then shorten or split the flagged sentences that push the grade above your intended readers."
     },
     {
       "id": "worked-example",
@@ -276,6 +282,10 @@
     {
       "question": "What is the difference between sentence level export and the readable TXT?",
       "answer": "Sentence level export gives per-sentence CSV rows suited to sorting, annotation and before-and-after review in a spreadsheet. Readable TXT returns clean prose for drafting or sharing. Choose CSV when you are diagnosing individual lines and TXT when the paragraph flow is already the thing you want to carry forward."
+    },
+    {
+      "question": "What is a readability analyzer?",
+      "answer": "It is another term for a readability checker or a reading level checker. This page's tool does that job right here in your browser: paste an English draft to get a US grade level, Flesch Reading Ease score and flagged hard sentences, and follow the link in the Readability Analyzer section above to the site's main checker."
     },
     {
       "question": "Can I check a document written in another language?",
