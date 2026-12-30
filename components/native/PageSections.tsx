@@ -2,7 +2,7 @@ import { Fragment } from "react";
 import { Section, Points, Faq, inline } from "@/components/Layout";
 import type { PageContent } from "@/lib/content";
 
-type SectionShape = PageContent["sections"][number];
+type SectionShape = PageContent["sections"][number] & { lead?: string };
 type StepShape = { title?: unknown; body?: unknown };
 
 /** Prose: one paragraph per blank-line block, links live. */
@@ -26,7 +26,7 @@ function toPoints(steps: readonly StepShape[]) {
   return steps.map((step, index) => ({
     key: String(index),
     title: typeof step.title === "string" ? inline(step.title) : undefined,
-    body: renderBody(step.body),
+    text: renderBody(step.body),
   }));
 }
 
@@ -41,7 +41,10 @@ export function PageSections({
   return (
     <article className="ss-article">
       {sections.map((section, index) => {
-        const steps = (section.steps ?? section.items ?? []) as readonly StepShape[];
+        const steps = [
+          ...((section.items ?? []) as readonly StepShape[]),
+          ...((section.steps ?? []) as readonly StepShape[]),
+        ];
         const hasPoints = steps.length > 0;
         const isFaq = section.id === "faq" && faq && faq.items.length > 0;
         const domId = section.id === "tool" ? "tool-notes" : section.id;
@@ -50,10 +53,34 @@ export function PageSections({
             key={section.id}
             id={domId}
             title={typeof section.title === "string" ? section.title : undefined}
+            lead={typeof section.lead === "string" && section.lead ? section.lead : undefined}
             band={index % 2 === 1}
           >
             {renderBody(section.body)}
             {hasPoints ? <Points items={toPoints(steps)} /> : null}
+            {section.table ? (
+              <div className="ss-scroll">
+                <table>
+                  {section.table.caption ? <caption>{inline(section.table.caption)}</caption> : null}
+                  <thead>
+                    <tr>
+                      {section.table.columns.map((column, i) => (
+                        <th key={i} scope="col">{inline(column)}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {section.table.rows.map((row, r) => (
+                      <tr key={r}>
+                        {row.cells.map((cell, c) => (
+                          <td key={c}>{inline(cell)}</td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            ) : null}
             {isFaq ? (
               <Faq
                 items={faq!.items.map((entry, i) => ({
