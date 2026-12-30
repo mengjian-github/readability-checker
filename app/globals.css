@@ -648,9 +648,10 @@ input.rc-file-input::file-selector-button, .rc-tool input[type="file"]::file-sel
 .rc-formula h3, .rc-baseline h3, .rc-hard h3 { margin: 0 0 8px; font-size: 17px; color: #102B2E; }
 .rc-formula p, .rc-baseline p { margin: 4px 0; font-size: 14px; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
 .rc-hard-list { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 8px; }
-.rc-hard-btn { width: 100%; text-align: left; background: #F4F9F8; border: 2px solid transparent; border-left: 4px solid #0B6B63; border-radius: 8px; padding: 10px 14px; cursor: pointer; display: flex; flex-direction: column; gap: 4px; min-height: 44px; }
-.rc-hard-btn:hover { background: #E6F0EE; }
-.is-selected .rc-hard-btn { background: #E6F0EE; border-color: #0B6B63; border-left-width: 4px; }
+.rc-hard-item { background: #F4F9F8; border: 2px solid transparent; border-left: 4px solid #0B6B63; border-radius: 8px; padding: 10px 14px; cursor: pointer; display: flex; flex-direction: column; gap: 4px; min-height: 44px; }
+.rc-hard-item:hover { background: #E6F0EE; }
+.rc-hard-item:focus-visible { outline: 2px solid #0B6B63; outline-offset: 2px; }
+.rc-hard-item.is-selected { background: #E6F0EE; border-color: #0B6B63; border-left-width: 4px; }
 .rc-hard-meta { font-size: 13px; font-weight: 700; color: #084B45; }
 .rc-hard-text { font-size: 15px; color: #102B2E; line-height: 1.5; }
 .rc-hard-picked { font-size: 14px; color: #2B4A45; margin: 0; }

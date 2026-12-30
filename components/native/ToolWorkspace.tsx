@@ -398,6 +398,7 @@ export default function ToolWorkspace({ t, variant, specId }: Props) {
             <p>Flesch Reading Ease: {formatFre(result.fre)}</p>
             <p>Flesch-Kincaid Grade: {formatGrade(result.fk)}</p>
             <p>Grade level: {formatGrade(result.fk)}</p>
+            <p>Band: {result.band}</p>
             <p>Words: {result.words} · Sentences: {result.sentences} · Syllables: {result.syllables}</p>
             <p>ASL = {Number(result.asl.toFixed(4))} · ASW = {Number(result.asw.toFixed(4))}</p>
             <p>{t.avgWords}: {Number(result.asl.toFixed(3))}</p>
@@ -419,11 +420,19 @@ export default function ToolWorkspace({ t, variant, specId }: Props) {
                 ASW = {result.syllables} / {result.words} = {Number(result.asw.toFixed(4))}
               </p>
               <p>
-                FRE = 206.835 − 1.015 × {Number(result.asl.toFixed(3))} − 84.6 × {Number(result.asw.toFixed(4))} ={" "}
+                1.015 × {Number(result.asl.toFixed(3))} = {Number((1.015 * result.asl).toFixed(3))} · 84.6 ×{" "}
+                {Number(result.asw.toFixed(4))} = {Number((84.6 * result.asw).toFixed(3))}
+              </p>
+              <p>
+                0.39 × {Number(result.asl.toFixed(3))} = {Number((0.39 * result.asl).toFixed(3))} · 11.8 ×{" "}
+                {Number(result.asw.toFixed(4))} = {Number((11.8 * result.asw).toFixed(3))}
+              </p>
+              <p>
+                FRE = 206.835 − {Number((1.015 * result.asl).toFixed(3))} − {Number((84.6 * result.asw).toFixed(3))} ={" "}
                 {formatFre(result.fre)}
               </p>
               <p>
-                FKGL = 0.39 × {Number(result.asl.toFixed(3))} + 11.8 × {Number(result.asw.toFixed(4))} − 15.59 ={" "}
+                FKGL = {Number((0.39 * result.asl).toFixed(3))} + {Number((11.8 * result.asw).toFixed(3))} − 15.59 ={" "}
                 {formatGrade(result.fk)}
               </p>
             </div>
@@ -453,27 +462,31 @@ export default function ToolWorkspace({ t, variant, specId }: Props) {
               <h3>{isGrade ? t.hardQueueLabel : t.hardLabel}</h3>
               {hardList.length ? (
                 <>
-                  <ul className="rc-hard-list">
+                  <ul className="rc-hard-list" role="listbox" aria-label={isGrade ? t.hardQueueLabel : t.hardLabel}>
                     {hardList.map((s, idx) => (
                       <li
                         key={s.index}
+                        role="option"
+                        aria-selected={idx === selected}
+                        tabIndex={0}
                         className={`rc-hard-item${idx === selected ? " is-selected" : ""}`}
                         data-hard-sentence
+                        onClick={() => setSelected(idx)}
+                        onKeyDown={(e) => {
+                          if (e.key === "Enter" || e.key === " ") {
+                            e.preventDefault();
+                            setSelected(idx);
+                          }
+                        }}
                       >
-                        <button
-                          type="button"
-                          className="rc-hard-btn"
-                          onClick={() => setSelected(idx)}
-                        >
-                          <span className="rc-hard-meta">
-                            {s.words}-word sentence · grade {formatGrade(s.grade)}
-                          </span>
-                          <span className="rc-hard-text">{s.text}</span>
-                        </button>
+                        <span className="rc-hard-meta">
+                          {s.words}-word sentence · grade {formatGrade(s.grade)}
+                        </span>
+                        <span className="rc-hard-text">{s.text}</span>
                       </li>
                     ))}
                   </ul>
-              {selected !== null && selected >= 0 ? <p className="rc-hard-picked" role="status">{t.hardHintLead}: keep one main idea per sentence and move extra detail into a second, shorter sentence.</p> : null}
+                  {selected !== null && selected >= 0 ? <p className="rc-hard-picked" role="status">{t.hardHintLead}: keep one main idea per sentence and move extra detail into a second, shorter sentence.</p> : null}
                   <p className="rc-note">
                     {activeHard ? `${t.hardHintLead}: ${activeHard.hint}` : t.hardSelectHint}
                   </p>
