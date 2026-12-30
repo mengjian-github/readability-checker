@@ -199,6 +199,16 @@ async function retainedStyle(request, response, env, ctx) {
 
 // POST /api/_site/contact — stores a contact message in D1.
 // JSON in: { email, message }. JSON out: { ok, id } on success, { ok: false, error } otherwise.
+import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
+import { handleShipsiteRelay } from "./lib/shipsite-relay.mjs";
+import { handleAuthFallback } from "./backend/auth-fallback.mjs";
+import {
+  fulfillStripeEvent,
+  handleStripeWebhook,
+  handlePayPlan,
+  handlePayStatus,
+} from "./backend/stripe-fulfill.mjs";
+
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 function contactError(status, error) {
@@ -298,7 +308,19 @@ export default {
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+
+    // Platform modules first (each returns null when unbound or not their route).
+    const authResponse = await handleShipsiteAuth(request, env, { projectId: env.SHIPSITE_PROJECT_ID });
+    if (authResponse) return authResponse;
+    const relayResponse = await handleShipsiteRelay(request, env, { projectId: env.SHIPSITE_PROJECT_ID, fulfill: (event, e) => fulfillStripeEvent(event, e) });
+    if (relayResponse) return relayResponse;
+
     const apiPath = new URL(request.url).pathname;
+    if (apiPath === "/api/pay/webhook") return handleStripeWebhook(request, env);
+    if (apiPath === "/api/pay/plan") return handlePayPlan(request, env);
+    if (apiPath === "/api/pay/status") return handlePayStatus(request, env);
+    const authFallback = await handleAuthFallback(request, env);
+    if (authFallback) return authFallback;
     if (apiPath === "/api/_site/contact") return handleContact(request, env);
     if (apiPath === "/api/_site/events") return handleEvents(request, env);
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
