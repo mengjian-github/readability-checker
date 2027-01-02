@@ -99,6 +99,33 @@
       ]
     },
     {
+      "id": "reading-level-context",
+      "title": "Reading level calculator, readability calculator and primary sources",
+      "body": "A reading level calculator turns a passage into a grade or ease score; a readability calculator is the broader family of tools that estimate how hard text is to read. This page is a Flesch Kincaid reading level calculator, so it reports both Flesch Reading Ease and Flesch-Kincaid Grade Level from the same three counts.",
+      "steps": [
+        {
+          "title": "What the two scores mean",
+          "body": "Flesch Reading Ease is commonly read on a 0-100 comfort scale, where higher values mean easier prose. Flesch-Kincaid Grade Level maps the same sentence length and syllable load onto US school grades, where higher values mean harder text. Both use average sentence length and average syllables per word, so shortening sentences or replacing long words tends to move them in opposite directions: ease rises while grade falls."
+        },
+        {
+          "title": "Primary source for Reading Ease",
+          "body": "Rudolf Flesch published the Reading Ease formula in 'A New Readability Yardstick', Journal of Applied Psychology 32(3), 221-233 (1948): FRE = 206.835 - 1.015 x ASL - 84.6 x ASW. Here ASL is words per sentence and ASW is syllables per word; the result is in ease points, not grade levels."
+        },
+        {
+          "title": "Primary source for Grade Level",
+          "body": "Kincaid, Fishburne, Rogers and Chissom set out the grade formula in 'Derivation of New Readability Formulas ... for Navy Enlisted Personnel', Research Branch Report 8-75 (1975): FKGL = 0.39 x ASL + 11.8 x ASW - 15.59. The output is in US school-grade units, so a result of 9.91 means roughly late ninth grade."
+        },
+        {
+          "title": "Checked worked example",
+          "body": "For W = 100 words, S = 5 sentences and Y = 150 syllables, ASL = 100 / 5 = 20 and ASW = 150 / 100 = 1.5. Flesch (1948) gives FRE = 206.835 - 1.015 x 20 - 84.6 x 1.5 = 206.835 - 20.3 - 126.9 = 59.635 ease points. Kincaid et al. (1975) gives FKGL = 0.39 x 20 + 11.8 x 1.5 - 15.59 = 7.8 + 17.7 - 15.59 = 9.91 grade. Rechecking each line by hand or with a calculator returns the same two values."
+        },
+        {
+          "title": "Missing or invalid counts",
+          "body": "The formulas need positive word and sentence totals and a syllable total that fits the words. When a count is missing, zero where division is needed, or inconsistent, the page should show no new score rather than guessing a value. Correct the inputs before comparing drafts."
+        }
+      ]
+    },
+    {
       "id": "worked-example",
       "title": "A worked example you can verify",
       "body": "Use this editable worked example to check the Flesch Kincaid calculator against a hand calculation. The fixture has 100 words, 5 sentences and 150 syllables.",
@@ -295,6 +322,18 @@
     {
       "question": "Does the calculator judge tone, grammar or factual accuracy?",
       "answer": "No. The equations see only how many words sit in each sentence and how many syllables sit in each word. A passage can score well while containing a false claim, awkward logic or an unkind tone. Proofread facts and structure separately, and read the revision aloud to catch rhythm problems that averages hide."
+    },
+    {
+      "question": "Is this Flesch Kincaid reading level calculator also a readability calculator?",
+      "answer": "Yes, in the sense that it estimates how hard a passage is to read. A readability calculator is a broad label for tools that use formulas such as Flesch Reading Ease or Flesch-Kincaid Grade Level; this page is the Flesch Kincaid reading level calculator that shows both scores, their constants and the arithmetic. It does not measure grammar, tone or factual accuracy."
+    },
+    {
+      "question": "How do Flesch Reading Ease and Flesch-Kincaid Grade Level relate?",
+      "answer": "Both start from the same average sentence length (ASL) and average syllables per word (ASW). Flesch Reading Ease (Flesch 1948) gives ease points, with higher meaning easier: FRE = 206.835 - 1.015 x ASL - 84.6 x ASW. Flesch-Kincaid Grade Level (Kincaid et al. 1975) turns similar inputs into US school-grade units: FKGL = 0.39 x ASL + 11.8 x ASW - 15.59. Reading both numbers helps because a comfortable ease score can still sit beside a middle-school grade."
+    },
+    {
+      "question": "Can I check a reading level calculator result against the primary sources?",
+      "answer": "Yes. With W = 100 words, S = 5 sentences and Y = 150 syllables, ASL = 20 and ASW = 1.5. Flesch (1948) gives 206.835 - 1.015 x 20 - 84.6 x 1.5 = 59.635 ease points. Kincaid et al. (1975, Research Branch Report 8-75) gives 0.39 x 20 + 11.8 x 1.5 - 15.59 = 9.91 grade. Enter those counts above and the page shows the same intermediate products, 20.3 and 126.9, before the final scores."
     }
   ],
   "schema": {
@@ -387,6 +426,30 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "No. The equations see only how many words sit in each sentence and how many syllables sit in each word. A passage can score well while containing a false claim, awkward logic or an unkind tone. Proofread facts and structure separately, and read the revision aloud to catch rhythm problems that averages hide."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this Flesch Kincaid reading level calculator also a readability calculator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, in the sense that it estimates how hard a passage is to read. A readability calculator is a broad label for tools that use formulas such as Flesch Reading Ease or Flesch-Kincaid Grade Level; this page is the Flesch Kincaid reading level calculator that shows both scores, their constants and the arithmetic. It does not measure grammar, tone or factual accuracy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do Flesch Reading Ease and Flesch-Kincaid Grade Level relate?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Both start from the same average sentence length (ASL) and average syllables per word (ASW). Flesch Reading Ease (Flesch 1948) gives ease points, with higher meaning easier: FRE = 206.835 - 1.015 x ASL - 84.6 x ASW. Flesch-Kincaid Grade Level (Kincaid et al. 1975) turns similar inputs into US school-grade units: FKGL = 0.39 x ASL + 11.8 x ASW - 15.59. Reading both numbers helps because a comfortable ease score can still sit beside a middle-school grade."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I check a reading level calculator result against the primary sources?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. With W = 100 words, S = 5 sentences and Y = 150 syllables, ASL = 20 and ASW = 1.5. Flesch (1948) gives 206.835 - 1.015 x 20 - 84.6 x 1.5 = 59.635 ease points. Kincaid et al. (1975, Research Branch Report 8-75) gives 0.39 x 20 + 11.8 x 1.5 - 15.59 = 9.91 grade. Enter those counts above and the page shows the same intermediate products, 20.3 and 126.9, before the final scores."
             }
           }
         ]
